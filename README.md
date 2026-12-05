@@ -31,6 +31,6 @@ Cerita per kota ada di `data/stories.src.json`. Setelah mengubahnya, jalankan `s
 
 ## Ketelitian
 
-Selisih rata-rata titik kontrol (transformasi afin): 1866 12 m, 1940 2 m, 1733 24 m, 1880 82 m, Bandung 1946 dan
-1950 serta Semarang 1909 puluhan meter, Surakarta 1946 220 m. Peta 1682 dan Semarang 1914 hanya punya 3 titik, jadi
+Selisih rata-rata titik kontrol (transformasi afin): Jakarta 1940 2 m, 1866 12 m, 1733 24 m, 1880 82 m; Bandung 1946
+9 m dan 1950 11 m; Yogyakarta 1903 18 m; Semarang 1909 53 m; Surakarta 1946 220 m. Peta 1682 dan Semarang 1914 hanya punya 3 titik, jadi
 selisihnya tidak dapat dihitung. Peta 1682 dan 1733 adalah gambar perspektif, jadi hanya cocok secara kasar.
