@@ -1,0 +1,377 @@
+{
+ "cities": [
+  {
+   "id": "jakarta",
+   "name": "Jakarta",
+   "old": "Batavia",
+   "center": [
+    106.825,
+    -6.155
+   ],
+   "zoom": 12.6,
+   "bbox": [
+    106.7,
+    -6.3,
+    106.98,
+    -6.04
+   ]
+  },
+  {
+   "id": "bandung",
+   "name": "Bandung",
+   "old": "Bandoeng",
+   "center": [
+    107.612,
+    -6.912
+   ],
+   "zoom": 13.0,
+   "bbox": [
+    107.53,
+    -6.99,
+    107.7,
+    -6.84
+   ]
+  },
+  {
+   "id": "semarang",
+   "name": "Semarang",
+   "old": "Samarang",
+   "center": [
+    110.418,
+    -6.975
+   ],
+   "zoom": 13.0,
+   "bbox": [
+    110.33,
+    -7.06,
+    110.5,
+    -6.92
+   ]
+  },
+  {
+   "id": "yogyakarta",
+   "name": "Yogyakarta",
+   "old": "Jogjakarta",
+   "center": [
+    110.365,
+    -7.8
+   ],
+   "zoom": 14.0,
+   "bbox": [
+    110.31,
+    -7.86,
+    110.42,
+    -7.74
+   ]
+  },
+  {
+   "id": "surakarta",
+   "name": "Surakarta",
+   "old": "Soerakarta",
+   "center": [
+    110.822,
+    -7.57
+   ],
+   "zoom": 13.6,
+   "bbox": [
+    110.75,
+    -7.62,
+    110.89,
+    -7.52
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "id": "jkt-1682",
+   "city": "jakarta",
+   "year": 1682,
+   "kind": "allmaps",
+   "allmaps": "a720cd957d8fc4fc",
+   "title": "Landt Caerte van Batavia met haer onder hoorende forten",
+   "creator": "Johan Nieuhof, terbit di Amsterdam (Wed. van J. van Meurs)",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:2013435",
+   "rights": "Domain publik",
+   "note": "Peta daratan sekitar Batavia dan benteng-benteng pertahanannya, skala sekitar 1:30.000. Ketelitiannya rendah karena hanya diikat dengan 3 titik.",
+   "short": "Nieuhof"
+  },
+  {
+   "id": "jkt-1733",
+   "city": "jakarta",
+   "year": 1733,
+   "kind": "allmaps",
+   "allmaps": "7058da850dafcaaa",
+   "title": "Der Hollaendisch-Ostindianischen Compagnie weltberühmte Haupt-Stadt Batavia",
+   "creator": "Ahli waris Homann, Nürnberg",
+   "holder": "Nationaal Archief",
+   "link": "https://www.nationaalarchief.nl",
+   "rights": "Domain publik",
+   "note": "Kota bertembok dengan kanal-kanal Belanda dan perkebunan di sekelilingnya.",
+   "short": "Homann"
+  },
+  {
+   "id": "jkt-1866",
+   "city": "jakarta",
+   "year": 1866,
+   "kind": "local",
+   "src": "../geoai-marketing/videos/batavia-jakarta/data/warp_cronenberg.tif",
+   "title": "Plattegrond der Stad Batavia",
+   "creator": "G.P.F. Cronenberg, terbit G. Kolff & Co., skala 1:20.000",
+   "holder": "Bibliothèque nationale de France (Gallica)",
+   "link": "https://commons.wikimedia.org/wiki/File:Plattegrond_der_stad_Batavia..._-_door_G._P._F._Cronenberg..._-_btv1b53064404r.jpg",
+   "rights": "Domain publik",
+   "note": "Diikat GEOAI dengan 4 titik kontrol (galat terbesar 18 m). Kota sudah meluas ke selatan sampai Weltevreden.",
+   "short": "Cronenberg"
+  },
+  {
+   "id": "jkt-1880",
+   "city": "jakarta",
+   "year": 1880,
+   "kind": "allmaps",
+   "allmaps": "5f18ebac924b8d45",
+   "title": "Platte Grond van Batavia",
+   "creator": "Boekhandel Visser & Co., Batavia (cetak litografi Tresling & Co.)",
+   "holder": "Harvard Map Collection (G8074 J3 1880 .P5)",
+   "link": "https://library.harvard.edu/collections/harvard-map-collection",
+   "rights": "Domain publik",
+   "note": "Katalog Harvard mencatat tahun 1880, tetapi pelabuhan Tanjung Priok yang selesai dibangun pada 1883 sudah tergambar. Peta ini kemungkinan terbit pada pertengahan 1880-an. Peta sisipan Meester Cornelis dan legenda tidak ditampilkan karena letaknya bukan di posisi sebenarnya.",
+   "circa": true,
+   "short": "Visser"
+  },
+  {
+   "id": "jkt-1940",
+   "city": "jakarta",
+   "year": 1940,
+   "kind": "allmaps",
+   "allmaps": "16299c1650f79702",
+   "title": "Plattegrond van Batavia",
+   "creator": "G. Kolff & Co., skala 1:20.000",
+   "holder": "Universiteitsbibliotheek Utrecht",
+   "link": "https://cdm21033.contentdm.oclc.org/digital/collection/krt/id/6245",
+   "rights": "Domain publik",
+   "note": "Batavia menjelang akhir masa kolonial: Menteng, Gondangdia, dan Tanjung Priok sudah terbangun.",
+   "short": "Kolff"
+  },
+  {
+   "id": "jkt-1990",
+   "city": "jakarta",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "jkt-2026",
+   "city": "jakarta",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "bdg-1946",
+   "city": "bandung",
+   "year": 1946,
+   "kind": "allmaps",
+   "allmaps": "e7e7e084d20bce78",
+   "title": "Bandoeng guide map",
+   "creator": "Survey Directorate HQ AFNEI, skala 1:10.000",
+   "holder": "Universiteitsbibliotheek Utrecht",
+   "link": "https://cdm21033.contentdm.oclc.org/digital/collection/krt",
+   "rights": "Domain publik",
+   "note": "Disusun dari peta kota 1933 dan 1937, diperbarui dengan foto udara sampai Desember 1945.",
+   "short": "Peta Sekutu"
+  },
+  {
+   "id": "bdg-1950",
+   "city": "bandung",
+   "year": 1950,
+   "kind": "allmaps",
+   "allmaps": "8378e8c1a6376a44",
+   "circa": true,
+   "title": "Bandung",
+   "creator": "N. Visser & Co., skala 1:14.000",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:817207",
+   "rights": "Domain publik",
+   "note": "Tahun terbit sekitar 1950 menurut katalog Leiden.",
+   "short": "Visser"
+  },
+  {
+   "id": "bdg-1990",
+   "city": "bandung",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "bdg-2026",
+   "city": "bandung",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "smg-1909",
+   "city": "semarang",
+   "year": 1909,
+   "kind": "allmaps",
+   "allmaps": "7caa218ba40bbbc2",
+   "title": "Semarang, diukur 1906-1908 (Java 1:25.000, lembar XXI q)",
+   "creator": "Topografische Inrichting, Batavia",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:812923",
+   "rights": "Domain publik",
+   "note": "Peta topografi 1:25.000.",
+   "short": "Topografi"
+  },
+  {
+   "id": "smg-1914",
+   "city": "semarang",
+   "year": 1914,
+   "kind": "allmaps",
+   "allmaps": "47a61b59e6ec6002",
+   "title": "Semarang: spoor- en tramverbindingen",
+   "creator": "De Bussy, Amsterdam, untuk Samarang-Joana Stoomtram",
+   "holder": "Universitaire Bibliotheken Leiden (KIT)",
+   "link": "https://hdl.handle.net/1887.1/item:2012694",
+   "rights": "Domain publik",
+   "note": "Jaringan kereta dan trem kota tahun 1913.",
+   "short": "Peta trem"
+  },
+  {
+   "id": "smg-1990",
+   "city": "semarang",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "smg-2026",
+   "city": "semarang",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "ygy-1903",
+   "city": "yogyakarta",
+   "year": 1903,
+   "kind": "allmaps",
+   "allmaps": "150035baffcea83d",
+   "title": "Platte grond van de hoofdplaats Jogjakarta",
+   "creator": "skala 1:10.000",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:816843",
+   "rights": "Domain publik",
+   "note": "Kraton, benteng Vredeburg, dan kampung-kampung di sekitarnya.",
+   "short": "Peta kota"
+  },
+  {
+   "id": "ygy-1990",
+   "city": "yogyakarta",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "ygy-2026",
+   "city": "yogyakarta",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "skt-1946",
+   "city": "surakarta",
+   "year": 1946,
+   "kind": "allmaps",
+   "allmaps": "cfd947d6e8a3ac80",
+   "title": "Soerakarta",
+   "creator": "Survey Production Centre South East Asia, dicetak Juni 1946",
+   "holder": "Universitaire Bibliotheken Leiden (KIT)",
+   "link": "https://hdl.handle.net/1887.1/item:2012422",
+   "rights": "Domain publik",
+   "note": "Peta militer Sekutu, skala sekitar 1:14.400.",
+   "short": "Peta Sekutu"
+  },
+  {
+   "id": "skt-1990",
+   "city": "surakarta",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "skt-2026",
+   "city": "surakarta",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  }
+ ]
+}

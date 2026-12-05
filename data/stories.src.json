@@ -1,0 +1,94 @@
+{
+ "jakarta": {
+  "lede": "Batavia lahir di muara Ciliwung pada 1619 dan tumbuh menjadi Jakarta yang sekarang. Tujuh lembar peta dan citra satelit di sini merekam perjalanan itu selama hampir 350 tahun.",
+  "story": [
+   {"id": "pembuka", "a": "jkt-1866", "b": "jkt-2026", "center": [106.830, -6.160], "zoom": 13.1,
+    "title": "Satu kota, tujuh lembar peta",
+    "body": ["Setiap peta lama di sini sudah diikat ke koordinat bumi, jadi bisa ditumpuk di atas citra satelit sekarang. Geser garis di tengah peta ke kiri atau ke kanan untuk membandingkan dua tahun.",
+             "Ketelitiannya berbeda-beda. Peta hasil ukur abad ke-19 dan ke-20 cocok sampai puluhan meter, sedangkan peta abad ke-17 dan ke-18 lebih mirip gambar sehingga hanya cocok secara kasar. Gulir ke bawah untuk mengikuti ceritanya, atau ganti tahun di pojok kiri atas dan kanan atas peta kapan saja."]},
+   {"id": "1682", "a": "jkt-1682", "b": "jkt-2026", "center": [106.815, -6.150], "zoom": 12.7,
+    "title": "Kota bertembok di muara Ciliwung",
+    "body": ["VOC mendirikan Batavia pada 1619 di atas reruntuhan Jayakarta. Peta Johan Nieuhof yang terbit pada 1682 memperlihatkan kastel di tepi laut, kota bertembok dengan kanal lurus, dan benteng-benteng kecil yang menjaga jalan dari pedalaman.",
+             "Peta ini dibuat lebih sebagai gambar daripada hasil ukur, sehingga hanya bisa dicocokkan secara kasar. Kota lamanya sekarang menjadi kawasan Kota Tua dan Pasar Ikan."]},
+   {"id": "1733", "a": "jkt-1733", "b": "jkt-2026", "center": [106.795, -6.150], "zoom": 13.0,
+    "title": "Kebun dan kanal di luar tembok",
+    "body": ["Peta terbitan ahli waris Homann di Nürnberg ini menggambar Ommelanden, daerah di luar tembok kota. Lahan di barat dan selatan Batavia dibagi menjadi petak kebun dan sawah yang dibatasi kanal lurus.",
+             "Peta ini digambar seperti lukisan dari udara, dan kota bertemboknya dibuat jauh lebih besar dari ukuran sebenarnya. Jadi yang bisa dibandingkan adalah pola kanal dan kebunnya. Pada masa yang sama, kanal yang tergenang dan tambak di pesisir menjadi sarang nyamuk, dan mulai sekitar 1733 wabah malaria membuat angka kematian di Batavia naik tajam."]},
+   {"id": "1866", "a": "jkt-1866", "b": "jkt-2026", "center": [106.829, -6.172], "zoom": 14.2,
+    "title": "Pusat kota pindah ke Weltevreden",
+    "body": ["Kota lama yang sempit dan tidak sehat akhirnya ditinggalkan. Tembok kota mulai dibongkar pada 1808, dan pusat pemerintahan pindah ke Weltevreden, sekitar 4 km ke selatan.",
+             "Di peta G.P.F. Cronenberg tahun 1866, lapangan Koningsplein kini menjadi Medan Merdeka dengan Monas di tengahnya. Citadel Prins Frederik kini menjadi lokasi Masjid Istiqlal, dan Waterlooplein kini menjadi Lapangan Banteng."]},
+   {"id": "1880", "a": "jkt-1880", "b": "jkt-2026", "center": [106.848, -6.128], "zoom": 12.9,
+    "title": "Rel kereta dan pelabuhan baru",
+    "body": ["Jalur kereta dari Batavia ke Buitenzorg (Bogor) dibuka pada 1873. Pelabuhan lama di muara Ciliwung makin dangkal, sehingga kapal besar harus membuang sauh jauh di tengah laut.",
+             "Pemerintah lalu membangun pelabuhan Tanjung Priok antara 1877 dan 1883, sekitar 8 km di timur laut kota lama. Pelabuhan baru itu sudah tergambar di pojok kanan atas peta ini, lengkap dengan rel yang menghubungkannya ke kota."]},
+   {"id": "1940", "a": "jkt-1940", "b": "jkt-2026", "center": [106.835, -6.195], "zoom": 14.0,
+    "title": "Menteng, kota taman di selatan",
+    "body": ["Menjelang akhir masa kolonial, Batavia sudah meluas jauh ke selatan. Menteng dirancang sebagai kawasan hunian sejak 1910-an, dengan jalan melengkung, taman, dan rumah berhalaman luas.",
+             "Bandingkan peta 1940 dengan citra sekarang. Pola jalan Menteng hampir sama seperti sekitar 85 tahun lalu, padahal kota di sekelilingnya sudah jauh berubah."]},
+   {"id": "1990", "a": "jkt-1990", "b": "jkt-2026", "center": [106.840, -6.170], "zoom": 11.6,
+    "title": "Kota yang meluas cepat",
+    "body": ["Pada Sensus 1990, penduduk Jakarta tercatat sekitar 8,3 juta jiwa. Citra Landsat 5 dari masa itu masih memperlihatkan sawah dan kebun di pinggir timur dan barat kota.",
+             "Geser garisnya untuk melihat berapa banyak lahan hijau itu yang sekarang sudah menjadi permukiman, jalan tol, dan kawasan industri."]},
+   {"id": "pesisir", "a": "jkt-1866", "b": "jkt-2026", "center": [106.808, -6.118], "zoom": 13.4, "overlay": "coast1866",
+    "title": "Daratan baru di pesisir utara",
+    "body": ["Perubahan yang paling mudah dilihat justru ada di pantai. Garis putus-putus di peta adalah garis pantai pada 1866 yang kami gambar ulang dari peta Cronenberg.",
+             "Di sepanjang sekitar 8 km pesisir, dari Muara Karang sampai Muara Ancol, ada sekitar 5,3 km² daratan yang dulu masih laut. Pulau reklamasi di Pantai Indah Kapuk dan terminal peti kemas di Kalibaru menambah daratan lagi di luar cakupan peta 1866."]}
+  ]
+ },
+ "bandung": {
+  "lede": "Bandung di dataran tinggi Priangan pada masa revolusi, direkam oleh peta tentara Sekutu tahun 1946 dan peta kota sekitar 1950.",
+  "story": [
+   {"id": "1946", "a": "bdg-1946", "b": "bdg-2026", "center": [107.610, -6.912], "zoom": 13.4,
+    "title": "Peta panduan tentara Sekutu",
+    "body": ["Peta ini disusun dari peta kota tahun 1933 dan 1937, lalu diperbarui dengan foto udara sampai Desember 1945. Tidak lama setelah itu, pada Maret 1946, sebagian Bandung selatan dibakar dalam peristiwa yang dikenal sebagai Bandung Lautan Api.",
+             "Jalan Asia Afrika, alun-alun, dan rel kereta yang membelah kota masih mudah dikenali di citra sekarang."]},
+   {"id": "1950", "a": "bdg-1950", "b": "bdg-2026", "center": [107.612, -6.905], "zoom": 13.2,
+    "title": "Bandung sekitar 1950",
+    "body": ["Peta kota terbitan N. Visser & Co. ini menunjukkan Bandung pada tahun-tahun awal kemerdekaan.",
+             "Bandingkan dengan citra Landsat sekitar 1990 dan Sentinel-2 sekarang untuk melihat bagaimana kota mengisi cekungan Bandung."]},
+   {"id": "1990", "a": "bdg-1990", "b": "bdg-2026", "center": [107.612, -6.912], "zoom": 12.0,
+    "title": "Dari 1990 ke sekarang",
+    "body": ["Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Lahan hijau di pinggir kota banyak yang sudah menjadi permukiman."]}
+  ]
+ },
+ "semarang": {
+  "lede": "Semarang, kota pelabuhan di pantai utara Jawa Tengah, pada awal abad ke-20.",
+  "story": [
+   {"id": "1909", "a": "smg-1909", "b": "smg-2026", "center": [110.420, -6.970], "zoom": 13.2,
+    "title": "Peta topografi 1909",
+    "body": ["Peta topografi skala 1:25.000 ini diukur pada 1906 sampai 1908. Kota lama berkembang di sekitar Kali Semarang, dengan pelabuhan di muaranya dan perbukitan Candi di selatan.",
+             "Pesisir utara Semarang sekarang menghadapi penurunan tanah dan banjir rob, jadi perbandingan garis pantai di sini menarik untuk diperhatikan."]},
+   {"id": "1914", "a": "smg-1914", "b": "smg-2026", "center": [110.420, -6.980], "zoom": 13.4,
+    "title": "Jaringan kereta dan trem",
+    "body": ["Peta terbitan De Bussy untuk perusahaan trem Samarang-Joana ini memperlihatkan jaringan kereta dan trem kota sekitar 1913. Peta ini hanya diikat dengan 3 titik, jadi letaknya perkiraan."]},
+   {"id": "1990", "a": "smg-1990", "b": "smg-2026", "center": [110.420, -6.990], "zoom": 12.0,
+    "title": "Dari 1990 ke sekarang",
+    "body": ["Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru."]}
+  ]
+ },
+ "yogyakarta": {
+  "lede": "Yogyakarta pada 1903, dengan Kraton sebagai pusat kota.",
+  "story": [
+   {"id": "1903", "a": "ygy-1903", "b": "ygy-2026", "center": [110.364, -7.800], "zoom": 14.6,
+    "title": "Kota di sekitar Kraton",
+    "body": ["Peta kota skala 1:10.000 ini berpusat pada Kraton Yogyakarta, diapit alun-alun utara dan selatan. Benteng Vredeburg berdiri di ujung selatan jalan yang sekarang menjadi Malioboro.",
+             "Sumbu jalan dari Kraton ke utara masih bisa diikuti dengan jelas di citra sekarang."]},
+   {"id": "1990", "a": "ygy-1990", "b": "ygy-2026", "center": [110.365, -7.790], "zoom": 12.4,
+    "title": "Dari 1990 ke sekarang",
+    "body": ["Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota tumbuh terutama ke utara, ke arah Sleman."]}
+  ]
+ },
+ "surakarta": {
+  "lede": "Surakarta pada 1946, kota dua istana di sebelah barat Bengawan Solo.",
+  "story": [
+   {"id": "1946", "a": "skt-1946", "b": "skt-2026", "center": [110.822, -7.572], "zoom": 13.8,
+    "title": "Peta militer Sekutu 1946",
+    "body": ["Peta yang dicetak Survey Production Centre South East Asia pada Juni 1946 ini memperlihatkan Surakarta dengan dua istananya, Kasunanan dan Mangkunegaran.",
+             "Peta ini diikat dengan 16 titik, tetapi selisihnya masih cukup besar. Gunakan untuk melihat pola kota secara umum, dan jangan untuk mengukur jarak."]},
+   {"id": "1990", "a": "skt-1990", "b": "skt-2026", "center": [110.822, -7.565], "zoom": 12.4,
+    "title": "Dari 1990 ke sekarang",
+    "body": ["Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru."]}
+  ]
+ }
+}

@@ -1,0 +1,269 @@
+/* Peta Lama (oldmap.geoai.id): swipe-compare old maps and satellite images, with a scroll story per city. */
+(function () {
+  "use strict";
+  var STYLES = { light: "https://tiles.openfreemap.org/styles/positron", dark: "https://tiles.openfreemap.org/styles/dark" };
+  var $ = function (s) { return document.querySelector(s); };
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+
+  var S = { cat: null, byId: {}, city: null, a: null, b: null, mode: "swipe", split: 0.5, fade: 0.65, labels: false,
+            overlay: null, chapter: -1, theme: store.get("oldmap-theme") || "auto", styleKey: null };
+  var stage = $("#stage"), panel = $("#panel"), mapA, mapB, observer, chapterLock = 0;
+
+  /* ---------- theme ---------- */
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function resolved() { return S.theme === "auto" ? (mq.matches ? "dark" : "light") : S.theme; }
+  function applyTheme() {
+    var t = resolved(); document.documentElement.dataset.theme = t;
+    if (mapA && S.styleKey !== t) { S.styleKey = t; [mapA, mapB].forEach(function (m) { m.__ready = false; m.setStyle(STYLES[t], { diff: false }); }); }
+  }
+  mq.addEventListener("change", function () { if (S.theme === "auto") applyTheme(); });
+  $("#theme").value = S.theme;
+  $("#theme").addEventListener("change", function (e) { S.theme = e.target.value; store.set("oldmap-theme", S.theme); applyTheme(); });
+
+  /* ---------- labels for layers ---------- */
+  function yearLabel(L) { return (L.circa ? "sekitar " : "") + L.year; }
+  var BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+  function monthYear(d) { var p = d.split("-"); return BULAN[+p[1] - 1] + " " + p[0]; }
+  function credit(L) {
+    if (L.kind === "s2" || L.kind === "landsat") return L.title + " " + L.dates[0].slice(0, 4) + " sampai " + L.dates[L.dates.length - 1].slice(0, 4);
+    return L.short + " " + L.year + ", " + L.holder.replace(/ \(.*\)$/, "");
+  }
+  function accuracy(L) {
+    if (L.kind === "s2" || L.kind === "landsat") return "";
+    var who = L.kind === "local" ? "Diikat GEOAI" : "Titik kontrol dari Allmaps";
+    if (L.gcp <= 3) return who + ", " + L.gcp + " titik. Dengan 3 titik, selisihnya tidak dapat dihitung, jadi anggap letaknya perkiraan.";
+    return who + ", " + L.gcp + " titik, selisih rata-rata " + Math.round(L.rmse_m) + " m (terbesar " + Math.round(L.max_m) + " m).";
+  }
+
+  /* ---------- maps ---------- */
+  // rasters go above every fill and line of the basemap (buildings, roads) and below its top block of labels
+  function firstSymbol(m) {
+    var ls = m.getStyle().layers.filter(function (l) { return l.id !== "old" && l.id.indexOf("coast") !== 0; }), last = -1;
+    ls.forEach(function (l, i) { if (l.type !== "symbol") last = i; });
+    return ls[last + 1] && ls[last + 1].id;
+  }
+  function setLabels(m) {
+    m.getStyle().layers.forEach(function (l) {
+      if (l.type !== "symbol" || l.id.indexOf("coast") === 0) return;
+      m.setLayoutProperty(l.id, "visibility", S.labels ? "visible" : "none");
+      if (S.labels && l.layout && l.layout["text-field"]) {   // labels sit on old maps and imagery, so use white text with a dark halo
+        m.setPaintProperty(l.id, "text-color", "#ffffff"); m.setPaintProperty(l.id, "text-halo-color", "rgba(20,24,28,.85)");
+        m.setPaintProperty(l.id, "text-halo-width", 1.4);
+      }
+    });
+  }
+  function setRaster(m, lid) {
+    if (!m.__ready) return;
+    if (m.getLayer("old")) m.removeLayer("old");
+    if (m.getSource("old")) m.removeSource("old");
+    var L = S.byId[lid]; if (!L) return;
+    m.addSource("old", { type: "raster", tileSize: 256, bounds: L.bounds, minzoom: L.minzoom, maxzoom: L.maxzoom,
+      tiles: [location.origin + "/tiles/" + L.id + "/{z}/{x}/{y}.webp?v=" + S.cat.version] });
+    m.addLayer({ id: "old", type: "raster", source: "old", paint: { "raster-fade-duration": 150 } }, firstSymbol(m));
+  }
+  function setOverlay(m) {
+    ["coast-label", "coast", "coast-casing"].forEach(function (id) { if (m.getLayer(id)) m.removeLayer(id); });
+    if (m.getSource("coast")) m.removeSource("coast");
+    if (S.overlay !== "coast1866") return;
+    m.addSource("coast", { type: "geojson", data: "/data/coast1866.geojson" });
+    m.addLayer({ id: "coast-casing", type: "line", source: "coast", paint: { "line-color": "#1d2327", "line-width": 5, "line-opacity": 0.45 } });
+    m.addLayer({ id: "coast", type: "line", source: "coast", paint: { "line-color": "#ffffff", "line-width": 2.5, "line-dasharray": [2, 1.4] } });
+    m.addLayer({ id: "coast-label", type: "symbol", source: "coast", layout: { "symbol-placement": "line", "text-field": "Garis pantai 1866",
+      "text-font": ["Noto Sans Regular"], "text-size": 13, "text-offset": [0, -1] },
+      paint: { "text-color": "#ffffff", "text-halo-color": "#1d2327", "text-halo-width": 1.4 } });
+  }
+  function decorate(m, side) {
+    setRaster(m, side === "a" ? S.a : S.b); setOverlay(m); setLabels(m);
+  }
+  function makeMap(el, side) {
+    var m = new maplibregl.Map({ container: el, style: STYLES[resolved()], center: [106.826, -6.152], zoom: 12, minZoom: 8, maxZoom: 18,
+      attributionControl: side === "b" ? { compact: true } : false, dragRotate: false, pitchWithRotate: false, fadeDuration: 0 });
+    m.touchZoomRotate.disableRotation();
+    m.on("style.load", function () { m.__ready = true; decorate(m, side); });
+    m.on("error", function (e) { if (!(e && e.error && /404|Failed to fetch/.test(String(e.error.message || e.error.status)))) console.warn(e && e.error); });
+    return m;
+  }
+  function syncMaps(a, b) {
+    var busy = false;
+    function link(from, to) {
+      from.on("move", function () {
+        if (busy) return; busy = true;
+        to.jumpTo({ center: from.getCenter(), zoom: from.getZoom(), bearing: from.getBearing(), pitch: from.getPitch() });
+        busy = false;
+      });
+    }
+    link(a, b); link(b, a);
+  }
+
+  /* ---------- swipe / fade ---------- */
+  function layout() {
+    var w = stage.clientWidth, x = Math.round(S.split * w);
+    $("#divider").style.left = x + "px";
+    var el = $("#mapA");
+    if (S.mode === "swipe") { el.style.clipPath = "inset(0 " + (w - x) + "px 0 0)"; el.style.opacity = 1; }
+    else { el.style.clipPath = "none"; el.style.opacity = S.fade; }
+    stage.classList.toggle("fade", S.mode === "fade");
+  }
+  function setMode(mode) {
+    S.mode = mode;
+    document.querySelectorAll("#mode button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.mode === mode); });
+    $("#fadeWrap").hidden = mode !== "fade"; layout();
+  }
+  document.querySelectorAll("#mode button").forEach(function (b) { b.addEventListener("click", function () { setMode(b.dataset.mode); }); });
+  $("#fade").addEventListener("input", function (e) { S.fade = e.target.value / 100; layout(); });
+  $("#labels").addEventListener("click", function () {
+    S.labels = !S.labels; this.setAttribute("aria-pressed", S.labels); [mapA, mapB].forEach(function (m) { if (m.__ready) setLabels(m); });
+  });
+  (function drag() {
+    var h = $("#handle"), on = false;
+    function at(ev) { var r = stage.getBoundingClientRect(); S.split = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width)); layout(); }
+    h.addEventListener("pointerdown", function (ev) { on = true; h.setPointerCapture(ev.pointerId); stage.classList.add("dragging"); ev.preventDefault(); });
+    h.addEventListener("pointermove", function (ev) { if (on) at(ev); });
+    function end() { on = false; stage.classList.remove("dragging"); }
+    h.addEventListener("pointerup", end); h.addEventListener("pointercancel", end);
+    h.addEventListener("keydown", function (ev) {
+      var d = ev.key === "ArrowLeft" ? -0.04 : ev.key === "ArrowRight" ? 0.04 : 0;
+      if (d) { S.split = Math.min(1, Math.max(0, S.split + d)); layout(); ev.preventDefault(); }
+    });
+  })();
+  new ResizeObserver(function () { layout(); if (mapA) { mapA.resize(); mapB.resize(); } }).observe(stage);
+
+  /* ---------- pickers ---------- */
+  function cityLayers() { return S.cat.layers.filter(function (L) { return L.city === S.city.id; }).sort(function (x, y) { return x.year - y.year; }); }
+  function fillPickers() {
+    ["A", "B"].forEach(function (k) {
+      var sel = $("#pick" + k);
+      sel.innerHTML = cityLayers().map(function (L) { return '<option value="' + L.id + '">' + esc(yearLabel(L) + ", " + L.short) + "</option>"; }).join("");
+    });
+  }
+  function showPick(k, lid) {
+    var L = S.byId[lid]; $("#pick" + k).value = lid;
+    $("#pick" + k + "Year").textContent = L.year; $("#pick" + k + "Name").textContent = L.short;
+  }
+  function setSide(side, lid, keepHash) {
+    if (!S.byId[lid]) return;
+    S[side] = lid; showPick(side.toUpperCase(), lid);
+    var m = side === "a" ? mapA : mapB; if (m && m.__ready) setRaster(m, lid);
+    $("#credit").textContent = "Kiri: " + credit(S.byId[S.a] || S.byId[lid]) + ". Kanan: " + credit(S.byId[S.b] || S.byId[lid]) + ".";
+    if (!keepHash) writeHash();
+  }
+  $("#pickA").addEventListener("change", function (e) { setSide("a", e.target.value); });
+  $("#pickB").addEventListener("change", function (e) { setSide("b", e.target.value); });
+
+  /* ---------- story ---------- */
+  function setOverlayAll(o) { S.overlay = o || null; [mapA, mapB].forEach(function (m) { if (m.__ready) setOverlay(m); }); }
+  function activate(i, instant) {
+    var ch = S.city.story[i]; if (!ch) return;
+    S.chapter = i;
+    document.querySelectorAll(".ch").forEach(function (el) { el.classList.toggle("on", +el.dataset.i === i); });
+    setSide("a", ch.a, true); setSide("b", ch.b, true); setOverlayAll(ch.overlay);
+    if (S.mode !== "swipe") setMode("swipe");
+    S.split = 0.5; layout();
+    var cam = { center: ch.center, zoom: ch.zoom, bearing: 0, pitch: 0 };
+    if (instant) mapB.jumpTo(cam); else mapB.flyTo(Object.assign(cam, { duration: 1800, essential: true }));
+    writeHash();
+  }
+  function sourcesHTML() {
+    return '<section class="block"><h3>Sumber peta dan citra</h3><ul class="src">' + cityLayers().map(function (L) {
+      var sat = L.kind === "s2" || L.kind === "landsat";
+      var when = sat ? monthYear(L.dates[0]) + " sampai " + monthYear(L.dates[L.dates.length - 1]) + ", " + L.dates.length + " tanggal perekaman." : "";
+      var acc = accuracy(L);
+      return '<li><div class="y">' + L.year + '</div><div><p class="t"><a href="' + esc(L.link) + '" target="_blank" rel="noopener">' + esc(L.title) + "</a></p>" +
+        "<p>" + esc(L.creator) + ". " + esc(L.holder) + ". " + esc(L.rights) + ".</p>" +
+        "<p>" + esc(L.note) + (when ? " " + esc(when) : "") + "</p>" +
+        (acc ? "<p>" + esc(acc) + (L.georef ? ' <a href="' + esc(L.georef) + '" target="_blank" rel="noopener">Lihat titik kontrol</a>' : "") + "</p>" : "") +
+        "</div></li>";
+    }).join("") + "</ul></section>";
+  }
+  var METHOD = '<section class="block"><h3>Cara peta ini disusun</h3>' +
+    "<p>Peta lama diambil dari koleksi digital perpustakaan dan arsip melalui IIIF, dan kami hanya memakai yang berstatus domain publik. " +
+    "Titik kontrolnya berasal dari anotasi georeferensi di Allmaps, kecuali peta Cronenberg 1866 yang kami ikat sendiri. " +
+    "Setiap peta ditransformasi secara afin (polinomial orde 1), jadi bagian yang jauh dari titik kontrol bisa sedikit bergeser.</p>" +
+    "<p>Citra sekitar 1990 adalah median piksel bebas awan Landsat 5 TM (USGS Collection 2), dan citra terbaru adalah median piksel bebas awan " +
+    "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenStreetMap melalui OpenFreeMap.</p></section>";
+  function renderCity() {
+    var C = S.city;
+    document.querySelectorAll(".cities button").forEach(function (b) { b.setAttribute("aria-current", b.dataset.city === C.id); });
+    var h = '<p class="lede">' + esc(C.lede) + "</p>";
+    C.story.forEach(function (ch, i) {
+      var A = S.byId[ch.a], B = S.byId[ch.b];
+      h += '<section class="ch" data-i="' + i + '" tabindex="0"><p class="eyebrow">' + esc(yearLabel(A)) + " dan " + esc(yearLabel(B)) + "</p>" +
+        "<h2>" + esc(ch.title) + "</h2>" + ch.body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
+        (ch.overlay === "coast1866" ? '<p class="key"><i></i>Garis pantai 1866, digambar ulang GEOAI dari peta Cronenberg</p>' : "") + "</section>";
+    });
+    h += sourcesHTML() + METHOD + '<p class="foot">Disusun oleh <a href="https://geoai.id" target="_blank" rel="noopener">GEOAI</a>, Desember 2026.</p><div class="spacer"></div>';
+    $("#story").innerHTML = h;
+    fillPickers();
+    document.querySelectorAll(".ch").forEach(function (el) {
+      el.addEventListener("click", function () { lockScroll(); activate(+el.dataset.i); });
+      el.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { lockScroll(); activate(+el.dataset.i); } });
+    });
+    observeChapters();
+  }
+  function lockScroll() { chapterLock = Date.now() + 900; }
+  function observeChapters() {
+    if (observer) observer.disconnect();
+    observer = new IntersectionObserver(function (entries) {
+      if (Date.now() < chapterLock) return;
+      entries.forEach(function (en) { if (en.isIntersecting) { var i = +en.target.dataset.i; if (i !== S.chapter) activate(i); } });
+    }, { root: panel, rootMargin: "-40% 0px -55% 0px", threshold: 0 });
+    document.querySelectorAll(".ch").forEach(function (el) { observer.observe(el); });
+  }
+  function setCity(id, fromHash) {
+    var C = S.cat.cities.filter(function (c) { return c.id === id; })[0] || S.cat.cities[0];
+    S.city = C; S.chapter = -1; renderCity(); lockScroll(); panel.scrollTop = 0;
+    if (!fromHash) activate(0, false);
+  }
+
+  /* ---------- hash: #kota/kiri/kanan/zoom/lat/lon ---------- */
+  var hashTimer;
+  function writeHash() {
+    clearTimeout(hashTimer);
+    hashTimer = setTimeout(function () {
+      if (!mapB || !S.city) return;
+      var c = mapB.getCenter();
+      history.replaceState(null, "", "#" + [S.city.id, S.a, S.b, mapB.getZoom().toFixed(2), c.lat.toFixed(5), c.lng.toFixed(5)].join("/"));
+    }, 250);
+  }
+  function readHash() {
+    var p = location.hash.replace(/^#/, "").split("/");
+    if (p.length < 3) return null;
+    return { city: p[0], a: p[1], b: p[2], zoom: +p[3], lat: +p[4], lng: +p[5] };
+  }
+
+  /* ---------- boot ---------- */
+  fetch("/data/catalog.json").then(function (r) { return r.json(); }).then(function (cat) {
+    S.cat = cat; cat.layers.forEach(function (L) { S.byId[L.id] = L; });
+    $("#cities").innerHTML = cat.cities.map(function (c) {
+      return '<button type="button" data-city="' + c.id + '">' + esc(c.name) + "</button>";
+    }).join("");
+    document.querySelectorAll(".cities button").forEach(function (b) {
+      b.addEventListener("click", function () { if (b.dataset.city !== S.city.id) setCity(b.dataset.city); });
+    });
+    S.styleKey = resolved();
+    mapB = makeMap("mapB", "b"); mapA = makeMap("mapA", "a");
+    mapB.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
+    mapB.addControl(new maplibregl.ScaleControl({ maxWidth: 100 }), "bottom-right");
+    syncMaps(mapA, mapB);
+    mapB.once("load", function () {
+      if (stage.clientWidth < 640) { var at = document.querySelector("#mapB .maplibregl-ctrl-attrib"); if (at) at.classList.remove("maplibregl-compact-show"); }
+    });
+    window.__oldmap = { mapA: mapA, mapB: mapB, S: S };
+    mapB.on("moveend", writeHash);
+    var h = readHash(), C = h && cat.cities.filter(function (c) { return c.id === h.city; })[0];
+    if (C && S.byId[h.a] && S.byId[h.b]) {
+      setCity(C.id, true); setSide("a", h.a, true); setSide("b", h.b, true);
+      if (isFinite(h.zoom) && isFinite(h.lat) && isFinite(h.lng)) mapB.jumpTo({ center: [h.lng, h.lat], zoom: h.zoom });
+      else mapB.jumpTo({ center: C.center, zoom: C.zoom });
+    } else {
+      setCity(cat.cities[0].id, true); activate(0, true);
+    }
+    layout();
+  }).catch(function (e) {
+    $("#story").innerHTML = '<p class="lede">Katalog peta gagal dimuat. Coba muat ulang halaman.</p>'; console.error(e);
+  });
+})();

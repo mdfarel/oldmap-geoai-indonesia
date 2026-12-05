@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+data/iiif/*.jpg
+data/work/
+data/qa/
+data/allmaps/thumb/
+tiles/
+public/tiles/
