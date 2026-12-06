@@ -117,8 +117,8 @@ button, select, input { font: inherit; color: inherit; }
   overflow-x: auto; scrollbar-width: none; }
 .citybar::-webkit-scrollbar { display: none; }
 .citybar .short { display: none; }
-/* eleven cities do not fit between the two pickers below about 1900 px: drop the bar below them, wrapping if needed */
-@media (min-width: 861px) and (max-width: 1899px) {
+/* thirteen cities do not fit between the two pickers below about 2150 px: drop the bar below them, wrapping if needed */
+@media (min-width: 861px) and (max-width: 2149px) {
   .citybar { top: 62px; width: max-content; max-width: calc(100% - 24px); overflow: visible; }
   .citybar .seg { flex-wrap: wrap; justify-content: center; }
 }

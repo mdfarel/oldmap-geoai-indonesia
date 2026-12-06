@@ -556,5 +556,77 @@
     ]
    }
   ]
+ },
+ "ambon": {
+  "lede": "Ambon tumbuh di sisi selatan Teluk Ambon, di sekitar Benteng Victoria yang direbut VOC dari Portugis pada 1605.",
+  "story": [
+   {
+    "id": "1914",
+    "a": "amb-1914",
+    "b": "amb-2026",
+    "center": [
+     128.213,
+     -3.677
+    ],
+    "zoom": 13.2,
+    "title": "Teluk Ambon di peta laut",
+    "icon": "benteng",
+    "body": [
+     "Peta laut Inggris ini pertama terbit pada 1896 dan diperbarui pada 1914 dari peta pemerintah Hindia Belanda tahun 1911. Kota Amboina tergambar di sekitar Benteng Victoria, dengan dermaga batu bara di Wainitu dan kebun cengkih di lereng bukit.",
+     "Di utara kota, Teluk Ambon menyempit di antara Poka dan Galala sebelum melebar lagi menjadi teluk dalam. Sejak 2016, Jembatan Merah Putih melintas tepat di bagian sempit itu."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "amb-1990",
+    "b": "amb-2026",
+    "center": [
+     128.205,
+     -3.672
+    ],
+    "zoom": 12.4,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Permukiman kini menyambung di sepanjang pantai dari Galala sampai Amahusu, naik ke lereng bukit di belakang kota, dan meluas di Poka, Rumah Tiga, dan Passo di sekitar teluk dalam."
+    ]
+   }
+  ]
+ },
+ "banjarmasin": {
+  "lede": "Banjarmasin tumbuh di pertemuan Sungai Martapura dan Barito. Kesultanan Banjar bermula di Kuin, di tepi sungai di utara kota.",
+  "story": [
+   {
+    "id": "1916",
+    "a": "bjm-1916",
+    "b": "bjm-2026",
+    "center": [
+     114.597,
+     -3.318
+    ],
+    "zoom": 14.3,
+    "title": "Kota di atas sungai dan kanal",
+    "icon": "kanal",
+    "body": [
+     "Peta sketsa skala 1:20.000 ini diukur pada 1901 dan diperbarui pada 1916 oleh Topografische Inrichting di Batavia. Pusat kota ada di sekitar Fort Tatas, di tepi barat Sungai Martapura, lengkap dengan barak, penjara, kantor pos, dan Pasar Sudimampir.",
+     "Bekas Fort Tatas kini ditempati Masjid Raya Sabilal Muhtadin. Hampir semua kampung di peta berjajar di tepi sungai dan kanal, sementara lahan di antaranya masih kosong."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "bjm-1990",
+    "b": "bjm-2026",
+    "center": [
+     114.6,
+     -3.31
+    ],
+    "zoom": 12.2,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota yang dulu terpusat di tepi Martapura kini meluas ke utara sampai Sungai Andai dan ke tenggara di sepanjang Jalan Ahmad Yani, di atas bekas sawah dan lahan basah."
+    ]
+   }
+  ]
  }
 }

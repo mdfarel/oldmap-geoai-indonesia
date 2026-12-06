@@ -1,0 +1,83 @@
+{
+ "file": "data/iiif/bjm-1916.jpg, from scripts/fetch_commons.py (Wikimedia Commons, from the National Library of Australia, original size)",
+ "note": "River junctions, a canal and a meander matched to OpenStreetMap. Barito bank and Pulau Kembang left out: both moved. A sketch map: Basirih and Mantuil in the south-west sit up to about 700 m off and were not forced to fit.",
+ "method": "polynomial",
+ "keep": [
+  [
+   [
+    165,
+    140
+   ],
+   [
+    4810,
+    140
+   ],
+   [
+    4810,
+    4430
+   ],
+   [
+    165,
+    4430
+   ]
+  ]
+ ],
+ "cut": [],
+ "gcp": [
+  {
+   "name": "Fort Tatas, river at Jalan Veteran",
+   "px": [
+    2620,
+    2490
+   ],
+   "lonlat": [
+    114.5938,
+    -3.3201
+   ]
+  },
+  {
+   "name": "Kuin and Alalak channel junction",
+   "px": [
+    1455,
+    1375
+   ],
+   "lonlat": [
+    114.5692,
+    -3.2939
+   ]
+  },
+  {
+   "name": "Alalak loop bottom",
+   "px": [
+    1710,
+    655
+   ],
+   "lonlat": [
+    114.5773,
+    -3.2761
+   ]
+  },
+  {
+   "name": "Sungai Lulut",
+   "px": [
+    3950,
+    2350
+   ],
+   "lonlat": [
+    114.6259,
+    -3.3186
+   ]
+  },
+  {
+   "name": "Martapura bend at Benua Anyar bridge",
+   "px": [
+    3260,
+    1740
+   ],
+   "lonlat": [
+    114.6092,
+    -3.3042
+   ]
+  }
+ ]
+}

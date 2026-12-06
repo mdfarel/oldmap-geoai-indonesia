@@ -45,7 +45,8 @@ for C in cat["cities"]:
                             query={"eo:cloud_cover": {"lt": CFG["cc"]}, **CFG["q"]}).items())
     from shapely.geometry import shape, box
     city_box = box(*C["bbox"])   # keep scenes whose footprint covers most of the city, not ones that only graze its edge
-    items = [i for i in items if shape(i.geometry).intersection(city_box).area > 0.5 * city_box.area]
+    cover = float(os.environ.get("OLDMAP_COVER", 0.5))   # lower it when the city straddles two tiles (Ambon)
+    items = [i for i in items if shape(i.geometry).intersection(city_box).area > cover * city_box.area]
     items = sorted(items, key=lambda i: i.properties["eo:cloud_cover"])[:CFG["n"]]
     def read(it):
         out = []

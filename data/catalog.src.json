@@ -175,6 +175,38 @@
     125.0,
     1.66
    ]
+  },
+  {
+   "id": "ambon",
+   "name": "Ambon",
+   "old": "Amboina",
+   "center": [
+    128.18,
+    -3.7
+   ],
+   "zoom": 12.6,
+   "bbox": [
+    128.0,
+    -3.83,
+    128.3,
+    -3.58
+   ]
+  },
+  {
+   "id": "banjarmasin",
+   "name": "Banjarmasin",
+   "old": "Bandjermasin",
+   "center": [
+    114.59,
+    -3.315
+   ],
+   "zoom": 13.2,
+   "bbox": [
+    114.52,
+    -3.4,
+    114.68,
+    -3.22
+   ]
   }
  ],
  "layers": [
@@ -738,6 +770,86 @@
   {
    "id": "mdo-2026",
    "city": "manado",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "amb-1914",
+   "city": "ambon",
+   "year": 1914,
+   "kind": "local",
+   "title": "Eastern Archipelago, Amboina Island, Amboina Bay (Admiralty Chart 2611)",
+   "creator": "Kantor Hidrografi Inggris, dari peta pemerintah Hindia Belanda 1911",
+   "holder": "Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2611_Amboina_Bay,_Published_1896,_New_Edition_1914.jpg",
+   "rights": "Domain publik",
+   "note": "Peta laut, jadi daratan hanya digambar di tepi pantai dan perbukitan. Diikat GEOAI dengan 8 titik kontrol di tanjung, selat antara Poka dan Galala, dan Benteng Victoria. Kotak judul dan dua peta sisipan dipotong.",
+   "short": "Admiralty"
+  },
+  {
+   "id": "amb-1990",
+   "city": "ambon",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "amb-2026",
+   "city": "ambon",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "bjm-1916",
+   "city": "banjarmasin",
+   "year": 1916,
+   "kind": "local",
+   "title": "Schetskaart van de hoofdplaats Bandjermasin en omliggend terrein, 1:20.000",
+   "creator": "Topografische Inrichting, Batavia",
+   "holder": "Wikimedia Commons (dari National Library of Australia)",
+   "link": "https://commons.wikimedia.org/wiki/File:Peta_Banjarmasin_1916.jpg",
+   "rights": "Domain publik",
+   "note": "Peta sketsa skala 1:20.000, diukur 1901 dan diperbarui 1916. Diikat GEOAI dengan 5 titik kontrol di pertemuan sungai dan kanal. Karena dibuat sebagai sketsa, bagian barat daya (Basirih sampai Mantuil) bisa meleset sampai sekitar 700 m.",
+   "short": "Topografische Inrichting"
+  },
+  {
+   "id": "bjm-1990",
+   "city": "banjarmasin",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "bjm-2026",
+   "city": "banjarmasin",
    "year": 2026,
    "kind": "s2",
    "title": "Citra Sentinel-2",

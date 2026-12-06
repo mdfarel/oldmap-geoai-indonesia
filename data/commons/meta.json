@@ -100,5 +100,27 @@
   "Artist": "U.S. Army Map Service",
   "LicenseShortName": "Public domain",
   "ImageDescription": "Celebes 1:200,000, sheet 90-91-92/XIII-XIV Menado, second edition 1943"
+ },
+ "amb-1914": {
+  "title": "File:Admiralty Chart No 2611 Amboina Bay, Published 1896, New Edition 1914.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2611_Amboina_Bay,_Published_1896,_New_Edition_1914.jpg",
+  "w": 10842,
+  "h": 8184,
+  "DateTimeOriginal": "1896-10-31",
+  "Credit": "Scan of original Admiralty Chart",
+  "Artist": "Hydrographic Office, London",
+  "LicenseShortName": "Public domain",
+  "ImageDescription": "Amboina Bay, from the Netherlands Government chart of 1911; published 1896, new edition 1914"
+ },
+ "bjm-1916": {
+  "title": "File:Peta Banjarmasin 1916.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peta_Banjarmasin_1916.jpg",
+  "w": 5000,
+  "h": 4570,
+  "DateTimeOriginal": "1916",
+  "Credit": "National Library of Australia",
+  "Artist": "Topografische Inrichting, Batavia",
+  "LicenseShortName": "Public domain",
+  "ImageDescription": "Schetskaart van de hoofdplaats Bandjermasin en omliggend terrein, 1:20,000; surveyed 1901, revised September 1916"
  }
 }
