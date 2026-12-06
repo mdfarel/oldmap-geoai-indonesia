@@ -188,7 +188,7 @@
     "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenStreetMap melalui OpenFreeMap.</p></section>";
   function renderCity() {
     var C = S.city;
-    document.querySelectorAll(".cities button").forEach(function (b) { b.setAttribute("aria-current", b.dataset.city === C.id); });
+    document.querySelectorAll("#cities button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.city === C.id); });
     var h = '<p class="lede">' + esc(C.lede) + "</p>" + (C.guide ? '<p class="guide">' + esc(C.guide) + "</p>" : "");
     C.story.forEach(function (ch, i) {
       var A = S.byId[ch.a], B = S.byId[ch.b];
@@ -266,9 +266,10 @@
   fetch("/data/catalog.json").then(function (r) { return r.json(); }).then(function (cat) {
     S.cat = cat; cat.layers.forEach(function (L) { S.byId[L.id] = L; });
     $("#cities").innerHTML = cat.cities.map(function (c) {
-      return '<button type="button" data-city="' + c.id + '">' + esc(c.name) + "</button>";
+      var sh = { yogyakarta: "Yogya", surakarta: "Solo" }[c.id];
+      return '<button type="button" data-city="' + c.id + '">' + (sh ? '<span class="long">' + esc(c.name) + '</span><span class="short">' + sh + "</span>" : esc(c.name)) + "</button>";
     }).join("");
-    document.querySelectorAll(".cities button").forEach(function (b) {
+    document.querySelectorAll("#cities button").forEach(function (b) {
       b.addEventListener("click", function () { if (b.dataset.city !== S.city.id) setCity(b.dataset.city); });
     });
     S.styleKey = resolved();
