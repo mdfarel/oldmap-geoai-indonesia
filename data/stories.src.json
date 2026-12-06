@@ -484,5 +484,77 @@
     ]
    }
   ]
+ },
+ "padang": {
+  "lede": "Padang tumbuh di muara Batang Arau, di kaki bukit yang oleh Belanda disebut Apenberg dan kini dikenal sebagai Gunung Padang.",
+  "story": [
+   {
+    "id": "1894",
+    "a": "pdg-1894",
+    "b": "pdg-2026",
+    "center": [
+     100.383,
+     -0.988
+    ],
+    "zoom": 13.6,
+    "title": "Pelabuhan baru di Teluk Bayur",
+    "icon": "peta",
+    "body": [
+     "Peta laut Inggris ini disalin dari peta pemerintah Batavia tahun 1894. Kota Padang hanya tampak di sudut utara, di tepi Batang Arau. Kapal besar saat itu berlabuh di perairan terbuka di depan muara.",
+     "Di selatan tergambar Emmahaven yang baru selesai dibangun, lengkap dengan dermaga, stasiun, dan rel. Pelabuhan ini dibangun untuk mengapalkan batu bara Ombilin dari Sawahlunto. Sekarang namanya Pelabuhan Teluk Bayur, dan teluk yang di peta disebut Koninginne Bay kini dikenal sebagai Teluk Bayur."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "pdg-1990",
+    "b": "pdg-2026",
+    "center": [
+     100.365,
+     -0.95
+    ],
+    "zoom": 12.2,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota meluas ke utara di sepanjang pantai dan ke timur sampai kaki perbukitan."
+    ]
+   }
+  ]
+ },
+ "manado": {
+  "lede": "Manado berada di teluk di ujung utara Sulawesi, menghadap Pulau Manado Tua dan Bunaken, dengan Gunung Klabat dan Lokon di belakangnya.",
+  "story": [
+   {
+    "id": "1943",
+    "a": "mdo-1943",
+    "b": "mdo-2026",
+    "center": [
+     124.86,
+     1.5
+    ],
+    "zoom": 11.2,
+    "title": "Peta Angkatan Darat Amerika",
+    "icon": "grid",
+    "body": [
+     "Lembar skala 1:200.000 ini dicetak Army Map Service Amerika Serikat pada 1943 dari peta jalan Minahasa serta peta sketsa topografi dan geologi buatan Belanda. Saat itu Manado sudah diduduki Jepang sejak Januari 1942.",
+     "Skalanya kecil, jadi kota Manado hanya tampil sebagai satu blok abu-abu di tepi teluk. Lembar ini juga disusun dari peta sketsa, sehingga letak pulau dan pantainya bisa meleset sekitar 1 km. Yang bisa dibandingkan adalah bentuk teluk, sungai, jalan utama, dan pulau-pulau di Teluk Manado."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "mdo-1990",
+    "b": "mdo-2026",
+    "center": [
+     124.835,
+     1.49
+    ],
+    "zoom": 12.6,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Di sepanjang Jalan Piere Tendean, pantai Teluk Manado sudah direklamasi untuk kawasan pertokoan."
+    ]
+   }
+  ]
  }
 }

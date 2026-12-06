@@ -143,6 +143,38 @@
     104.86,
     -2.92
    ]
+  },
+  {
+   "id": "padang",
+   "name": "Padang",
+   "old": "Padang",
+   "center": [
+    100.362,
+    -0.975
+   ],
+   "zoom": 12.9,
+   "bbox": [
+    100.3,
+    -1.08,
+    100.42,
+    -0.88
+   ]
+  },
+  {
+   "id": "manado",
+   "name": "Manado",
+   "old": "Menado",
+   "center": [
+    124.84,
+    1.49
+   ],
+   "zoom": 12.4,
+   "bbox": [
+    124.7,
+    1.38,
+    125.0,
+    1.66
+   ]
   }
  ],
  "layers": [
@@ -626,6 +658,86 @@
   {
    "id": "plb-2026",
    "city": "palembang",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "pdg-1894",
+   "city": "padang",
+   "year": 1894,
+   "kind": "local",
+   "title": "Sumatra West Coast, Koninginne Bay and Padang Road (Admiralty Chart 212)",
+   "creator": "Kantor Hidrografi Inggris, dari peta pemerintah Batavia 1894",
+   "holder": "Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_212_Koninginne_Bay_and_Padang_Road,_Published_1894.jpg",
+   "rights": "Domain publik",
+   "note": "Peta laut, jadi daratan hanya digambar di tepi pantai. Diikat GEOAI dengan titik kontrol di pantai, muara, dan pelabuhan. Kotak judul dipotong.",
+   "short": "Admiralty"
+  },
+  {
+   "id": "pdg-1990",
+   "city": "padang",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "pdg-2026",
+   "city": "padang",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "mdo-1943",
+   "city": "manado",
+   "year": 1943,
+   "kind": "local",
+   "title": "Celebes 1:200.000, lembar Menado",
+   "creator": "Army Map Service, Angkatan Darat Amerika Serikat, dari peta jalan Minahasa serta peta sketsa topografi dan geologi Belanda",
+   "holder": "Wikimedia Commons (dari University of Texas Libraries)",
+   "link": "https://commons.wikimedia.org/wiki/File:Map_by_the_US_Army_Map_Service_-_Menado_-_celebes_-_txu-pclmaps-oclc-6563664-celebes-sheet_90-92_13-14.jpg",
+   "rights": "Domain publik",
+   "note": "Peta topografi skala kecil, jadi kota Manado hanya tampil sebagai satu blok. Diikat GEOAI dengan 20 titik di pulau, tanjung, pantai, dan muara sungai. Lembar ini disusun dari peta sketsa, jadi selisihnya rata-rata sekitar 860 m.",
+   "short": "Army Map Service"
+  },
+  {
+   "id": "mdo-1990",
+   "city": "manado",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "mdo-2026",
+   "city": "manado",
    "year": 2026,
    "kind": "s2",
    "title": "Citra Sentinel-2",

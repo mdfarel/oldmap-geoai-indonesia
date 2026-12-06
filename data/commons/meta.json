@@ -78,5 +78,27 @@
   "Artist": "Topographische Inrichting (Batavia)",
   "LicenseShortName": "Public domain",
   "ImageDescription": "Palembang, 1:5000, surveyed 1914-1915"
+ },
+ "pdg-1894": {
+  "title": "File:Admiralty Chart No 212 Koninginne Bay and Padang Road, Published 1894.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_212_Koninginne_Bay_and_Padang_Road,_Published_1894.jpg",
+  "w": 8148,
+  "h": 10910,
+  "DateTimeOriginal": "1894-12-24",
+  "Credit": "Scan of original Admiralty Chart",
+  "Artist": "Hydrographic Office, London",
+  "LicenseShortName": "Public domain",
+  "ImageDescription": "Koninginne Bay and Padang Road, from a Batavian Government chart 1894"
+ },
+ "mdo-1943": {
+  "title": "File:Map by the US Army Map Service - Menado - celebes - txu-pclmaps-oclc-6563664-celebes-sheet 90-92 13-14.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Map_by_the_US_Army_Map_Service_-_Menado_-_celebes_-_txu-pclmaps-oclc-6563664-celebes-sheet_90-92_13-14.jpg",
+  "w": 3899,
+  "h": 3528,
+  "DateTimeOriginal": "1943",
+  "Credit": "University of Texas Libraries",
+  "Artist": "U.S. Army Map Service",
+  "LicenseShortName": "Public domain",
+  "ImageDescription": "Celebes 1:200,000, sheet 90-91-92/XIII-XIV Menado, second edition 1943"
  }
 }

@@ -117,9 +117,10 @@ button, select, input { font: inherit; color: inherit; }
   overflow-x: auto; scrollbar-width: none; }
 .citybar::-webkit-scrollbar { display: none; }
 .citybar .short { display: none; }
-/* nine cities do not fit between the two pickers below about 1600 px: drop the bar below them */
-@media (min-width: 861px) and (max-width: 1599px) {
-  .citybar { top: 62px; width: max-content; max-width: calc(100% - 24px); }
+/* eleven cities do not fit between the two pickers below about 1900 px: drop the bar below them, wrapping if needed */
+@media (min-width: 861px) and (max-width: 1899px) {
+  .citybar { top: 62px; width: max-content; max-width: calc(100% - 24px); overflow: visible; }
+  .citybar .seg { flex-wrap: wrap; justify-content: center; }
 }
 .dock { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 5; display: flex; align-items: center; gap: 8px;
   padding: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow); }

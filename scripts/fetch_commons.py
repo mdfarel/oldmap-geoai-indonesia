@@ -3,7 +3,7 @@ Pixel coordinates in data/iiif/<layer>.gcp.json refer to the image size fetched 
 import json, os, sys, time, urllib.parse, urllib.request
 UA = {"User-Agent": "oldmap.geoai.id georeference build (https://oldmap.geoai.id)"}
 WIDTH = {"sby-1905": 3840, "sby-1929": 3840, "sby-1943": 3840, "mks-1903": None,
-         "mdn-1913": 3840, "mdn-1945": 3840, "plb-1915": 3840}   # Commons serves thumbs up to 3840 px; None = original file
+         "mdn-1913": 3840, "mdn-1945": 3840, "plb-1915": 3840, "pdg-1894": None, "mdo-1943": None}   # Commons serves thumbs up to 3840 px; None = original file
 meta = json.load(open("data/commons/meta.json")); only = set(sys.argv[1:])
 def get(u):
     for k in range(5):

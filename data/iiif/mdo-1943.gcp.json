@@ -1,0 +1,248 @@
+{
+ "file": "data/iiif/mdo-1943.jpg, from scripts/fetch_commons.py (Wikimedia Commons, AMS T541 sheet Menado 1943)",
+ "note": "Islands, capes, coast villages and the Tondano mouth matched to OpenStreetMap, affine fit. The printed graticule (longitudes east of Batavia) places the sheet about 1.5 km too far west, so it is not used. The sheet was compiled from Dutch sketch maps and its shapes are off by up to 1-2 km (Bangka, Talise); a second-order fit overfits. Margins dropped.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "P. Menado Toewa, island centre (summit 822 m)",
+   "px": [
+    1190,
+    1670
+   ],
+   "lonlat": [
+    124.699,
+    1.632
+   ]
+  },
+  {
+   "name": "P. Boenaken, west tip",
+   "px": [
+    1356,
+    1702
+   ],
+   "lonlat": [
+    124.7364,
+    1.621
+   ]
+  },
+  {
+   "name": "P. Boenaken, southeast tip",
+   "px": [
+    1532,
+    1806
+   ],
+   "lonlat": [
+    124.781,
+    1.596
+   ]
+  },
+  {
+   "name": "P. Siladen",
+   "px": [
+    1616,
+    1670
+   ],
+   "lonlat": [
+    124.8024,
+    1.632
+   ]
+  },
+  {
+   "name": "P. Manterawoe (Mantehage), south tip",
+   "px": [
+    1499,
+    1435
+   ],
+   "lonlat": [
+    124.767,
+    1.693
+   ]
+  },
+  {
+   "name": "P. Naeng Besar (Nain), summit",
+   "px": [
+    1577,
+    1083
+   ],
+   "lonlat": [
+    124.7936,
+    1.783
+   ]
+  },
+  {
+   "name": "P. Talisei, north tip",
+   "px": [
+    2751,
+    744
+   ],
+   "lonlat": [
+    125.097,
+    1.887
+   ]
+  },
+  {
+   "name": "P. Talisei, south tip",
+   "px": [
+    2584,
+    1016
+   ],
+   "lonlat": [
+    125.05,
+    1.806
+   ]
+  },
+  {
+   "name": "P. Kinabohoetan",
+   "px": [
+    2744,
+    898
+   ],
+   "lonlat": [
+    125.0956,
+    1.8376
+   ]
+  },
+  {
+   "name": "P. Gangga, south tip",
+   "px": [
+    2602,
+    1215
+   ],
+   "lonlat": [
+    125.051,
+    1.76
+   ]
+  },
+  {
+   "name": "P. Bangka, north tip",
+   "px": [
+    2913,
+    867
+   ],
+   "lonlat": [
+    125.135,
+    1.8464
+   ]
+  },
+  {
+   "name": "P. Bangka, south tip",
+   "px": [
+    2992,
+    1289
+   ],
+   "lonlat": [
+    125.1504,
+    1.735
+   ]
+  },
+  {
+   "name": "P. Bangka, east tip",
+   "px": [
+    3127,
+    1040
+   ],
+   "lonlat": [
+    125.187,
+    1.783
+   ]
+  },
+  {
+   "name": "P. Lembeh, southwest tip",
+   "px": [
+    3150,
+    2615
+   ],
+   "lonlat": [
+    125.1675,
+    1.389
+   ]
+  },
+  {
+   "name": "K. Tondano mouth at Menado",
+   "px": [
+    1782,
+    2209
+   ],
+   "lonlat": [
+    124.844,
+    1.495
+   ]
+  },
+  {
+   "name": "Tg. Pisok, west tip",
+   "px": [
+    1590,
+    1954
+   ],
+   "lonlat": [
+    124.8056,
+    1.5704
+   ]
+  },
+  {
+   "name": "coast at Meras",
+   "px": [
+    1666,
+    2010
+   ],
+   "lonlat": [
+    124.816,
+    1.55
+   ]
+  },
+  {
+   "name": "coast at Molas",
+   "px": [
+    1702,
+    2042
+   ],
+   "lonlat": [
+    124.829,
+    1.54
+   ]
+  },
+  {
+   "name": "coast at Kalasei",
+   "px": [
+    1478,
+    2350
+   ],
+   "lonlat": [
+    124.768,
+    1.459
+   ]
+  },
+  {
+   "name": "Tiwoho",
+   "px": [
+    1722,
+    1860
+   ],
+   "lonlat": [
+    124.8384,
+    1.5924
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    379,
+    252
+   ],
+   [
+    3600,
+    247
+   ],
+   [
+    3618,
+    2835
+   ],
+   [
+    408,
+    2841
+   ]
+  ]
+ ],
+ "cut": []
+}
