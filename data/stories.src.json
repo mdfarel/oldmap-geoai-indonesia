@@ -292,5 +292,109 @@
     "icon": "satelit"
    }
   ]
+ },
+ "surabaya": {
+  "lede": "Surabaya, salah satu kota pelabuhan terbesar di Hindia Belanda, tumbuh memanjang mengikuti Kalimas dari muara sampai Wonokromo.",
+  "story": [
+   {
+    "id": "1905",
+    "a": "sby-1905",
+    "b": "sby-2026",
+    "center": [
+     112.748,
+     -7.232
+    ],
+    "zoom": 13.2,
+    "title": "Kota di tepi Kalimas",
+    "icon": "topografi",
+    "body": [
+     "Peta topografi skala 1:20.000 ini memperlihatkan Surabaya sebelum Pelabuhan Tanjung Perak dibangun. Kapal masih membuang sauh di Reede, lepas pantai, lalu barang dibawa perahu lewat Kalimas ke gudang di sekitar Jembatan Merah.",
+     "Geser garis ke utara. Daratan tempat dermaga Tanjung Perak berdiri sekarang sebagian besar masih berupa laut dan rawa pantai."
+    ]
+   },
+   {
+    "id": "1929",
+    "a": "sby-1929",
+    "b": "sby-2026",
+    "center": [
+     112.748,
+     -7.262
+    ],
+    "zoom": 12.8,
+    "title": "Pelabuhan baru, kota ke selatan",
+    "icon": "peta",
+    "body": [
+     "Pada denah 1929 kolam-kolam Tanjung Perak sudah lengkap dengan rel yang masuk sampai ke dermaga. Kota juga meluas ke selatan sampai Darmo dan Wonokromo, permukiman baru dengan jalan-jalan lebar.",
+     "Denah ini dibuat untuk pendatang, jadi sungai dan jalan digambar lebih lebar dari aslinya. Pakai untuk melihat susunan kota, bukan untuk mengukur."
+    ]
+   },
+   {
+    "id": "1943",
+    "a": "sby-1943",
+    "b": "sby-2026",
+    "center": [
+     112.748,
+     -7.245
+    ],
+    "zoom": 13.0,
+    "title": "Peta militer masa perang",
+    "icon": "grid",
+    "body": [
+     "Peta ini dibuat unit pemetaan Angkatan Darat Inggris pada 1943, ketika Surabaya berada di bawah pendudukan Jepang. Yang ditandai adalah hal penting bagi militer: pelabuhan, rel, lapangan terbang, pabrik, rumah sakit, sampai lokasi yang diduga kamp tawanan perang.",
+     "Dua tahun kemudian, pada November 1945, kota yang sama menjadi medan Pertempuran Surabaya."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "sby-1990",
+    "b": "sby-2026",
+    "center": [
+     112.74,
+     -7.26
+    ],
+    "zoom": 12.0,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Di timur laut, Jembatan Suramadu yang dibuka pada 2009 kini menghubungkan Surabaya dengan Madura."
+    ]
+   }
+  ]
+ },
+ "makassar": {
+  "lede": "Makassar, kota pelabuhan di pantai barat Sulawesi Selatan, berawal dari Benteng Rotterdam di tepi laut.",
+  "story": [
+   {
+    "id": "1903",
+    "a": "mks-1903",
+    "b": "mks-2026",
+    "center": [
+     119.414,
+     -5.136
+    ],
+    "zoom": 13.6,
+    "title": "Peta laut Makassar Road",
+    "icon": "peta",
+    "body": [
+     "Peta laut Inggris ini disurvei pada 1844 dan diperbarui sampai 1903. Daratannya dibiarkan kosong, tetapi kota di sekitar Benteng Rotterdam, garis pantai, dan gosong karang di depannya tergambar rinci.",
+     "Geser garis di sekitar Pantai Losari. Pantai 1903 berada di sisi timur, sedangkan di depannya sekarang berdiri daratan reklamasi Center Point of Indonesia."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "mks-1990",
+    "b": "mks-2026",
+    "center": [
+     119.42,
+     -5.13
+    ],
+    "zoom": 12.2,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Reklamasi di pesisir barat dan Makassar New Port di utara kota tampak jelas."
+    ]
+   }
+  ]
  }
 }

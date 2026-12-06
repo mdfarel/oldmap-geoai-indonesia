@@ -21,8 +21,15 @@
     if (mapA && S.styleKey !== t) { S.styleKey = t; [mapA, mapB].forEach(function (m) { m.__ready = false; m.setStyle(STYLES[t], { diff: false }); }); }
   }
   mq.addEventListener("change", function () { if (S.theme === "auto") applyTheme(); });
-  $("#theme").value = S.theme;
-  $("#theme").addEventListener("change", function (e) { S.theme = e.target.value; store.set("oldmap-theme", S.theme); applyTheme(); });
+  var THEME_ICON = { auto: "otomatis", light: "terang", dark: "gelap" };
+  function markTheme() {
+    document.querySelectorAll("#theme button").forEach(function (b) { b.setAttribute("aria-checked", b.dataset.theme === S.theme); });
+  }
+  document.querySelectorAll("#theme button").forEach(function (b) {
+    b.setAttribute("role", "radio"); b.innerHTML = (window.OLDMAP_ICONS || {})[THEME_ICON[b.dataset.theme]] || b.title;
+    b.addEventListener("click", function () { S.theme = b.dataset.theme; store.set("oldmap-theme", S.theme); markTheme(); applyTheme(); });
+  });
+  markTheme();
 
   /* ---------- labels for layers ---------- */
   function yearLabel(L) { return (L.circa ? "sekitar " : "") + L.year; }
@@ -192,8 +199,7 @@
     var h = '<p class="lede">' + esc(C.lede) + "</p>" + (C.guide ? '<p class="guide">' + esc(C.guide) + "</p>" : "");
     C.story.forEach(function (ch, i) {
       var A = S.byId[ch.a], B = S.byId[ch.b];
-      var ic = (window.OLDMAP_ICONS || {})[ch.icon || "peta"] || "";
-      h += '<section class="ch" data-i="' + i + '" tabindex="0">' + (ic ? '<span class="ico">' + ic + "</span>" : "") + '<p class="eyebrow">' + esc(yearLabel(A)) + " dan " + esc(yearLabel(B)) + "</p>" +
+      h += '<section class="ch" data-i="' + i + '" tabindex="0"><p class="eyebrow">' + esc(yearLabel(A)) + " dan " + esc(yearLabel(B)) + "</p>" +
         "<h2>" + esc(ch.title) + "</h2>" + ch.body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
         (ch.overlay === "coast1866" ? '<p class="key"><i></i>Garis pantai 1866, digambar ulang GEOAI dari peta Cronenberg</p>' : "") + "</section>";
     });

@@ -19,15 +19,21 @@ def spec(L):
         g = [(*f["properties"]["resourceCoords"], *f["geometry"]["coordinates"]) for f in a["body"]["features"]]
         pts = re.search(r'points="([^"]+)"', a["target"]["selector"]["value"]).group(1)
         poly = [tuple(map(float, p.split(","))) for p in pts.split()]
-        return img, g, [poly], CUTS.get(L['id'], [])
-    # jkt-1866: GEOAI's own 4-point georeference of Cronenberg; neatline rectangle, inset + legend block left out
+        k = json.load(open(f"data/iiif/{L['id']}.size.json"))["scale"]   # image may be downsampled from the IIIF full size
+        g = [(px * k, py * k, lon, lat) for px, py, lon, lat in g]; poly = [(x * k, y * k) for x, y in poly]
+        return img, g, [poly], CUTS.get(L['id'], []), (["METHOD=GCP_POLYNOMIAL"] if L.get("method") == "polynomial" else None)
+    # own georeference (jkt-1866 Cronenberg, Commons sheets): GCPs, keep polygon(s) and cut polygon(s) in the .gcp.json
     j = json.load(open(f"data/iiif/{L['id']}.gcp.json"))
     g = [(*p["px"], *p["lonlat"]) for p in j["gcp"]]
-    return img, g, [[(285, 515), (4590, 515), (4590, 10950), (285, 10950)]], [[(3420, 500), (4600, 500), (4600, 3000), (3420, 3000)]]
+    keep = j.get("keep", [[(285, 515), (4590, 515), (4590, 10950), (285, 10950)]])
+    cut = j.get("cut", [[(3420, 500), (4600, 500), (4600, 3000), (3420, 3000)]])
+    # GDAL 3.12 picks a homography for 4+ GCPs even with order 1; sheets that set "method": "polynomial" get a true affine fit
+    meth = ["METHOD=GCP_POLYNOMIAL"] if j.get("method") == "polynomial" else None
+    return img, g, [[tuple(q) for q in k] for k in keep], [[tuple(q) for q in c] for c in cut], meth
 
 for L in cat["layers"]:
     if L["kind"] not in ("allmaps", "local") or (only and L["id"] not in only): continue
-    lid = L["id"]; img, gcps, keep, cut = spec(L)
+    lid = L["id"]; img, gcps, keep, cut, meth = spec(L)
     im = Image.open(img).convert("RGB"); W, H = im.size
     m = Image.new("L", (W, H), 0); d = ImageDraw.Draw(m)
     for p in keep: d.polygon(p, fill=255)
@@ -44,7 +50,7 @@ for L in cat["layers"]:
     res = np.hypot(*r.T)
     tif = f"data/work/{lid}_3857.tif"
     gdal.Warp(tif, mem, dstSRS="EPSG:3857", polynomialOrder=1, resampleAlg="lanczos", srcAlpha=True, dstAlpha=True,
-              creationOptions=["COMPRESS=DEFLATE", "TILED=YES", "BIGTIFF=IF_SAFER"], multithread=True)
+              creationOptions=["COMPRESS=DEFLATE", "TILED=YES", "BIGTIFF=IF_SAFER"], multithread=True, transformerOptions=meth)
     mb = f"data/work/{lid}.mbtiles"
     if os.path.exists(mb): os.remove(mb)
     gdal.Translate(mb, tif, format="MBTILES", creationOptions=["TILE_FORMAT=WEBP", "QUALITY=80", "ZOOM_LEVEL_STRATEGY=AUTO", "RESAMPLING=CUBIC"])

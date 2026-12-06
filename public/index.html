@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Peta Lama | GEOAI</title>
-<meta name="description" content="Bandingkan peta lama Batavia, Bandung, Semarang, Yogyakarta, dan Surakarta dengan citra satelit sekarang. Peta domain publik yang sudah digeoreferensi, disusun GEOAI.">
+<meta name="description" content="Bandingkan peta lama Batavia, Bandung, Semarang, Yogyakarta, Surakarta, Surabaya, dan Makassar dengan citra satelit sekarang. Peta domain publik yang sudah digeoreferensi, disusun GEOAI.">
 <meta property="og:title" content="Peta Lama | GEOAI">
 <meta property="og:description" content="Geser garis di peta untuk membandingkan Batavia 1682 sampai Jakarta hari ini.">
 <meta property="og:image" content="https://oldmap.geoai.id/assets/og.jpg">
@@ -32,19 +32,17 @@
   <aside class="panel" id="panel" aria-label="Cerita peta">
     <div class="head" id="head">
     <header class="brand">
+      <img class="mark" src="/assets/favicon.svg" alt="" width="28" height="28">
       <a class="logo" href="https://geoai.id" aria-label="GEOAI">
         <img class="logo-on-light" src="/assets/geoai-dark.png" alt="GEOAI" width="77" height="22">
         <img class="logo-on-dark" src="/assets/geoai-light.png" alt="GEOAI" width="77" height="22">
       </a>
       <span class="product">Peta Lama</span>
-      <label class="theme">
-        <span class="sr">Tema</span>
-        <select id="theme">
-          <option value="auto">Otomatis</option>
-          <option value="light">Terang</option>
-          <option value="dark">Gelap</option>
-        </select>
-      </label>
+      <div class="theme" id="theme" role="radiogroup" aria-label="Tampilan">
+        <button type="button" data-theme="auto" title="Otomatis" aria-label="Otomatis"></button>
+        <button type="button" data-theme="light" title="Terang" aria-label="Terang"></button>
+        <button type="button" data-theme="dark" title="Gelap" aria-label="Gelap"></button>
+      </div>
     </header>
     <div class="timeline" id="timeline" role="group" aria-label="Linimasa"></div>
     </div>

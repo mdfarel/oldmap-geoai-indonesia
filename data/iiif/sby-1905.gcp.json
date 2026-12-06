@@ -1,0 +1,15 @@
+{
+ "file": "data/iiif/sby-1905.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px, Leiden item:2012441)",
+ "note": "Matched to OpenStreetMap: Kalimas bends and bridges, Jl. Ambengan rail crossing.",
+ "method": "polynomial",
+ "gcp": [
+  {"name": "petekan bridge (citadelweg)", "px": [2143, 1305], "lonlat": [112.7382, -7.2223]},
+  {"name": "jembatan merah", "px": [2145, 1668], "lonlat": [112.73814, -7.23521]},
+  {"name": "kalimas east bend semut", "px": [2300, 1965], "lonlat": [112.74276, -7.24468]},
+  {"name": "kalimas bend genteng", "px": [2320, 2305], "lonlat": [112.7433, -7.2561]},
+  {"name": "kalimas west bend", "px": [2112, 2265], "lonlat": [112.7373, -7.25416]},
+  {"name": "rail x jl. ambengan", "px": [2610, 2305], "lonlat": [112.7525, -7.2562]}
+ ],
+ "keep": [[[150, 140], [3700, 140], [3700, 2565], [150, 2565]]],
+ "cut": [[[140, 130], [1445, 130], [1445, 755], [140, 755]], [[140, 1760], [965, 1760], [965, 2575], [140, 2575]]]
+}

@@ -1,0 +1,167 @@
+{
+ "file": "data/iiif/sby-1943.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px of File:Java Soerabaja.jpg)",
+ "note": "Matched to OpenStreetMap: Kalimas bends, bridges, stations, Jagir sluice.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "wonokromo sluice (kalimas-jagir split)",
+   "px": [
+    1610,
+    5015
+   ],
+   "lonlat": [
+    112.7399,
+    -7.2998
+   ]
+  },
+  {
+   "name": "petekan (ferwerda) drawbridge",
+   "px": [
+    1560,
+    1640
+   ],
+   "lonlat": [
+    112.7382,
+    -7.2223
+   ]
+  },
+  {
+   "name": "jembatan merah",
+   "px": [
+    1620,
+    2205
+   ],
+   "lonlat": [
+    112.73814,
+    -7.23521
+   ]
+  },
+  {
+   "name": "kalimas west bend alon-alon contong",
+   "px": [
+    1585,
+    2900
+   ],
+   "lonlat": [
+    112.73724,
+    -7.25356
+   ]
+  },
+  {
+   "name": "kalimas east bend semut",
+   "px": [
+    1810,
+    2570
+   ],
+   "lonlat": [
+    112.74276,
+    -7.24468
+   ]
+  },
+  {
+   "name": "gubeng station",
+   "px": [
+    2160,
+    3520
+   ],
+   "lonlat": [
+    112.752,
+    -7.2652
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    226,
+    150
+   ],
+   [
+    3393,
+    150
+   ],
+   [
+    3393,
+    5450
+   ],
+   [
+    226,
+    5450
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    2560,
+    140
+   ],
+   [
+    3400,
+    140
+   ],
+   [
+    3400,
+    1560
+   ],
+   [
+    2560,
+    1560
+   ]
+  ],
+  [
+   [
+    2730,
+    3400
+   ],
+   [
+    3400,
+    3400
+   ],
+   [
+    3400,
+    5140
+   ],
+   [
+    2730,
+    5140
+   ]
+  ],
+  [
+   [
+    220,
+    4370
+   ],
+   [
+    830,
+    4370
+   ],
+   [
+    830,
+    4990
+   ],
+   [
+    220,
+    4990
+   ]
+  ],
+  [
+   [
+    220,
+    5180
+   ],
+   [
+    640,
+    5180
+   ],
+   [
+    640,
+    5460
+   ],
+   [
+    220,
+    5460
+   ]
+  ]
+ ]
+}

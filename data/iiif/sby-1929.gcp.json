@@ -1,0 +1,142 @@
+{
+ "file": "data/iiif/sby-1929.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px, BnF btv1b531728814)",
+ "note": "Matched to OpenStreetMap: Kalimas bends and bridges, Gubeng station, Ampel mosque, Jagir sluice.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "wonokromo sluice",
+   "px": [
+    2290,
+    5915
+   ],
+   "lonlat": [
+    112.7399,
+    -7.2998
+   ]
+  },
+  {
+   "name": "petekan bridge (citadelweg)",
+   "px": [
+    2283,
+    1950
+   ],
+   "lonlat": [
+    112.7382,
+    -7.2223
+   ]
+  },
+  {
+   "name": "jembatan merah",
+   "px": [
+    2270,
+    2640
+   ],
+   "lonlat": [
+    112.73814,
+    -7.23521
+   ]
+  },
+  {
+   "name": "kalimas east bend semut",
+   "px": [
+    2440,
+    3040
+   ],
+   "lonlat": [
+    112.74276,
+    -7.24468
+   ]
+  },
+  {
+   "name": "kalimas west bend alon-alon contong",
+   "px": [
+    2215,
+    3440
+   ],
+   "lonlat": [
+    112.73724,
+    -7.25356
+   ]
+  },
+  {
+   "name": "gubeng station",
+   "px": [
+    2985,
+    4150
+   ],
+   "lonlat": [
+    112.752,
+    -7.2652
+   ]
+  },
+  {
+   "name": "masjid ampel",
+   "px": [
+    2517,
+    2300
+   ],
+   "lonlat": [
+    112.7428,
+    -7.23
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    1060,
+    570
+   ],
+   [
+    3750,
+    570
+   ],
+   [
+    3750,
+    6165
+   ],
+   [
+    1060,
+    6165
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    2835,
+    430
+   ],
+   [
+    3760,
+    430
+   ],
+   [
+    3760,
+    1240
+   ],
+   [
+    2835,
+    1240
+   ]
+  ],
+  [
+   [
+    1972,
+    3862
+   ],
+   [
+    2302,
+    3862
+   ],
+   [
+    2302,
+    4008
+   ],
+   [
+    1972,
+    4008
+   ]
+  ]
+ ]
+}

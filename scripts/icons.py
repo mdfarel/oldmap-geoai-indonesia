@@ -91,6 +91,27 @@ icon("trem", [[(6, 14), (94, 14)], [(42, 30), (50, 14)], [(58, 30), (50, 14)], [
 icon("grid", [[(36, 10), (36, 90)], [(64, 10), (64, 90)], [(10, 36), (90, 36)], [(10, 64), (90, 64)], arc(50, 50, 12, 0, 360)],
      dots=[(50, 50, 4)], closed=[[(10, 10), (90, 10), (90, 90), (10, 90)]], sw=3)
 
+# theme switch: auto (half-inked circle), light (sun), dark (crescent)
+half=[(50 + 30 * math.cos(math.radians(a)), 50 + 30 * math.sin(math.radians(a))) for a in range(90, 271, 6)]
+icon("otomatis", [[(50, 20), (50, 80)], [(42, 26), (42, 74)], [(34, 34), (34, 66)]], closed=[arc(50, 50, 30, 0, 360)[:-1]], sw=6)
+rays=[[(50 + 30 * math.cos(math.radians(a)), 50 + 30 * math.sin(math.radians(a))), (50 + 42 * math.cos(math.radians(a)), 50 + 42 * math.sin(math.radians(a)))] for a in range(0, 360, 45)]
+icon("terang", rays, closed=[arc(50, 50, 17, 0, 360)[:-1]], sw=6)
+moon=arc(50, 50, 32, 60, 300, 30) + arc(66, 50, 26, 220, 140, 30)[::1]
+def crescent(c1=(50, 50), r1=32, c2=(66, 40), r2=26):
+    d = math.dist(c1, c2); a = (r1**2 - r2**2 + d**2) / (2 * d); h = math.sqrt(r1**2 - a**2)
+    mx = c1[0] + a * (c2[0] - c1[0]) / d; my = c1[1] + a * (c2[1] - c1[1]) / d
+    P = [(mx + h * (c2[1] - c1[1]) / d, my - h * (c2[0] - c1[0]) / d), (mx - h * (c2[1] - c1[1]) / d, my + h * (c2[0] - c1[0]) / d)]
+    ang = lambda c, p: math.degrees(math.atan2(p[1] - c[1], p[0] - c[0]))
+    a0, a1 = ang(c1, P[0]), ang(c1, P[1]); b0, b1 = ang(c2, P[1]), ang(c2, P[0])
+    while a1 < a0: a1 += 360
+    outer = [(c1[0] + r1 * math.cos(math.radians(a0 + (a1 - a0) * k / 40)), c1[1] + r1 * math.sin(math.radians(a0 + (a1 - a0) * k / 40))) for k in range(41)]
+    if (a1 - a0) < 180: outer = [(c1[0] + r1 * math.cos(math.radians(a0 - (360 - (a1 - a0)) * k / 40)), c1[1] + r1 * math.sin(math.radians(a0 - (360 - (a1 - a0)) * k / 40))) for k in range(41)]
+    while b1 > b0: b1 -= 360
+    inner = [(c2[0] + r2 * math.cos(math.radians(b0 + (b1 - b0) * k / 30)), c2[1] + r2 * math.sin(math.radians(b0 + (b1 - b0) * k / 30))) for k in range(31)]
+    if abs(b1 - b0) > 180: inner = [(c2[0] + r2 * math.cos(math.radians(b0 + (b1 - b0 + 360) * k / 30)), c2[1] + r2 * math.sin(math.radians(b0 + (b1 - b0 + 360) * k / 30))) for k in range(31)]
+    return outer + inner[1:-1]
+icon("gelap", [], closed=[crescent()], sw=6)
+
 open("public/assets/icons.js", "w").write("window.OLDMAP_ICONS=" + json.dumps(ICONS) + ";\n")
 # favicon: ink map on paper
 fav = ICONS["peta"].replace('viewBox="0 0 100 100"', 'viewBox="-8 -8 116 116"').replace('stroke-width="3.2"', 'stroke-width="7"').replace("currentColor", "#1d2327")
