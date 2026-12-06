@@ -701,5 +701,57 @@
     ]
    }
   ]
+ },
+ "kupang": {
+  "lede": "Kupang tumbuh di sekitar Benteng Concordia yang didirikan VOC pada 1653 di tepi Teluk Kupang, di ujung barat Pulau Timor. Kini Kupang menjadi ibu kota Nusa Tenggara Timur.",
+  "story": [
+   {
+    "id": "1912",
+    "a": "kpg-1912",
+    "b": "kpg-2026",
+    "center": [
+     123.5775,
+     -10.1605
+    ],
+    "zoom": 15.6,
+    "title": "Benteng, syahbandar, dan rumah residen",
+    "icon": "benteng",
+    "body": [
+     "Denah Kupang Road skala 1:10.000 ini terbit dalam peta laut Inggris tahun 1916, disalin dari denah pemerintah Belanda tahun 1912. Suar di ujung Benteng Concordia menjadi titik acuan bujur untuk seluruh peta. Kantor syahbandar berdiri di seberang muara sungai, dan rumah residen sedikit ke darat.",
+     "Kompleks benteng kini menjadi markas Yonif 743, sedangkan muara di sebelahnya masuk kawasan Kota Lama. Garis pantai antara Batu Kepala dan Benteng Concordia hampir tidak berubah."
+    ]
+   },
+   {
+    "id": "1926",
+    "a": "kpg-1926",
+    "b": "kpg-2026",
+    "center": [
+     123.6,
+     -10.165
+    ],
+    "zoom": 13.0,
+    "title": "Kota kecil di antara kampung",
+    "icon": "topografi",
+    "body": [
+     "Lembar 1:100.000 dari pengukuran cepat Topografische Dienst tahun 1926 memperlihatkan Koepang sebagai kota kecil di pesisir. Kampung seperti Airmata, Fatoefeto, Kampoengbaroe, Oëbofoe, dan Oësapa masih terpisah oleh ladang dan semak. Kini semuanya berada di dalam kota.",
+     "Lembar aslinya ditempel di kain dalam enam panel. Celah di antara panel dibuat transparan, dan salah satunya memotong kota lama, jadi bagian itu lebih jelas dilihat pada denah 1912."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "kpg-1990",
+    "b": "kpg-2026",
+    "center": [
+     123.61,
+     -10.18
+    ],
+    "zoom": 12.3,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota yang dulu menempel di pesisir antara Kota Lama dan Oesapa kini menyebar ke selatan di atas perbukitan kapur dan ke timur sampai Bandara El Tari."
+    ]
+   }
+  ]
  }
 }

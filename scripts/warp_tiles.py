@@ -10,7 +10,10 @@ cat = json.load(open("data/catalog.src.json"))
 only = set(sys.argv[1:])
 # parts of a sheet that are not at their true place (insets, legends), in source pixels
 CUTS = {"jkt-1880": [[(4500, 5100), (6420, 5100), (6420, 7280), (4500, 7280)],   # inset of Meester Cornelis
-                     [(5420, 2300), (6430, 2300), (6430, 3130), (5420, 3130)]]}  # legend
+                     [(5420, 2300), (6430, 2300), (6430, 3130), (5420, 3130)]],  # legend
+        # cloth seams between the six mounted panels of the 1926 Timor sheet
+        "kpg-1926": [[(826, 0), (856, 0), (856, 2994), (826, 2994)], [(1654, 0), (1681, 0), (1681, 2994), (1654, 2994)],
+                     [(0, 1492), (2504, 1492), (2504, 1518), (0, 1518)]]}
 
 def spec(L):
     img = f"data/iiif/{L['id']}.jpg"
