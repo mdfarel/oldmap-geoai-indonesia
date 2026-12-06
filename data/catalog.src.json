@@ -207,6 +207,38 @@
     114.68,
     -3.22
    ]
+  },
+  {
+   "id": "pontianak",
+   "name": "Pontianak",
+   "old": "Pontijanak",
+   "center": [
+    109.335,
+    -0.03
+   ],
+   "zoom": 13.0,
+   "bbox": [
+    109.25,
+    -0.12,
+    109.42,
+    0.04
+   ]
+  },
+  {
+   "id": "denpasar",
+   "name": "Denpasar",
+   "old": "Den Pasar",
+   "center": [
+    115.23,
+    -8.7
+   ],
+   "zoom": 12.4,
+   "bbox": [
+    115.13,
+    -8.82,
+    115.31,
+    -8.6
+   ]
   }
  ],
  "layers": [
@@ -850,6 +882,87 @@
   {
    "id": "bjm-2026",
    "city": "banjarmasin",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "pon-1889",
+   "city": "pontianak",
+   "year": 1889,
+   "kind": "allmaps",
+   "allmaps": "c8e2f4c67e5c16cb",
+   "title": "Residentie Wester-Afdeeling van Borneo, Blad III Pontijanak (weg- en rivierkaart)",
+   "creator": "Topographisch Bureau, Batavia; diukur 1886 sampai 1888",
+   "holder": "Universiteitsbibliotheek Vrije Universiteit Amsterdam",
+   "link": "https://vu.contentdm.oclc.org/digital/collection/krt/id/2226",
+   "rights": "Domain publik",
+   "note": "Peta jalan dan sungai skala 1:50.000, diukur 1886 sampai 1888. Titik kontrol dari anotasi Allmaps. Tepi atas lembar berada tepat di utara khatulistiwa, jadi sebagian Siantan di seberang sungai terpotong.",
+   "short": "Topographisch Bureau"
+  },
+  {
+   "id": "pon-1990",
+   "city": "pontianak",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "pon-2026",
+   "city": "pontianak",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "dps-1963",
+   "city": "denpasar",
+   "year": 1963,
+   "kind": "local",
+   "title": "Bali South-East Coast, Pantai Timur and Rede Sanur (Admiralty Chart 946)",
+   "creator": "Kantor Hidrografi Inggris, dari survei pemerintah Belanda 1949",
+   "holder": "Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_946_Plans_in_Bali,_Lombok_and_Kangean,_Published_1963.jpg",
+   "rights": "Domain publik",
+   "note": "Peta laut dari survei pemerintah Belanda 1949, jadi daratan hanya digambar di tepi pantai. Diikat GEOAI ke garis lintang dan bujur yang tercetak, lalu digeser sekitar 200 m agar pulau-pulau kecil Nusa Dua dan pantai Sanur pas dengan peta sekarang. Kotak judul dipotong.",
+   "short": "Admiralty"
+  },
+  {
+   "id": "dps-1995",
+   "city": "denpasar",
+   "year": 1995,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m. Arsip Landsat 5 untuk Bali di USGS baru lengkap mulai 1995, jadi lapisan ini memakai rekaman 1995 dan 1996.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "dps-2026",
+   "city": "denpasar",
    "year": 2026,
    "kind": "s2",
    "title": "Citra Sentinel-2",

@@ -22,7 +22,7 @@ CFG = {
                   q={"platform": {"in": ["landsat-5"]}}),
 }[sensor]
 import os   # cloudy cities (Medan) need a looser cloud filter and more scenes to fill every pixel
-CFG["cc"] = int(os.environ.get("OLDMAP_CC", CFG["cc"])); CFG["n"] = int(os.environ.get("OLDMAP_N", CFG["n"]))
+CFG["dt"] = os.environ.get("OLDMAP_DT", CFG["dt"]); CFG["cc"] = int(os.environ.get("OLDMAP_CC", CFG["cc"])); CFG["n"] = int(os.environ.get("OLDMAP_N", CFG["n"]))
 to3857 = Transformer.from_crs(4326, 3857, always_xy=True)
 
 def refl(it, a):

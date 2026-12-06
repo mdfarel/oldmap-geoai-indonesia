@@ -628,5 +628,78 @@
     ]
    }
   ]
+ },
+ "pontianak": {
+  "lede": "Pontianak berdiri pada 1771 sebagai kesultanan di pertemuan Sungai Kapuas Kecil dan Sungai Landak. Garis khatulistiwa melintas sekitar 3 km di utara pusat kota.",
+  "story": [
+   {
+    "id": "1889",
+    "a": "pon-1889",
+    "b": "pon-2026",
+    "center": [
+     109.36,
+     -0.031
+    ],
+    "zoom": 14.0,
+    "title": "Kota di simpang tiga sungai",
+    "icon": "kraton",
+    "body": [
+     "Lembar Pontijanak ini bagian dari peta jalan dan sungai Keresidenan Borneo Bagian Barat berskala 1:50.000. Topographisch Bureau di Batavia mengukurnya pada 1886 sampai 1888 dan menerbitkannya pada 1889.",
+     "Rumah residen dan kampung seperti Kantor, Darat, dan Kebon Tjina ada di tepi barat Sungai Kapuas Kecil. Keraton sultan berada di Kampung Dalam, di seberangnya, dekat muara Sungai Landak. Legenda peta memberi huruf M pada kampung Melayu dan C pada kampung Tionghoa."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "pon-1990",
+    "b": "pon-2026",
+    "center": [
+     109.33,
+     -0.045
+    ],
+    "zoom": 12.3,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota meluas ke selatan dan barat daya di atas lahan gambut. Jalan dan rumah baru mengikuti parit-parit lurus yang digali tegak lurus dari sungai, sehingga pola kota di pinggiran tampak seperti sisir."
+    ]
+   }
+  ]
+ },
+ "denpasar": {
+  "lede": "Denpasar dan pesisir selatan Bali tumbuh paling cepat setelah pariwisata massal datang pada 1970-an. Sebagian besar perubahannya terjadi di laut dan di teluk, bukan hanya di darat.",
+  "story": [
+   {
+    "id": "1963",
+    "a": "dps-1963",
+    "b": "dps-2026",
+    "center": [
+     115.232,
+     -8.735
+    ],
+    "zoom": 13.3,
+    "title": "Teluk Benoa sebelum reklamasi",
+    "icon": "pesisir",
+    "body": [
+     "Peta laut Admiralty Chart 946 terbit pada 1963 dari survei pemerintah Belanda tahun 1949. Pusat Denpasar berada sedikit di utara tepi peta, ditandai jalan bertulisan To Denpasar. Pesisir Sanur, Kuta, Jimbaran, dan Tanjung Benoa sudah digambar dengan rinci.",
+     "Pulau Serangan di peta masih pulau kecil memanjang di tengah dataran lumpur. Reklamasi pada 1990-an memperluasnya sekitar empat kali lipat dan menyambungkannya ke daratan. Dermaga kecil Udjung di ujung jalan dari utara kini menjadi Pelabuhan Benoa di atas lahan urukan."
+    ]
+   },
+   {
+    "id": "1995",
+    "a": "dps-1995",
+    "b": "dps-2026",
+    "center": [
+     115.215,
+     -8.71
+    ],
+    "zoom": 12.3,
+    "title": "Dari 1995 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Arsip Landsat 5 untuk Bali baru lengkap mulai 1995, jadi bab ini membandingkan citra 1995 sampai 1996 dengan komposit Sentinel-2 terbaru. Landasan bandara di Tuban sudah menjorok ke laut, tetapi Serangan masih berbentuk aslinya.",
+     "Sawah di antara Denpasar, Kuta, dan Sanur kini hampir habis tertutup permukiman. Di Teluk Benoa, jalan tol di atas laut kini melintas di samping hutan mangrove yang masih bertahan."
+    ]
+   }
+  ]
  }
 }

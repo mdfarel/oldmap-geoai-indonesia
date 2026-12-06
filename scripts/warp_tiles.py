@@ -34,7 +34,12 @@ def spec(L):
 for L in cat["layers"]:
     if L["kind"] not in ("allmaps", "local") or (only and L["id"] not in only): continue
     lid = L["id"]; img, gcps, keep, cut, meth = spec(L)
-    im = Image.open(img).convert("RGB"); W, H = im.size
+    im = Image.open(img).convert("RGB")
+    # crop to the keep polygons so the tile extent follows the map, not the whole sheet (Admiralty plans sit on big sheets)
+    xs = [x for k in keep for x, _ in k]; ys = [y for k in keep for _, y in k]
+    ox, oy = max(0, int(min(xs))), max(0, int(min(ys))); im = im.crop((ox, oy, min(im.width, int(max(xs)) + 1), min(im.height, int(max(ys)) + 1)))
+    keep = [[(x - ox, y - oy) for x, y in k] for k in keep]; cut = [[(x - ox, y - oy) for x, y in c] for c in cut]
+    gcps = [(px - ox, py - oy, lon, lat) for px, py, lon, lat in gcps]; W, H = im.size
     m = Image.new("L", (W, H), 0); d = ImageDraw.Draw(m)
     for p in keep: d.polygon(p, fill=255)
     for p in cut: d.polygon(p, fill=0)

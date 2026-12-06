@@ -189,9 +189,9 @@
   }
   var METHOD = '<section class="block"><h3>Cara peta ini disusun</h3>' +
     "<p>Peta lama diambil dari koleksi digital perpustakaan dan arsip melalui IIIF, dan kami hanya memakai yang berstatus domain publik. " +
-    "Titik kontrolnya berasal dari anotasi georeferensi di Allmaps, kecuali peta Cronenberg 1866 yang kami ikat sendiri. " +
+    "Titik kontrolnya berasal dari anotasi georeferensi di Allmaps. Peta yang belum dianotasi di sana, seperti Cronenberg 1866 dan peta laut Admiralty, kami ikat sendiri. " +
     "Setiap peta ditransformasi secara afin (polinomial orde 1), jadi bagian yang jauh dari titik kontrol bisa sedikit bergeser.</p>" +
-    "<p>Citra sekitar 1990 adalah median piksel bebas awan Landsat 5 TM (USGS Collection 2), dan citra terbaru adalah median piksel bebas awan " +
+    "<p>Citra sekitar 1990 (untuk Denpasar sekitar 1995) adalah median piksel bebas awan Landsat 5 TM (USGS Collection 2), dan citra terbaru adalah median piksel bebas awan " +
     "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenStreetMap melalui OpenFreeMap.</p></section>";
   function renderCity() {
     var C = S.city;

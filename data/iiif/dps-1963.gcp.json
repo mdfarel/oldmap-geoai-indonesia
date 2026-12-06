@@ -1,0 +1,91 @@
+{
+ "file": "data/iiif/dps-1963.jpg, from scripts/fetch_commons.py (Wikimedia Commons, Admiralty Chart 946, original size)",
+ "note": "Printed graticule (gnomonic plan, longitudes from the Djakarta observatory) shifted 0.0016 deg east and 0.0014 deg north so the Nusa Dua islets and the Sanur shore line up with OpenStreetMap. Serangan, Benoa port, the airport and Nusa Dua were reshaped after 1963 and were not used. Title block cut.",
+ "method": "polynomial",
+ "keep": [
+  [
+   [
+    437,
+    7870
+   ],
+   [
+    5845,
+    7870
+   ],
+   [
+    5845,
+    12950
+   ],
+   [
+    437,
+    12950
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    437,
+    7870
+   ],
+   [
+    1960,
+    7870
+   ],
+   [
+    1960,
+    8790
+   ],
+   [
+    437,
+    8790
+   ]
+  ]
+ ],
+ "gcp": [
+  {
+   "name": "graticule 115 09 E, 8 40 S (shifted to match Nusa Dua islets and Sanur shore)",
+   "px": [
+    630,
+    8135
+   ],
+   "lonlat": [
+    115.1516,
+    -8.665267
+   ]
+  },
+  {
+   "name": "graticule 115 18 E, 8 40 S (shifted to match Nusa Dua islets and Sanur shore)",
+   "px": [
+    5845,
+    8105
+   ],
+   "lonlat": [
+    115.3016,
+    -8.665267
+   ]
+  },
+  {
+   "name": "graticule 115 09 E, 8 48 S (shifted to match Nusa Dua islets and Sanur shore)",
+   "px": [
+    638,
+    12757
+   ],
+   "lonlat": [
+    115.1516,
+    -8.7986
+   ]
+  },
+  {
+   "name": "graticule 115 18 E, 8 48 S (shifted to match Nusa Dua islets and Sanur shore)",
+   "px": [
+    5852,
+    12756
+   ],
+   "lonlat": [
+    115.3016,
+    -8.7986
+   ]
+  }
+ ]
+}
