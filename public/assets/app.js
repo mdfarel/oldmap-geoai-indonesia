@@ -149,6 +149,7 @@
     S[side] = lid; showPick(side.toUpperCase(), lid);
     var m = side === "a" ? mapA : mapB; if (m && m.__ready) setRaster(m, lid);
     $("#credit").textContent = "Kiri: " + credit(S.byId[S.a] || S.byId[lid]) + ". Kanan: " + credit(S.byId[S.b] || S.byId[lid]) + ".";
+    markTimeline();
     if (!keepHash) writeHash();
   }
   $("#pickA").addEventListener("change", function (e) { setSide("a", e.target.value); });
@@ -188,21 +189,47 @@
   function renderCity() {
     var C = S.city;
     document.querySelectorAll(".cities button").forEach(function (b) { b.setAttribute("aria-current", b.dataset.city === C.id); });
-    var h = '<p class="lede">' + esc(C.lede) + "</p>";
+    var h = '<p class="lede">' + esc(C.lede) + "</p>" + (C.guide ? '<p class="guide">' + esc(C.guide) + "</p>" : "");
     C.story.forEach(function (ch, i) {
       var A = S.byId[ch.a], B = S.byId[ch.b];
-      h += '<section class="ch" data-i="' + i + '" tabindex="0"><p class="eyebrow">' + esc(yearLabel(A)) + " dan " + esc(yearLabel(B)) + "</p>" +
+      var ic = (window.OLDMAP_ICONS || {})[ch.icon || "peta"] || "";
+      h += '<section class="ch" data-i="' + i + '" tabindex="0">' + (ic ? '<span class="ico">' + ic + "</span>" : "") + '<p class="eyebrow">' + esc(yearLabel(A)) + " dan " + esc(yearLabel(B)) + "</p>" +
         "<h2>" + esc(ch.title) + "</h2>" + ch.body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
         (ch.overlay === "coast1866" ? '<p class="key"><i></i>Garis pantai 1866, digambar ulang GEOAI dari peta Cronenberg</p>' : "") + "</section>";
     });
     h += sourcesHTML() + METHOD + '<p class="foot">Disusun oleh <a href="https://geoai.id" target="_blank" rel="noopener">GEOAI</a>, Desember 2026.</p><div class="spacer"></div>';
     $("#story").innerHTML = h;
-    fillPickers();
+    fillPickers(); renderTimeline();
     document.querySelectorAll(".ch").forEach(function (el) {
       el.addEventListener("click", function () { lockScroll(); activate(+el.dataset.i); });
       el.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { lockScroll(); activate(+el.dataset.i); } });
     });
     observeChapters();
+  }
+  function renderTimeline() {
+    var ls = cityLayers();
+    $("#timeline").innerHTML = ls.map(function (L) {
+      return '<button type="button" class="tl" data-id="' + L.id + '" title="' + esc(yearLabel(L) + ", " + L.short) + '"><i></i>' + L.year + "</button>";
+    }).join("");
+    document.querySelectorAll(".tl").forEach(function (b) { b.addEventListener("click", function () { pickYear(b.dataset.id); }); });
+    markTimeline();
+  }
+  function markTimeline() {
+    document.querySelectorAll(".tl").forEach(function (b) {
+      b.classList.toggle("is-a", b.dataset.id === S.a); b.classList.toggle("is-b", b.dataset.id === S.b);
+      b.setAttribute("aria-pressed", b.dataset.id === S.a || b.dataset.id === S.b);
+    });
+  }
+  // a year with its own chapter opens that chapter; the latest image goes to the right side; any other year goes left
+  function pickYear(lid) {
+    var ls = cityLayers(), idx = -1;
+    S.city.story.forEach(function (ch, i) { if (idx < 0 && ch.a === lid) idx = i; });
+    if (idx >= 0) { chapterLock = Date.now() + 1500; activate(idx); scrollToChapter(idx); return; }
+    if (lid === ls[ls.length - 1].id) setSide("b", lid); else setSide("a", lid);
+  }
+  function scrollToChapter(i) {
+    var el = document.querySelector('.ch[data-i="' + i + '"]'); if (!el) return;
+    panel.scrollTo({ top: el.offsetTop - $("#head").offsetHeight - 4, behavior: "smooth" });
   }
   function lockScroll() { chapterLock = Date.now() + 900; }
   function observeChapters() {

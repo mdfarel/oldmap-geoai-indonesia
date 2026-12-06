@@ -12,7 +12,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121416" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="/assets/favicon-64.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-64.png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
@@ -29,6 +30,7 @@
 <body>
 <div class="app">
   <aside class="panel" id="panel" aria-label="Cerita peta">
+    <div class="head" id="head">
     <header class="brand">
       <a class="logo" href="https://geoai.id" aria-label="GEOAI">
         <img class="logo-on-light" src="/assets/geoai-dark.png" alt="GEOAI" width="77" height="22">
@@ -45,6 +47,8 @@
       </label>
     </header>
     <nav class="cities" id="cities" aria-label="Kota"></nav>
+    <div class="timeline" id="timeline" role="group" aria-label="Linimasa"></div>
+    </div>
     <div class="story" id="story"></div>
   </aside>
 
@@ -89,6 +93,7 @@
   </main>
 </div>
 <script src="/vendor/maplibre-gl.js"></script>
+<script src="/assets/icons.js"></script>
 <script src="/assets/app.js"></script>
 </body>
 </html>

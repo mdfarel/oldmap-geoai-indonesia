@@ -12,7 +12,7 @@ cakupan peta dengan tile transparan.
 ## Sumber
 
 Hanya peta berstatus domain publik. Titik kontrol diambil dari anotasi georeferensi Allmaps, kecuali Cronenberg 1866
-yang diikat GEOAI dengan 4 titik (lihat `geoai-marketing/videos/batavia-jakarta`). Peta Bodleian (CC BY-NC) dan peta
+yang diikat GEOAI dengan 4 titik (`data/iiif/jkt-1866.gcp.json`). Peta Bodleian (CC BY-NC) dan peta
 Indonesia setelah 1950 tidak dipakai karena lisensinya. Daftar lengkap ada di `data/catalog.src.json`.
 
 ## Membangun ulang
@@ -34,3 +34,10 @@ Cerita per kota ada di `data/stories.src.json`. Setelah mengubahnya, jalankan `s
 Selisih rata-rata titik kontrol (transformasi afin): Jakarta 1940 2 m, 1866 12 m, 1733 24 m, 1880 82 m; Bandung 1946
 9 m dan 1950 11 m; Yogyakarta 1903 18 m; Semarang 1909 53 m; Surakarta 1946 220 m. Peta 1682 dan Semarang 1914 hanya punya 3 titik, jadi
 selisihnya tidak dapat dihitung. Peta 1682 dan 1733 adalah gambar perspektif, jadi hanya cocok secara kasar.
+
+## Lisensi
+
+Kode di repo ini memakai lisensi MIT (lihat `LICENSE`). Peta lama berstatus domain publik dan tetap dikreditkan ke
+lembaga pemiliknya. Citra Sentinel-2 mengikuti ketentuan data terbuka Copernicus, dan Landsat berstatus domain publik
+(USGS). MapLibre GL JS (`public/vendor`) memakai BSD-3-Clause dan font Inter (`public/fonts`) memakai SIL Open Font
+License, masing-masing dengan file lisensinya sendiri.
