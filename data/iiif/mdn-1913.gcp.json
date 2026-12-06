@@ -1,0 +1,13 @@
+{
+ "file": "data/iiif/mdn-1913.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px, BnF btv1b531213693)",
+ "note": "Matched to OpenStreetMap: Esplanade (Lapangan Merdeka), Istana Maimun, Masjid Raya, Deli Mij. hospital.",
+ "method": "polynomial",
+ "gcp": [
+  {"name": "esplanade (lapangan merdeka) centre", "px": [1720, 2735], "lonlat": [98.67872, 3.5906]},
+  {"name": "paleis v/d sultan (istana maimun)", "px": [2149, 3900], "lonlat": [98.68374, 3.57525]},
+  {"name": "moskee v/d sultan (masjid raya)", "px": [2430, 3905], "lonlat": [98.68748, 3.57514]},
+  {"name": "hospitaal der deli mij.", "px": [1310, 2150], "lonlat": [98.672, 3.5994]}
+ ],
+ "keep": [[[272, 272], [3560, 272], [3560, 4472], [272, 4472]]],
+ "cut": [[[2780, 440], [3530, 440], [3530, 1345], [2780, 1345]]]
+}

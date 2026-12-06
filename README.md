@@ -2,8 +2,8 @@
 
 Storymap untuk membandingkan peta lama dengan citra satelit sekarang, dengan garis geser (swipe) atau mode tumpuk.
 Kota yang tersedia: Jakarta (Batavia 1682, 1733, 1866, sekitar 1880, 1940), Bandung (1946, sekitar 1950), Semarang
-(1909, 1914), Yogyakarta (1903), Surakarta (1946), Surabaya (sekitar 1905, 1929, 1943), dan Makassar (1903). Setiap
-kota juga punya citra Landsat 5 sekitar 1990 dan Sentinel-2 2025 sampai 2026.
+(1909, 1914), Yogyakarta (1903), Surakarta (1946), Surabaya (sekitar 1905, 1929, 1943), Makassar (1903),
+Medan (1913, 1945), dan Palembang (diukur 1914 sampai 1915). Setiap kota juga punya citra Landsat 5 sekitar 1990 dan Sentinel-2 2025 sampai 2026.
 
 Situs ini Cloudflare Worker dengan static assets. Semua tile adalah file WEBP statis di `public/tiles/<lapisan>/{z}/{x}/{y}.webp`.
 `src/worker.js` hanya berjalan untuk permintaan yang tidak cocok dengan file mana pun, dan membalas tile di luar
@@ -11,11 +11,12 @@ cakupan peta dengan tile transparan.
 
 ## Sumber
 
-Hanya peta berstatus domain publik atau CC0. Titik kontrol diambil dari anotasi georeferensi Allmaps, kecuali
-Cronenberg 1866 serta lembar Surabaya dan Makassar dari Wikimedia Commons, yang diikat GEOAI sendiri
+Hanya peta berstatus domain publik atau CC0, dengan satu pengecualian: peta Sekutu Medan 1945 dari KITLV Leiden
+berlisensi CC BY 4.0 dan dikreditkan di situs. Titik kontrol diambil dari anotasi georeferensi Allmaps, kecuali
+Cronenberg 1866 serta lembar Surabaya, Makassar, Medan, dan Palembang dari Wikimedia Commons, yang diikat GEOAI sendiri
 (`data/iiif/<lapisan>.gcp.json`, berisi titik kontrol, poligon yang dipakai, dan bagian yang dipotong). Lembar Commons
 diunduh dengan `scripts/fetch_commons.py`; koordinat piksel di file `.gcp.json` mengacu ke ukuran gambar yang diunduh
-skrip tersebut. Peta Bodleian (CC BY-NC) dan peta
+skrip tersebut (Commons hanya menyajikan gambar selebar paling banyak 3840 piksel). Peta Bodleian (CC BY-NC) dan peta
 Indonesia setelah 1950 tidak dipakai karena lisensinya. Daftar lengkap ada di `data/catalog.src.json`.
 
 ## Membangun ulang
@@ -31,13 +32,16 @@ python3 scripts/export_xyz.py && python3 scripts/build_catalog.py     # ke publi
 npx wrangler deploy
 ```
 
+Kota yang sering berawan seperti Medan butuh filter awan lebih longgar dan lebih banyak scene agar semua piksel
+terisi, misalnya `OLDMAP_CC=60 OLDMAP_N=30 python3 scripts/sat_composite.py s2 medan`.
+
 Cerita per kota ada di `data/stories.src.json`. Setelah mengubahnya, jalankan `scripts/build_catalog.py` lagi.
 
 ## Ketelitian
 
 Selisih rata-rata titik kontrol (transformasi afin): Jakarta 1940 2 m, 1866 12 m, 1733 24 m, 1880 82 m; Bandung 1946
 9 m dan 1950 11 m; Yogyakarta 1903 18 m; Semarang 1909 53 m; Surakarta 1946 220 m; Surabaya 1905 35 m, 1929 105 m,
-1943 122 m; Makassar 1903 48 m. Peta 1682 dan Semarang 1914 hanya punya 3 titik, jadi selisihnya tidak dapat dihitung.
+1943 122 m; Makassar 1903 48 m; Medan 1913 55 m dan 1945 55 m; Palembang 1915 18 m. Peta 1682 dan Semarang 1914 hanya punya 3 titik, jadi selisihnya tidak dapat dihitung.
 Peta 1682 dan 1733 adalah gambar perspektif, jadi hanya cocok secara kasar.
 
 GDAL 3.12 memakai homografi untuk 4 titik atau lebih walaupun diminta orde 1. Lembar yang diikat GEOAI sendiri
@@ -47,6 +51,6 @@ pemeriksaan visual.
 ## Lisensi
 
 Kode di repo ini memakai lisensi MIT (lihat `LICENSE`). Peta lama berstatus domain publik dan tetap dikreditkan ke
-lembaga pemiliknya. Citra Sentinel-2 mengikuti ketentuan data terbuka Copernicus, dan Landsat berstatus domain publik
+lembaga pemiliknya, kecuali peta Medan 1945 (CC BY 4.0, KITLV Leiden). Citra Sentinel-2 mengikuti ketentuan data terbuka Copernicus, dan Landsat berstatus domain publik
 (USGS). MapLibre GL JS (`public/vendor`) memakai BSD-3-Clause dan font Inter (`public/fonts`) memakai SIL Open Font
 License, masing-masing dengan file lisensinya sendiri.

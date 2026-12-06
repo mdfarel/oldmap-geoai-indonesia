@@ -45,5 +45,38 @@
   "Credit": "Cropped from Admiralty Chart No 2662 Ports in Makassar Strait, Published 1859, Large Corrections 1903.jpg",
   "Artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:United_Kingdom_Hydrographic_Office\" class=\"extiw\" title=\"w:en:United Kingdom Hydrographic Office\"><span title=\"UK government agency concerned with providing hydrographic and marine geospatial data\">United Kingdom Hydrographic Office</span></a></bdi>",
   "LicenseShortName": "Public domain"
+ },
+ "mdn-1913": {
+  "title": "File:Hoofdplaats Medan - btv1b531213693.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hoofdplaats_Medan_-_btv1b531213693.jpg",
+  "w": 13204,
+  "h": 16326,
+  "DateTimeOriginal": "1913",
+  "Credit": "Bibliothèque nationale de France",
+  "Artist": "Topographische Inrichting (Batavia)",
+  "LicenseShortName": "Public domain",
+  "ImageDescription": "Medan, 1:5000"
+ },
+ "mdn-1945": {
+  "title": "File:Town plan of Medan, KK 140-06-04.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Town_plan_of_Medan,_KK_140-06-04.tif",
+  "w": 8472,
+  "h": 11518,
+  "DateTimeOriginal": "1945",
+  "Credit": "http://hdl.handle.net/1887.1/item:2011507",
+  "Artist": "War Office (I.S.T.D.)",
+  "LicenseShortName": "CC BY 4.0",
+  "ImageDescription": "Town plan of Medan, 1:5000"
+ },
+ "plb-1915": {
+  "title": "File:Hoofdplaats Palembang. 1 - 5.000. Opgenomen in de jaren 1914-1915 - btv1b53260420z.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hoofdplaats_Palembang._1_-_5.000._Opgenomen_in_de_jaren_1914-1915_-_btv1b53260420z.jpg",
+  "w": 24846,
+  "h": 18236,
+  "DateTimeOriginal": "1922",
+  "Credit": "Bibliothèque nationale de France",
+  "Artist": "Topographische Inrichting (Batavia)",
+  "LicenseShortName": "Public domain",
+  "ImageDescription": "Palembang, 1:5000, surveyed 1914-1915"
  }
 }

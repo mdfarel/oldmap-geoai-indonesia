@@ -21,6 +21,8 @@ CFG = {
   "landsat": dict(coll="landsat-c2-l2", dt="1987-01-01/1994-12-31", cc=40, n=14, res=30, bands=["red", "green", "blue"], qa="qa_pixel", suffix="1990",
                   q={"platform": {"in": ["landsat-5"]}}),
 }[sensor]
+import os   # cloudy cities (Medan) need a looser cloud filter and more scenes to fill every pixel
+CFG["cc"] = int(os.environ.get("OLDMAP_CC", CFG["cc"])); CFG["n"] = int(os.environ.get("OLDMAP_N", CFG["n"]))
 to3857 = Transformer.from_crs(4326, 3857, always_xy=True)
 
 def refl(it, a):

@@ -111,6 +111,38 @@
     119.5,
     -5.06
    ]
+  },
+  {
+   "id": "medan",
+   "name": "Medan",
+   "old": "Medan",
+   "center": [
+    98.676,
+    3.585
+   ],
+   "zoom": 13.2,
+   "bbox": [
+    98.6,
+    3.5,
+    98.76,
+    3.68
+   ]
+  },
+  {
+   "id": "palembang",
+   "name": "Palembang",
+   "old": "Palembang",
+   "center": [
+    104.758,
+    -2.985
+   ],
+   "zoom": 13.0,
+   "bbox": [
+    104.66,
+    -3.06,
+    104.86,
+    -2.92
+   ]
   }
  ],
  "layers": [
@@ -501,6 +533,99 @@
   {
    "id": "mks-2026",
    "city": "makassar",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "mdn-1913",
+   "city": "medan",
+   "year": 1913,
+   "kind": "local",
+   "title": "Hoofdplaats Medan",
+   "creator": "Topographische Inrichting, Batavia, skala 1:5.000",
+   "holder": "Bibliothèque nationale de France (Gallica)",
+   "link": "https://commons.wikimedia.org/wiki/File:Hoofdplaats_Medan_-_btv1b531213693.jpg",
+   "rights": "Domain publik",
+   "note": "Peta kota resmi skala 1:5.000. Diikat GEOAI dengan 4 titik kontrol (Lapangan Merdeka, Istana Maimun, Masjid Raya, rumah sakit Deli Maatschappij). Kotak legenda dipotong.",
+   "short": "Topografi"
+  },
+  {
+   "id": "mdn-1945",
+   "city": "medan",
+   "year": 1945,
+   "kind": "local",
+   "title": "Town plan of Medan",
+   "creator": "Inter-Services Topographical Department, terbit War Office, London, skala 1:5.000",
+   "holder": "Universitaire Bibliotheken Leiden (KITLV)",
+   "link": "https://commons.wikimedia.org/wiki/File:Town_plan_of_Medan,_KK_140-06-04.tif",
+   "rights": "CC BY 4.0",
+   "note": "Peta militer Sekutu berdasarkan denah Belanda 1913 yang diperbarui dari foto udara Januari sampai Maret 1945. Diikat GEOAI dengan 6 titik kontrol.",
+   "short": "Sekutu"
+  },
+  {
+   "id": "mdn-1990",
+   "city": "medan",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "mdn-2026",
+   "city": "medan",
+   "year": 2026,
+   "kind": "s2",
+   "title": "Citra Sentinel-2",
+   "creator": "Copernicus (ESA)",
+   "holder": "Copernicus Sentinel-2 L2A (Planetary Computer)",
+   "link": "https://dataspace.copernicus.eu",
+   "rights": "Data terbuka Copernicus",
+   "note": "Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.",
+   "short": "Sentinel-2"
+  },
+  {
+   "id": "plb-1915",
+   "city": "palembang",
+   "year": 1915,
+   "kind": "local",
+   "title": "Hoofdplaats Palembang",
+   "creator": "Topographische Inrichting, Batavia, skala 1:5.000, diukur 1914 sampai 1915, terbit 1922",
+   "holder": "Bibliothèque nationale de France (Gallica)",
+   "link": "https://commons.wikimedia.org/wiki/File:Hoofdplaats_Palembang._1_-_5.000._Opgenomen_in_de_jaren_1914-1915_-_btv1b53260420z.jpg",
+   "rights": "Domain publik",
+   "note": "Peta kota resmi skala 1:5.000. Diikat GEOAI dengan 4 titik kontrol di sepanjang Musi. Judul dan legenda dipotong.",
+   "short": "Topografi"
+  },
+  {
+   "id": "plb-1990",
+   "city": "palembang",
+   "year": 1990,
+   "kind": "landsat",
+   "title": "Citra Landsat 5 TM",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
+   "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "plb-2026",
+   "city": "palembang",
    "year": 2026,
    "kind": "s2",
    "title": "Citra Sentinel-2",

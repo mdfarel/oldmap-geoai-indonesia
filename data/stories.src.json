@@ -396,5 +396,93 @@
     ]
    }
   ]
+ },
+ "medan": {
+  "lede": "Medan tumbuh dari kampung di pertemuan Sungai Deli dan Babura menjadi pusat perkebunan tembakau Deli pada akhir abad ke-19.",
+  "story": [
+   {
+    "id": "1913",
+    "a": "mdn-1913",
+    "b": "mdn-2026",
+    "center": [
+     98.683,
+     3.585
+    ],
+    "zoom": 14.0,
+    "title": "Kota tembakau Deli",
+    "icon": "topografi",
+    "body": [
+     "Peta kota skala 1:5.000 ini dibuat empat tahun setelah Medan menjadi gemeente pada 1909. Esplanade, yang sekarang Lapangan Merdeka, stasiun, dan Kesawan berjajar di tepi rel. Istana Maimun dan Masjid Raya Al-Mashun berdiri di selatan.",
+     "Di sekeliling kota masih terbentang kebun tembakau, antara lain Polonia Estate di barat daya."
+    ]
+   },
+   {
+    "id": "1945",
+    "a": "mdn-1945",
+    "b": "mdn-2026",
+    "center": [
+     98.681,
+     3.583
+    ],
+    "zoom": 14.0,
+    "title": "Peta Sekutu dari foto udara",
+    "icon": "grid",
+    "body": [
+     "Peta ini disusun Sekutu dari denah Belanda 1913, lalu diperbarui dengan foto udara Januari sampai Maret 1945, menjelang akhir pendudukan Jepang. Di bekas kebun Polonia kini ada lapangan terbang.",
+     "Sungai Deli digambar biru tebal, jadi kelokannya mudah dibandingkan dengan aliran sekarang."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "mdn-1990",
+    "b": "mdn-2026",
+    "center": [
+     98.675,
+     3.585
+    ],
+    "zoom": 12.4,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Bandara Polonia berhenti melayani penerbangan sipil setelah Kualanamu dibuka pada 2013, dan kini menjadi Pangkalan Udara Soewondo."
+    ]
+   }
+  ]
+ },
+ "palembang": {
+  "lede": "Palembang tumbuh di kedua tepi Sungai Musi, dengan kawasan Ilir di utara dan Ulu di selatan.",
+  "story": [
+   {
+    "id": "1915",
+    "a": "plb-1915",
+    "b": "plb-2026",
+    "center": [
+     104.765,
+     -2.992
+    ],
+    "zoom": 13.6,
+    "title": "Kota di dua tepi Musi",
+    "icon": "topografi",
+    "body": [
+     "Peta skala 1:5.000 ini diukur pada 1914 sampai 1915. Kraton, yaitu Benteng Kuto Besak, dan Masjid Agung berada di tepi utara. Permukiman diberi nomor per kampung, dari I sampai XXXVI Ilir di utara dan I sampai XIV Ulu di selatan.",
+     "Belum ada jembatan. Jembatan Ampera baru dibuka pada 1965, tepat di muara Sungai Tengkuruk yang pada peta ini masih berupa kanal. Di seberang, rel kereta dari pedalaman berakhir di Kertapati, di muara Sungai Ogan."
+    ]
+   },
+   {
+    "id": "1990",
+    "a": "plb-1990",
+    "b": "plb-2026",
+    "center": [
+     104.76,
+     -2.99
+    ],
+    "zoom": 12.2,
+    "title": "Dari 1990 ke sekarang",
+    "icon": "satelit",
+    "body": [
+     "Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Di selatan Musi, kompleks olahraga Jakabaring kini berdiri di atas bekas rawa."
+    ]
+   }
+  ]
  }
 }

@@ -1,0 +1,91 @@
+{
+ "file": "data/iiif/plb-1915.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px, BnF btv1b53260420z)",
+ "note": "Matched to Sentinel-2 2025-2026 and OpenStreetMap: Masjid Agung, Benteng Kuto Besak, Tengkuruk canal mouth (now the north end of Jembatan Ampera), Ogan-Musi confluence at Kertapati.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "masjid agoeng",
+   "px": [
+    2026,
+    832
+   ],
+   "lonlat": [
+    104.7594,
+    -2.988
+   ]
+  },
+  {
+   "name": "kraton (benteng kuto besak) centre",
+   "px": [
+    1998,
+    966
+   ],
+   "lonlat": [
+    104.7587,
+    -2.991
+   ]
+  },
+  {
+   "name": "s. tengkoeroek mouth (ampera north end)",
+   "px": [
+    2130,
+    945
+   ],
+   "lonlat": [
+    104.7626,
+    -2.9902
+   ]
+  },
+  {
+   "name": "kertapati point (ogan-musi confluence)",
+   "px": [
+    1617,
+    1910
+   ],
+   "lonlat": [
+    104.7509,
+    -3.0152
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    140,
+    120
+   ],
+   [
+    3680,
+    120
+   ],
+   [
+    3680,
+    2660
+   ],
+   [
+    140,
+    2660
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    2500,
+    1380
+   ],
+   [
+    3690,
+    1380
+   ],
+   [
+    3690,
+    2670
+   ],
+   [
+    2500,
+    2670
+   ]
+  ]
+ ]
+}
