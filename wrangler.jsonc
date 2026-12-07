@@ -7,5 +7,10 @@
   "routes": [{ "pattern": "oldmap.geoai.id", "custom_domain": true }],
   // Files in ./public are served first; the Worker only sees requests that match no file.
   "assets": { "directory": "./public", "binding": "ASSETS" },
+  // visitors who signed in with an email code, and offers of old maps (see migrations/). SECRET is a Worker secret.
+  "d1_databases": [{ "binding": "DB", "database_name": "oldmap", "database_id": "0adac2e9-196f-4da5-8fdd-0c907a294fe1" }],
+  // sign-in codes and contribution notices go out through Cloudflare Email Sending on oldmap.geoai.id
+  "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["noreply@oldmap.geoai.id"] }],
+  "vars": { "MAIL_FROM": "noreply@oldmap.geoai.id", "MAIL_REPLY_TO": "email@geoai.id", "NOTIFY_TO": "email@geoai.id" },
   "observability": { "enabled": true }
 }

@@ -7,3 +7,4 @@ data/allmaps/thumb/
 tiles/
 public/tiles/
 data/commons/*.jpg
+.dev.vars

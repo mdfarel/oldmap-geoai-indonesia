@@ -7,7 +7,7 @@
 <meta name="description" content="Bandingkan peta lama Batavia, Bandung, Semarang, Yogyakarta, Surakarta, Surabaya, Makassar, Medan, Palembang, Padang, Manado, Ambon, Banjarmasin, Pontianak, Denpasar, dan Kupang dengan citra satelit sekarang. Peta domain publik yang sudah digeoreferensi, disusun GEOAI.">
 <meta property="og:title" content="Peta Lama | GEOAI">
 <meta property="og:description" content="Geser garis di peta untuk membandingkan Batavia 1682 sampai Jakarta hari ini.">
-<meta property="og:image" content="https://oldmap.geoai.id/assets/og.jpg">
+<meta property="og:image" content="https://oldmap.geoai.id/assets/og.jpg?v=2">
 <meta property="og:url" content="https://oldmap.geoai.id/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ddd1b6" media="(prefers-color-scheme: light)">
@@ -24,6 +24,8 @@
     var t = "auto"; try { t = localStorage.getItem("oldmap-theme") || "auto"; } catch (e) {}
     var d = t === "dark" || (t === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
     document.documentElement.dataset.theme = d ? "dark" : "light";
+    var p = null; try { p = localStorage.getItem("oldmap-pass"); } catch (e) {}
+    if (!p) document.documentElement.dataset.gate = "1";   /* first visit: the sign-in sheet shows at once, over a blurred map */
   })();
 </script>
 </head>
@@ -44,6 +46,10 @@
     <div class="timeline" id="timeline" role="group" aria-label="Linimasa"></div>
     </div>
     <div class="story" id="story"></div>
+    <div class="cta">
+      <p>Punya dokumen peta lama dan ingin ikut menambahkannya?</p>
+      <button type="button" class="btn" id="giveOpen">Kirim peta</button>
+    </div>
   </aside>
 
   <main class="stage" id="stage">
@@ -95,6 +101,53 @@
 
   </main>
 </div>
+
+<div class="modal gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <div class="sheet">
+    <div class="sheet-brand"><span class="mark" id="gateMark" aria-hidden="true"></span><span>Peta Lama</span></div>
+    <h2 id="gateTitle">Masuk ke Peta Lama</h2>
+    <form id="gateEmail" novalidate>
+      <p>Masukkan email Anda. Kami kirim kode 6 angka untuk masuk.</p>
+      <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" inputmode="email" required></label>
+      <button type="submit" class="btn wide">Kirim kode</button>
+    </form>
+    <form id="gateCode" novalidate hidden>
+      <p>Kode sudah dikirim ke <b id="gateTo"></b>. Periksa juga folder spam.</p>
+      <label class="field"><span>Kode</span><input type="text" name="code" class="code" autocomplete="one-time-code" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" required></label>
+      <button type="submit" class="btn wide">Masuk</button>
+      <p class="links"><button type="button" class="link" id="gateResend">Kirim ulang</button><button type="button" class="link" id="gateBack">Ganti email</button></p>
+    </form>
+    <p class="err" id="gateErr" role="alert"></p>
+    <p class="note">Email Anda dicatat GEOAI sebagai daftar pengunjung dan tidak dibagikan kepada pihak lain.</p>
+  </div>
+</div>
+
+<div class="modal give" id="give" role="dialog" aria-modal="true" aria-labelledby="giveTitle" hidden>
+  <div class="sheet wide-sheet">
+    <h2 id="giveTitle">Kirim peta lama</h2>
+    <form id="giveForm" novalidate>
+      <p>Punya peta lama, foto udara, atau dokumen kota yang belum ada di sini? Ceritakan kepada kami, dan tim GEOAI akan menghubungi Anda.</p>
+      <div class="grid2">
+        <label class="field"><span>Nama</span><input name="name" autocomplete="name" required></label>
+        <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <label class="field"><span>Instansi atau koleksi (opsional)</span><input name="org" autocomplete="organization"></label>
+      <div class="grid2">
+        <label class="field"><span>Kota</span><input name="city"></label>
+        <label class="field"><span>Tahun peta (opsional)</span><input name="year" inputmode="numeric"></label>
+      </div>
+      <label class="field"><span>Tautan atau keterangan sumber (opsional)</span><input name="source" placeholder="Misalnya tautan arsip atau koleksi pribadi"></label>
+      <label class="field"><span>Pesan</span><textarea name="message" rows="3"></textarea></label>
+      <p class="err" id="giveErr" role="alert"></p>
+      <div class="actions"><button type="button" class="btn ghost" data-close>Batal</button><button type="submit" class="btn">Kirim</button></div>
+    </form>
+    <div id="giveDone" hidden>
+      <p>Terima kasih. Informasi peta Anda sudah kami terima, dan tim GEOAI akan membalas lewat email.</p>
+      <div class="actions"><button type="button" class="btn" data-close>Tutup</button></div>
+    </div>
+  </div>
+</div>
+
 <script src="/vendor/maplibre-gl.js"></script>
 <script src="/assets/icons.js"></script>
 <script src="/assets/app.js"></script>

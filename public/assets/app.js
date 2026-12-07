@@ -357,6 +357,94 @@
     return { city: p[0], a: p[1], b: p[2], zoom: +p[3], lat: +p[4], lng: +p[5] };
   }
 
+  /* ---------- sign-in on first visit (email code) and the "kirim peta" form ---------- */
+  function api(path, body) {
+    return fetch(path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return { ok: false }; }).then(function (j) { j.status = r.status; return j; }); })
+      .catch(function () { return { ok: false, error: "Tidak dapat terhubung. Periksa koneksi Anda." }; });
+  }
+  var appEl = document.querySelector(".app");
+  function lockApp(on) { if (on) appEl.setAttribute("inert", ""); else if (!document.querySelector(".modal:not([hidden])[data-open]")) appEl.removeAttribute("inert"); }
+  (function gate() {
+    var root = document.documentElement, g = $("#gate"), fE = $("#gateEmail"), fC = $("#gateCode"), err = $("#gateErr"), email = "", timer;
+    $("#gateMark").innerHTML = (window.OLDMAP_ICONS || {}).peta || "";
+    function show(on) {
+      if (on) { root.dataset.gate = "1"; g.setAttribute("data-open", ""); lockApp(true); setTimeout(function () { fE.email.focus(); }, 50); }
+      else { delete root.dataset.gate; g.removeAttribute("data-open"); lockApp(false); }
+    }
+    function busy(form, on) { form.querySelector("[type=submit]").disabled = on; }
+    function cooldown(sec) {
+      var b = $("#gateResend"); clearInterval(timer);
+      function tick() { b.disabled = sec > 0; b.textContent = sec > 0 ? "Kirim ulang (" + sec + ")" : "Kirim ulang"; if (sec <= 0) clearInterval(timer); sec--; }
+      tick(); timer = setInterval(tick, 1000);
+    }
+    function send(addr) {
+      err.textContent = ""; busy(fE, true);
+      return api("/api/code", { email: addr }).then(function (r) {
+        busy(fE, false);
+        if (!r.ok && !r.wait) { err.textContent = r.error || "Kode gagal dikirim."; return false; }
+        email = addr; $("#gateTo").textContent = addr; fE.hidden = true; fC.hidden = false; fC.code.value = ""; fC.code.focus(); cooldown(60);
+        if (r.wait) err.textContent = r.error;
+        return true;
+      });
+    }
+    fE.addEventListener("submit", function (ev) {
+      ev.preventDefault(); var a = fE.email.value.trim().toLowerCase();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(a)) { err.textContent = "Alamat email tidak valid."; return; }
+      send(a);
+    });
+    fC.code.addEventListener("input", function () {
+      fC.code.value = fC.code.value.replace(/\D/g, "").slice(0, 6);
+      if (fC.code.value.length === 6) fC.requestSubmit ? fC.requestSubmit() : fC.dispatchEvent(new Event("submit"));
+    });
+    fC.addEventListener("submit", function (ev) {
+      ev.preventDefault(); if (fC.code.value.length !== 6) { err.textContent = "Masukkan kode 6 angka dari email."; return; }
+      err.textContent = ""; busy(fC, true);
+      api("/api/verify", { email: email, code: fC.code.value }).then(function (r) {
+        busy(fC, false);
+        if (!r.ok) { err.textContent = r.error || "Kode tidak dapat diperiksa."; fC.code.select(); return; }
+        store.set("oldmap-pass", r.pass); store.set("oldmap-email", r.email); show(false);
+      });
+    });
+    $("#gateResend").addEventListener("click", function () { if (email) send(email); });
+    $("#gateBack").addEventListener("click", function () { err.textContent = ""; fC.hidden = true; fE.hidden = false; fE.email.value = email; fE.email.focus(); });
+    var pass = store.get("oldmap-pass");
+    if (!pass) show(true);
+    else api("/api/ping", { pass: pass }).then(function (r) {   // a visit by a known reader; a pass the server rejects means sign in again
+      if (r.status === 401) { store.set("oldmap-pass", ""); show(true); }
+    });
+  })();
+  (function give() {
+    var m = $("#give"), f = $("#giveForm"), done = $("#giveDone"), err = $("#giveErr"), back;
+    function open(on) {
+      if (on) {
+        back = document.activeElement; m.hidden = false; m.setAttribute("data-open", ""); lockApp(true);
+        f.hidden = false; done.hidden = true; err.textContent = "";
+        if (!f.email.value) f.email.value = store.get("oldmap-email") || "";
+        if (!f.city.value && S.city) f.city.value = S.city.name;
+        setTimeout(function () { (f.name.value ? f.message : f.name).focus(); }, 50);
+      } else { m.hidden = true; m.removeAttribute("data-open"); lockApp(false); if (back) back.focus(); }
+    }
+    $("#giveOpen").addEventListener("click", function () { open(true); });
+    m.addEventListener("click", function (ev) { if (ev.target === m || ev.target.closest("[data-close]")) open(false); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !m.hidden) open(false); });
+    f.addEventListener("submit", function (ev) {
+      ev.preventDefault(); err.textContent = "";
+      var d = {}; ["name", "email", "org", "city", "year", "source", "message"].forEach(function (k) { d[k] = f[k].value.trim(); });
+      if (!d.name) { err.textContent = "Nama perlu diisi."; f.name.focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)) { err.textContent = "Alamat email tidak valid."; f.email.focus(); return; }
+      if (!d.city && !d.message) { err.textContent = "Isi kota atau ceritakan sedikit tentang peta yang Anda punya."; return; }
+      d.pass = store.get("oldmap-pass") || "";
+      var b = f.querySelector("[type=submit]"); b.disabled = true;
+      api("/api/contribute", d).then(function (r) {
+        b.disabled = false;
+        if (!r.ok) { err.textContent = r.error || "Gagal mengirim. Coba lagi nanti."; return; }
+        ["org", "year", "source", "message"].forEach(function (k) { f[k].value = ""; });
+        f.hidden = true; done.hidden = false; done.querySelector("[data-close]").focus();
+      });
+    });
+  })();
+
   /* ---------- boot ---------- */
   fetch("/data/catalog.json").then(function (r) { return r.json(); }).then(function (cat) {
     S.cat = cat; cat.layers.forEach(function (L) { S.byId[L.id] = L; });

@@ -21,6 +21,18 @@ skrip tersebut (Commons hanya menyajikan gambar selebar paling banyak 3840 pikse
 Indonesia setelah 1950 tidak dipakai karena lisensinya. Peta laut Inggris Denpasar 1963 tetap dipakai karena hak cipta
 mahkota (Crown copyright) atas karya terbitan pemerintah Inggris berakhir 50 tahun setelah terbit. Daftar lengkap ada di `data/catalog.src.json`.
 
+
+## Masuk dan tawaran peta
+
+Pengunjung baru masuk dengan email dan kode 6 angka (Cloudflare Email Sending dari `noreply@oldmap.geoai.id`). Data
+disimpan di D1 `oldmap` (skema di `migrations/`): tabel `visitors` untuk pengunjung dan `contributions` untuk isian
+formulir "Kirim peta". Setiap tawaran peta juga dikirim ke `email@geoai.id`. Secret `SECRET` dipakai untuk kode dan
+tanda masuk; untuk `wrangler dev`, isi di `.dev.vars`.
+
+```bash
+npx wrangler d1 execute oldmap --remote --command "SELECT email, visits, datetime(last_seen/1000,'unixepoch') FROM visitors ORDER BY last_seen DESC"
+```
+
 ## Membangun ulang
 
 ```bash
