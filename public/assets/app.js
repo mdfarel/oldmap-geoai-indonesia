@@ -67,6 +67,7 @@
     b.addEventListener("click", function () { S.theme = b.dataset.theme; store.set("oldmap-theme", S.theme); markTheme(); applyTheme(); });
   });
   markTheme(); paintTextures(resolved());
+  $("#mark").innerHTML = (window.OLDMAP_ICONS || {}).peta || "";
 
   /* ---------- labels for layers ---------- */
   function yearLabel(L) { return (L.circa ? "sekitar " : "") + L.year; }
@@ -257,7 +258,8 @@
     "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenStreetMap melalui OpenFreeMap.</p></section>";
   function renderCity() {
     var C = S.city;
-    document.querySelectorAll("#cities button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.city === C.id); });
+    $("#cityName").textContent = C.name; $("#cityOld").textContent = C.old && C.old !== C.name ? C.old : "";
+    document.querySelectorAll("#cityList button").forEach(function (b) { b.setAttribute("aria-current", b.dataset.city === C.id); });
     var h = '<p class="lede">' + esc(C.lede) + "</p>" + (C.guide ? '<p class="guide">' + esc(C.guide) + "</p>" : "");
     C.story.forEach(function (ch, i) {
       var A = S.byId[ch.a], B = S.byId[ch.b];
@@ -314,6 +316,36 @@
     if (!fromHash) activate(0, false);
   }
 
+  /* ---------- city list: one slip on the map, opening a list grouped by island ---------- */
+  var ISLANDS = [["Jawa", ["jakarta", "bandung", "semarang", "yogyakarta", "surakarta", "surabaya"]], ["Sumatra", ["medan", "palembang", "padang"]],
+    ["Kalimantan", ["banjarmasin", "pontianak"]], ["Sulawesi", ["makassar", "manado"]], ["Bali dan Nusa Tenggara", ["denpasar", "kupang"]],
+    ["Maluku", ["ambon"]]];
+  function buildCityList(cities) {
+    var byId = {}, seen = {}, groups = ISLANDS.map(function (g) { return [g[0], g[1].slice()]; });
+    cities.forEach(function (c) { byId[c.id] = c; });
+    groups.forEach(function (g) { g[1] = g[1].filter(function (id) { seen[id] = 1; return byId[id]; }); });
+    var rest = cities.filter(function (c) { return !seen[c.id]; }).map(function (c) { return c.id; });
+    if (rest.length) groups.push(["Lainnya", rest]);
+    var list = $("#cityList"), btn = $("#cityBtn");
+    list.innerHTML = groups.filter(function (g) { return g[1].length; }).map(function (g) {
+      return '<div class="city-group" role="group" aria-label="' + esc(g[0]) + '"><h4>' + esc(g[0]) + "</h4>" + g[1].map(function (id) {
+        var c = byId[id];
+        return '<button type="button" data-city="' + id + '">' + esc(c.name) + (c.old && c.old !== c.name ? "<span>" + esc(c.old) + "</span>" : "") + "</button>";
+      }).join("") + "</div>";
+    }).join("");
+    function open(on) {
+      list.hidden = !on; btn.setAttribute("aria-expanded", on);
+      if (on) { var cur = list.querySelector('[aria-current="true"]') || list.querySelector("button"); if (cur) cur.focus(); }
+    }
+    btn.addEventListener("click", function () { open(list.hidden); });
+    list.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button[data-city]"); if (!b) return;
+      open(false); btn.focus(); if (b.dataset.city !== S.city.id) setCity(b.dataset.city);
+    });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !list.hidden) { open(false); btn.focus(); } });
+    document.addEventListener("pointerdown", function (ev) { if (!list.hidden && !$("#city").contains(ev.target)) open(false); });
+  }
+
   /* ---------- hash: #kota/kiri/kanan/zoom/lat/lon ---------- */
   var hashTimer;
   function writeHash() {
@@ -333,13 +365,7 @@
   /* ---------- boot ---------- */
   fetch("/data/catalog.json").then(function (r) { return r.json(); }).then(function (cat) {
     S.cat = cat; cat.layers.forEach(function (L) { S.byId[L.id] = L; });
-    $("#cities").innerHTML = cat.cities.map(function (c) {
-      var sh = { yogyakarta: "Yogya", surakarta: "Solo" }[c.id];
-      return '<button type="button" data-city="' + c.id + '">' + (sh ? '<span class="long">' + esc(c.name) + '</span><span class="short">' + sh + "</span>" : esc(c.name)) + "</button>";
-    }).join("");
-    document.querySelectorAll("#cities button").forEach(function (b) {
-      b.addEventListener("click", function () { if (b.dataset.city !== S.city.id) setCity(b.dataset.city); });
-    });
+    buildCityList(cat.cities);
     S.styleKey = resolved();
     mapB = makeMap("mapB", "b"); mapA = makeMap("mapA", "a");
     mapB.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");

@@ -55,5 +55,5 @@ pemeriksaan visual.
 
 Kode di repo ini memakai lisensi MIT (lihat `LICENSE`). Peta lama berstatus domain publik dan tetap dikreditkan ke
 lembaga pemiliknya, kecuali peta Medan 1945 (CC BY 4.0, KITLV Leiden). Citra Sentinel-2 mengikuti ketentuan data terbuka Copernicus, dan Landsat berstatus domain publik
-(USGS). MapLibre GL JS (`public/vendor`) memakai BSD-3-Clause dan font EB Garamond dan IM Fell English (`public/fonts`) memakai SIL Open Font
+(USGS). MapLibre GL JS (`public/vendor`) memakai BSD-3-Clause dan font EB Garamond (`public/fonts`) memakai SIL Open Font
 License, masing-masing dengan file lisensinya sendiri.
