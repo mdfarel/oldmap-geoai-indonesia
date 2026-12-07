@@ -1,0 +1,328 @@
+{
+ "file": "data/iiif/ygy-1925.jpg, Leiden University Libraries item 2012431 via IIIF, downsampled to 9000 x 8036 (0.8507 of full size)",
+ "note": "Tied to OpenStreetMap street junctions across the whole sheet (most marked by the map's own height benchmarks), the Tugu, the south front of Pura Pakualaman and the Pingit-weg bridge over the Winongo. Affine fit, RMSE 7.8 m; scale 0.995 m per pixel (1:10,000 scanned at 300 dpi, then downsampled), rotation 0.1 deg. Kept the inner neatline; cut the two index columns (numbered buildings, street names), the legend, the scale block and the library stamp. The far west (Sanggrahan, Demangan) and far north (Karangwaru) lie outside the control points and are extrapolated; roads there still fall on OpenStreetMap.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Tugu Pal Putih",
+   "px": [
+    4327,
+    2426
+   ],
+   "lonlat": [
+    110.367072,
+    -7.782907
+   ]
+  },
+  {
+   "name": "Titik Nol: Residentielaan x Kampementsstraat (Jl. Margo Mulyo x Jl. Senopati)",
+   "px": [
+    4073,
+    4477
+   ],
+   "lonlat": [
+    110.364753,
+    -7.801375
+   ]
+  },
+  {
+   "name": "Plengkung Gading junction (Jl. MT Haryono x Jl. DI Panjaitan)",
+   "px": [
+    3862,
+    5882
+   ],
+   "lonlat": [
+    110.362812,
+    -7.814016
+   ]
+  },
+  {
+   "name": "Kintelan x Timoeran road, SE corner of the kraton wall (Jl. Brigjen Katamso x Jl. Kol. Sugiono)",
+   "px": [
+    4507,
+    5955
+   ],
+   "lonlat": [
+    110.368661,
+    -7.814654
+   ]
+  },
+  {
+   "name": "Pura Pakualaman, outer edge of the south front at the gate",
+   "px": [
+    5340,
+    4442
+   ],
+   "lonlat": [
+    110.3762,
+    -7.80104
+   ]
+  },
+  {
+   "name": "Pingit: Magelangsche weg x Pingit-weg (Jl. Magelang x Jl. Kyai Mojo)",
+   "px": [
+    3632,
+    2418
+   ],
+   "lonlat": [
+    110.36081,
+    -7.78282
+   ]
+  },
+  {
+   "name": "Terban: road corner, now Bundaran UGM",
+   "px": [
+    5330,
+    1668
+   ],
+   "lonlat": [
+    110.375952,
+    -7.775973
+   ]
+  },
+  {
+   "name": "Demangan: Balapan x road north (Jl. Urip Sumoharjo x Jl. Affandi)",
+   "px": [
+    6637,
+    2442
+   ],
+   "lonlat": [
+    110.387719,
+    -7.783094
+   ]
+  },
+  {
+   "name": "Jl. Kusumanegara x Jl. Veteran (road to Wonosari)",
+   "px": [
+    7440,
+    4555
+   ],
+   "lonlat": [
+    110.395201,
+    -7.802154
+   ]
+  },
+  {
+   "name": "Mergangsan: Lowano x Mergangsan (Jl. Kol. Sugiono x Jl. Taman Siswa)",
+   "px": [
+    5341,
+    6063
+   ],
+   "lonlat": [
+    110.37617,
+    -7.81575
+   ]
+  },
+  {
+   "name": "Danoenegaran x road east (Jl. Parangtritis x Jl. Menukan)",
+   "px": [
+    4400,
+    7042
+   ],
+   "lonlat": [
+    110.367701,
+    -7.824521
+   ]
+  },
+  {
+   "name": "Soerjaden x road east (Jl. Bantul x Jl. Suryodiningratan)",
+   "px": [
+    3091,
+    6256
+   ],
+   "lonlat": [
+    110.355907,
+    -7.81741
+   ]
+  },
+  {
+   "name": "Wirobradjan junction (Jl. RE Martadinata x Jl. HOS Cokroaminoto)",
+   "px": [
+    2642,
+    4446
+   ],
+   "lonlat": [
+    110.3518,
+    -7.801
+   ]
+  },
+  {
+   "name": "Pingit-weg bridge over the Winongo (Jl. Kyai Mojo)",
+   "px": [
+    3228,
+    2405
+   ],
+   "lonlat": [
+    110.357112,
+    -7.78268
+   ]
+  },
+  {
+   "name": "Djetis x Prinses Juliana-laan (Jl. AM Sangaji x Jl. Prof. Dr. Sardjito)",
+   "px": [
+    4393,
+    1886
+   ],
+   "lonlat": [
+    110.367661,
+    -7.778101
+   ]
+  },
+  {
+   "name": "Batikan: diagonal road x road east (Jl. Batikan x Jl. Babaran)",
+   "px": [
+    6028,
+    5506
+   ],
+   "lonlat": [
+    110.382436,
+    -7.810641
+   ]
+  },
+  {
+   "name": "diagonal road x NIS line road (Jl. Batikan x Jl. Menteri Supeno)",
+   "px": [
+    6180,
+    6185
+   ],
+   "lonlat": [
+    110.383817,
+    -7.816792
+   ]
+  },
+  {
+   "name": "Patangpoeloehan junction (Jl. Bugisan x Jl. Patangpuluhan)",
+   "px": [
+    2479,
+    5197
+   ],
+   "lonlat": [
+    110.350317,
+    -7.807824
+   ]
+  },
+  {
+   "name": "Magelangsche weg x road from the northwest, benchmark 128 (Jl. Magelang x Jl. Jambon)",
+   "px": [
+    3690,
+    1314
+   ],
+   "lonlat": [
+    110.361216,
+    -7.772921
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    604,
+    665
+   ],
+   [
+    8335,
+    660
+   ],
+   [
+    8335,
+    7382
+   ],
+   [
+    604,
+    7387
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    604,
+    1430
+   ],
+   [
+    1340,
+    1430
+   ],
+   [
+    1340,
+    6620
+   ],
+   [
+    604,
+    6620
+   ]
+  ],
+  [
+   [
+    7780,
+    1440
+   ],
+   [
+    8335,
+    1440
+   ],
+   [
+    8335,
+    5900
+   ],
+   [
+    7780,
+    5900
+   ]
+  ],
+  [
+   [
+    5830,
+    780
+   ],
+   [
+    7380,
+    780
+   ],
+   [
+    7380,
+    1930
+   ],
+   [
+    5830,
+    1930
+   ]
+  ],
+  [
+   [
+    5940,
+    6570
+   ],
+   [
+    7780,
+    6570
+   ],
+   [
+    7780,
+    7220
+   ],
+   [
+    5940,
+    7220
+   ]
+  ],
+  [
+   [
+    7770,
+    6350
+   ],
+   [
+    8170,
+    6350
+   ],
+   [
+    8170,
+    6560
+   ],
+   [
+    7770,
+    6560
+   ]
+  ]
+ ]
+}

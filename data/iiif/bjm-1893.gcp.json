@@ -1,0 +1,204 @@
+{
+ "file": "data/iiif/bjm-1893.jpg, Universitaire Bibliotheken Leiden hdl:1887.1/item:56517 via IIIF (full size). Blad I Bandjermasin of the geological map in Jaarboek van het Mijnwezen in Nederlandsch Oost-Indie, jaargang 22 (1893), printed by Joh. G. Stemler Cz., Amsterdam.",
+ "note": "Tied to river points that OSM and Sentinel-2 still show: confluences on the Martapura (Kuin, Kelayan, Sungai Lulut, both ends of the Antasan Bandjer canal and four tributaries in the east) and three meander apexes matched on the river's shape. The printed graticule is about 1 km west of the ground and the drawing is turned 0.66 degrees against it, so the graticule was not used for position; the south half of the sheet is open swamp with nothing to tie, and its shape is held by the four graticule corners, shifted and turned by a similarity fitted to the river points (ground RMSE about 45 m). Rivers in the interior south of the town (Kelayan upstream, Pemurus, Tambak Paring) are sketched 200 to 300 m off and were not used. Map face kept inside the inner neatline; title, legend and imprint are outside it, nothing cut.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Kuin into Martapura (Talok)",
+   "px": [
+    3743,
+    2468
+   ],
+   "lonlat": [
+    114.594769,
+    -3.309466
+   ]
+  },
+  {
+   "name": "Antasan Bandjer canal west end at the Martapura (Sungai Pengambangan)",
+   "px": [
+    4115,
+    2557
+   ],
+   "lonlat": [
+    114.608914,
+    -3.313485
+   ]
+  },
+  {
+   "name": "Antasan Bandjer canal east end at the Martapura (Sungai Pengambangan)",
+   "px": [
+    4420,
+    2567
+   ],
+   "lonlat": [
+    114.620278,
+    -3.314098
+   ]
+  },
+  {
+   "name": "Sungai Lulut into Martapura",
+   "px": [
+    4696,
+    2605
+   ],
+   "lonlat": [
+    114.630613,
+    -3.315385
+   ]
+  },
+  {
+   "name": "Kelayan leaves Martapura at Pasar",
+   "px": [
+    3752,
+    2937
+   ],
+   "lonlat": [
+    114.59443,
+    -3.327457
+   ]
+  },
+  {
+   "name": "S. Tantipoe into Martapura",
+   "px": [
+    4938,
+    2277
+   ],
+   "lonlat": [
+    114.6403883,
+    -3.3030719
+   ]
+  },
+  {
+   "name": "S. Balong (Sungai Bakung) into Martapura",
+   "px": [
+    5098,
+    2326
+   ],
+   "lonlat": [
+    114.6463563,
+    -3.3051806
+   ]
+  },
+  {
+   "name": "S. Kerapan into Martapura",
+   "px": [
+    5980,
+    2150
+   ],
+   "lonlat": [
+    114.6797339,
+    -3.2983942
+   ]
+  },
+  {
+   "name": "S. Pinang besaar into Martapura",
+   "px": [
+    6220,
+    2015
+   ],
+   "lonlat": [
+    114.68903,
+    -3.2928465
+   ]
+  },
+  {
+   "name": "Martapura meander west apex, Rantauan Koeliling (shape match)",
+   "px": [
+    3404,
+    3181
+   ],
+   "lonlat": [
+    114.5816719,
+    -3.3362108
+   ]
+  },
+  {
+   "name": "Martapura meander west apex, Talok Mandong (shape match)",
+   "px": [
+    2687,
+    3314
+   ],
+   "lonlat": [
+    114.5534059,
+    -3.3410563
+   ]
+  },
+  {
+   "name": "Martapura meander north apex, S. Pandoe (shape match)",
+   "px": [
+    5641,
+    1902
+   ],
+   "lonlat": [
+    114.6670747,
+    -3.2884749
+   ]
+  },
+  {
+   "name": "Graticule corner 114°29'E 3°15'S, shifted and turned to fit the river points above",
+   "px": [
+    1072.3,
+    886
+   ],
+   "lonlat": [
+    114.4937246,
+    -3.2480883
+   ]
+  },
+  {
+   "name": "Graticule corner 114°43'E 3°15'S, shifted and turned to fit the river points above",
+   "px": [
+    7176.7,
+    886
+   ],
+   "lonlat": [
+    114.726391,
+    -3.2507826
+   ]
+  },
+  {
+   "name": "Graticule corner 114°29'E 3°27'S, shifted and turned to fit the river points above",
+   "px": [
+    1084.8,
+    6118
+   ],
+   "lonlat": [
+    114.4914383,
+    -3.4475167
+   ]
+  },
+  {
+   "name": "Graticule corner 114°43'E 3°27'S, shifted and turned to fit the river points above",
+   "px": [
+    7210.2,
+    6118
+   ],
+   "lonlat": [
+    114.7241048,
+    -3.4502109
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    774,
+    797
+   ],
+   [
+    7350,
+    792
+   ],
+   [
+    7386,
+    6460
+   ],
+   [
+    788,
+    6460
+   ]
+  ]
+ ],
+ "cut": []
+}

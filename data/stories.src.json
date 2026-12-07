@@ -225,6 +225,22 @@
   "lede": "Yogyakarta pada 1903, dengan Kraton sebagai pusat kota.",
   "story": [
    {
+    "id": "1830",
+    "a": "ygy-1830",
+    "b": "ygy-2026",
+    "center": [
+     110.3662,
+     -7.8062
+    ],
+    "zoom": 15.0,
+    "title": "Beteng Kraton sekitar 1830",
+    "icon": "kraton",
+    "body": [
+     "Denah ini menggambarkan Yogyakarta sekitar 1830, ketika Perang Jawa baru berakhir. Beteng dengan empat pojoknya, Taman Sari, Alun-alun Kidul, dan Benteng Vredeburg masih bisa dicocokkan dengan kota sekarang.",
+     "Bagian di timur Kali Code tergambar terlalu sempit, jadi Pakualaman di peta ini bergeser sekitar 450 m ke barat."
+    ]
+   },
+   {
     "id": "1903",
     "a": "ygy-1903",
     "b": "ygy-2026",
@@ -239,6 +255,37 @@
      "Sumbu jalan dari Kraton ke utara masih bisa diikuti dengan jelas di citra sekarang."
     ],
     "icon": "kraton"
+   },
+   {
+    "id": "1925",
+    "a": "ygy-1925",
+    "b": "ygy-2026",
+    "center": [
+     110.3705,
+     -7.7905
+    ],
+    "zoom": 14.2,
+    "title": "Kota berwarna 1925",
+    "icon": "topografi",
+    "body": [
+     "Peta topografi skala 1:10.000 dari Topografische Dienst. Kota sudah melebar ke Kotabaru, permukiman Eropa baru di timur Kali Code, dan jalur kereta memotong kota dari barat ke timur.",
+     "Selisih posisinya sekitar 8 m, jadi jalan-jalan lama bisa diikuti sampai ke gang di citra sekarang."
+    ]
+   },
+   {
+    "id": "1945",
+    "a": "ygy-1945",
+    "b": "ygy-2026",
+    "center": [
+     110.3725,
+     -7.7915
+    ],
+    "zoom": 14.6,
+    "title": "Peta Sekutu 1945",
+    "icon": "grid",
+    "body": [
+     "Peta militer Sekutu ini disalin dari peta 1925 dan diperbarui dari lembar 1:25.000 tahun 1935, lalu diberi grid untuk menunjuk lokasi. Cakupannya hanya pusat kota, dan batas selatannya memotong kompleks Kraton."
+    ]
    },
    {
     "id": "1990",
@@ -260,6 +307,22 @@
  "surakarta": {
   "lede": "Surakarta pada 1946, kota dua istana di sebelah barat Bengawan Solo.",
   "story": [
+   {
+    "id": "1884",
+    "a": "skt-1884",
+    "b": "skt-2026",
+    "center": [
+     110.8315,
+     -7.569
+    ],
+    "zoom": 13.6,
+    "title": "Kota dua istana dan dua stasiun",
+    "icon": "rel",
+    "body": [
+     "Peta topografi skala 1:20.000 ini sudah menggambar Stasiun Balapan di jalur ke Semarang dan Stasiun Jebres di jalur ke Madiun, yang dibuka pada 1884. Keraton Kasunanan, Pura Mangkunegaran, dan Benteng Vastenburg berada di tengah kota yang masih dikelilingi sawah.",
+     "Katalog arsip mencatat peta ini sekitar 1873, tetapi stasiun Jebres menunjukkan bahwa peta ini dibuat paling cepat 1884."
+    ]
+   },
    {
     "id": "1946",
     "a": "skt-1946",
@@ -365,6 +428,22 @@
   "lede": "Makassar, kota pelabuhan di pantai barat Sulawesi Selatan, berawal dari Benteng Rotterdam di tepi laut.",
   "story": [
    {
+    "id": "1814",
+    "a": "mks-1814",
+    "b": "mks-2026",
+    "center": [
+     119.408,
+     -5.134
+    ],
+    "zoom": 15.4,
+    "title": "Benteng Rotterdam 1814",
+    "icon": "benteng",
+    "body": [
+     "Salinan gambar tangan tahun 1814 ini menggambar Benteng Rotterdam, kampung Vlaardingen di utaranya, dan Kampung Baru di selatan. Arah timur berada di sisi atas lembar.",
+     "Pantai 1814 kira-kira mengikuti jalan pesisir sekarang, Jalan Nusantara dan Jalan Penghibur. Semua daratan di barat jalan itu adalah hasil reklamasi."
+    ]
+   },
+   {
     "id": "1903",
     "a": "mks-1903",
     "b": "mks-2026",
@@ -378,6 +457,37 @@
     "body": [
      "Peta laut Inggris ini disurvei pada 1844 dan diperbarui sampai 1903. Daratannya dibiarkan kosong, tetapi kota di sekitar Benteng Rotterdam, garis pantai, dan gosong karang di depannya tergambar rinci.",
      "Geser garis di sekitar Pantai Losari. Pantai 1903 berada di sisi timur, sedangkan di depannya sekarang berdiri daratan reklamasi Center Point of Indonesia."
+    ]
+   },
+   {
+    "id": "1916",
+    "a": "mks-1916",
+    "b": "mks-2026",
+    "center": [
+     119.415,
+     -5.137
+    ],
+    "zoom": 14.6,
+    "title": "Peta kota 1916",
+    "icon": "topografi",
+    "body": [
+     "Peta kota resmi skala 1:5.000. Lapangan Karebosi, Benteng Rotterdam, dan jalan-jalan Kampung Baru tergambar hampir sama dengan sekarang, sedangkan bagian timur kota masih berupa tambak dan sawah."
+    ]
+   },
+   {
+    "id": "1938",
+    "a": "mks-1938",
+    "b": "mks-2026",
+    "center": [
+     119.418,
+     -5.13
+    ],
+    "zoom": 14.0,
+    "title": "Makassar menjelang perang",
+    "icon": "peta",
+    "body": [
+     "Peta skala 1:10.000 ini menggambarkan keadaan 1938. Pelabuhan dengan Wilhelmina Steiger, kolam perahu, dan Pulau Lae-Lae dengan pemecah ombaknya sudah tergambar.",
+     "Bandingkan dengan citra sekarang di pesisir barat, tempat Pantai Losari dan Center Point of Indonesia kini berdiri di atas laut 1938."
     ]
    },
    {
@@ -453,6 +563,22 @@
   "lede": "Palembang tumbuh di kedua tepi Sungai Musi, dengan kawasan Ilir di utara dan Ulu di selatan.",
   "story": [
    {
+    "id": "1820",
+    "a": "plb-1820",
+    "b": "plb-2026",
+    "center": [
+     104.7612,
+     -2.9912
+    ],
+    "zoom": 15.4,
+    "title": "Keraton Kuto Besak sekitar 1820",
+    "icon": "kraton",
+    "body": [
+     "Peta gambar tangan ini menggambar keraton baru Kesultanan Palembang, yang kini dikenal sebagai Benteng Kuto Besak, dan keraton lama di sebelahnya, kini lokasi Museum Sultan Mahmud Badaruddin II. Setahun kemudian, pada 1821, Belanda menaklukkan kesultanan ini.",
+     "Hanya kawasan di antara Sungai Sekanak dan Tengkuruk yang ditampilkan, karena di luar itu jarak pada peta mengecil."
+    ]
+   },
+   {
     "id": "1915",
     "a": "plb-1915",
     "b": "plb-2026",
@@ -466,6 +592,21 @@
     "body": [
      "Peta skala 1:5.000 ini diukur pada 1914 sampai 1915. Kraton, yaitu Benteng Kuto Besak, dan Masjid Agung berada di tepi utara. Permukiman diberi nomor per kampung, dari I sampai XXXVI Ilir di utara dan I sampai XIV Ulu di selatan.",
      "Belum ada jembatan. Jembatan Ampera baru dibuka pada 1965, tepat di muara Sungai Tengkuruk yang pada peta ini masih berupa kanal. Di seberang, rel kereta dari pedalaman berakhir di Kertapati, di muara Sungai Ogan."
+    ]
+   },
+   {
+    "id": "1945",
+    "a": "plb-1945",
+    "b": "plb-2026",
+    "center": [
+     104.756,
+     -2.988
+    ],
+    "zoom": 14.0,
+    "title": "Palembang 1945 dari foto udara",
+    "icon": "grid",
+    "body": [
+     "Peta Sekutu ini diperkecil dari peta kota 1:5.000 tahun 1933, lalu diperbarui dengan foto udara sampai 1945. Jembatan Ampera belum ada, karena baru dibangun pada 1962 sampai 1965."
     ]
    },
    {
@@ -505,6 +646,21 @@
     ]
    },
    {
+    "id": "1915",
+    "a": "pdg-1915",
+    "b": "pdg-2026",
+    "center": [
+     100.365,
+     -0.95
+    ],
+    "zoom": 14.4,
+    "title": "Peta kota 1915",
+    "icon": "topografi",
+    "body": [
+     "Peta kota resmi skala 1:5.000 yang diperbarui dari data kadaster. Jalur kereta ke pelabuhan, Banjir Kanal, dan hampir semua jalan pusat kota sudah tergambar, dengan selisih posisi sekitar 4 m."
+    ]
+   },
+   {
     "id": "1990",
     "a": "pdg-1990",
     "b": "pdg-2026",
@@ -524,6 +680,21 @@
  "manado": {
   "lede": "Manado berada di teluk di ujung utara Sulawesi, menghadap Pulau Manado Tua dan Bunaken, dengan Gunung Klabat dan Lokon di belakangnya.",
   "story": [
+   {
+    "id": "1922",
+    "a": "mdo-1922",
+    "b": "mdo-2026",
+    "center": [
+     124.841,
+     1.495
+    ],
+    "zoom": 15.4,
+    "title": "Lahan pelabuhan 1922",
+    "icon": "pesisir",
+    "body": [
+     "Peta skala 1:2.000 ini dibuat untuk menetapkan lahan pelabuhan Manado di sekitar muara Sungai Tondano. Muara lama itu sekarang menjadi kolam pelabuhan, dan pantai di depannya sudah direklamasi untuk kawasan Boulevard."
+    ]
+   },
    {
     "id": "1943",
     "a": "mdo-1943",
@@ -561,6 +732,37 @@
   "lede": "Ambon tumbuh di sisi selatan Teluk Ambon, di sekitar Benteng Victoria yang direbut VOC dari Portugis pada 1605.",
   "story": [
    {
+    "id": "1718",
+    "a": "amb-1718",
+    "b": "amb-2026",
+    "center": [
+     128.188,
+     -3.695
+    ],
+    "zoom": 15.0,
+    "title": "Kota VOC 1718",
+    "icon": "benteng",
+    "body": [
+     "Gravir ini meniru denah François Valentijn dan menggambarkan Ambon pada 1718. Jalan-jalan inti kota di sekitar Benteng Victoria ternyata masih mengikuti pola yang sama dengan sekarang.",
+     "Perbukitan digambar dalam perspektif, jadi tepi peta bisa meleset 100 sampai 250 m."
+    ]
+   },
+   {
+    "id": "1823",
+    "a": "amb-1823",
+    "b": "amb-2026",
+    "center": [
+     128.19,
+     -3.693
+    ],
+    "zoom": 14.2,
+    "title": "Kota dan kebun 1823",
+    "icon": "peta",
+    "body": [
+     "Peta gambar tangan Kapitein Ingenieur Brouwer menggambar kota dan kebun di sekitarnya, dari Batu Merah sampai Benteng. Pusat kota cocok sekitar 20 m, sedangkan tepinya bisa meleset sampai 60 m."
+    ]
+   },
+   {
     "id": "1914",
     "a": "amb-1914",
     "b": "amb-2026",
@@ -574,6 +776,21 @@
     "body": [
      "Peta laut Inggris ini pertama terbit pada 1896 dan diperbarui pada 1914 dari peta pemerintah Hindia Belanda tahun 1911. Kota Amboina tergambar di sekitar Benteng Victoria, dengan dermaga batu bara di Wainitu dan kebun cengkih di lereng bukit.",
      "Di utara kota, Teluk Ambon menyempit di antara Poka dan Galala sebelum melebar lagi menjadi teluk dalam. Sejak 2016, Jembatan Merah Putih melintas tepat di bagian sempit itu."
+    ]
+   },
+   {
+    "id": "1944",
+    "a": "amb-1944",
+    "b": "amb-2026",
+    "center": [
+     128.179,
+     -3.696
+    ],
+    "zoom": 14.8,
+    "title": "Ambon Town 1944",
+    "icon": "grid",
+    "body": [
+     "Peta kota militer Amerika Serikat skala sekitar 1:5.000, dibuat pada masa pendudukan Jepang. Bangunan penting diberi nomor, dan daftarnya tercetak di laut, di luar bagian yang ditampilkan."
     ]
    },
    {
@@ -596,6 +813,21 @@
  "banjarmasin": {
   "lede": "Banjarmasin tumbuh di pertemuan Sungai Martapura dan Barito. Kesultanan Banjar bermula di Kuin, di tepi sungai di utara kota.",
   "story": [
+   {
+    "id": "1893",
+    "a": "bjm-1893",
+    "b": "bjm-2026",
+    "center": [
+     114.6,
+     -3.33
+    ],
+    "zoom": 12.6,
+    "title": "Peta geologi 1893",
+    "icon": "peta",
+    "body": [
+     "Peta ini dibuat untuk Jaarboek van het Mijnwezen, jadi isinya batuan dan tambang, tetapi sungai dan jalannya cukup rinci untuk melihat Banjarmasin pada 1893. Kota masih menempel di tepi Sungai Martapura, dikelilingi rawa."
+    ]
+   },
    {
     "id": "1916",
     "a": "bjm-1916",
@@ -633,6 +865,21 @@
   "lede": "Pontianak berdiri pada 1771 sebagai kesultanan di pertemuan Sungai Kapuas Kecil dan Sungai Landak. Garis khatulistiwa melintas sekitar 3 km di utara pusat kota.",
   "story": [
    {
+    "id": "1887",
+    "a": "pon-1887",
+    "b": "pon-2026",
+    "center": [
+     109.345,
+     -0.028
+    ],
+    "zoom": 13.4,
+    "title": "Pontianak 1887",
+    "icon": "topografi",
+    "body": [
+     "Lembar 2 dari peta topografi skala 1:20.000 hasil ukur 1886 sampai 1887. Pontianak masih berupa kota kecil di pertemuan Kapuas dan Landak, dikelilingi parit dan kebun."
+    ]
+   },
+   {
     "id": "1889",
     "a": "pon-1889",
     "b": "pon-2026",
@@ -646,6 +893,21 @@
     "body": [
      "Lembar Pontijanak ini bagian dari peta jalan dan sungai Keresidenan Borneo Bagian Barat berskala 1:50.000. Topographisch Bureau di Batavia mengukurnya pada 1886 sampai 1888 dan menerbitkannya pada 1889.",
      "Rumah residen dan kampung seperti Kantor, Darat, dan Kebon Tjina ada di tepi barat Sungai Kapuas Kecil. Keraton sultan berada di Kampung Dalam, di seberangnya, dekat muara Sungai Landak. Legenda peta memberi huruf M pada kampung Melayu dan C pada kampung Tionghoa."
+    ]
+   },
+   {
+    "id": "1934",
+    "a": "pon-1934",
+    "b": "pon-2026",
+    "center": [
+     109.3375,
+     -0.025
+    ],
+    "zoom": 15.0,
+    "title": "Denah kota 1934",
+    "icon": "topografi",
+    "body": [
+     "Denah kota skala 1:5.000 dari Landschap Opname-Dienst. Kota lama di tepi barat daya Kapuas sudah tertata, dan sebagian besar jalannya masih sama dengan sekarang. Sisi Siantan di seberang sungai tergambar sekitar 90 m terlalu ke utara."
     ]
    },
    {
@@ -668,6 +930,22 @@
  "denpasar": {
   "lede": "Denpasar dan pesisir selatan Bali tumbuh paling cepat setelah pariwisata massal datang pada 1970-an. Sebagian besar perubahannya terjadi di laut dan di teluk, bukan hanya di darat.",
   "story": [
+   {
+    "id": "1923",
+    "a": "dps-1923",
+    "b": "dps-2026",
+    "center": [
+     115.225,
+     -8.6
+    ],
+    "zoom": 12.0,
+    "title": "Desa-desa di utara Denpasar",
+    "icon": "topografi",
+    "body": [
+     "Peta topografi skala 1:50.000 hasil ukur 1923 ini menggambar desa-desa di utara Denpasar, dari Mengwi sampai Blahbatuh. Kota Denpasar sendiri hanya terlihat di tepi bawah lembar.",
+     "Geser garis di bagian bawah peta: sebagian besar sawah di dekat Denpasar sekarang sudah menjadi permukiman."
+    ]
+   },
    {
     "id": "1963",
     "a": "dps-1963",

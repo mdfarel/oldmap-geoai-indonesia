@@ -1,0 +1,105 @@
+{
+ "file": "data/iiif/plb-1820.jpg, Nationaal Archief (4.VELH 362), manuscript",
+ "note": "Rough fit of a hand-drawn plan, kraton precinct only. Tied to the four corners of the Nieuwe Kraton (Benteng Kuto Besak), the mouths of the Sekanak and Tengkuruk creeks and the Inlandsche Kerk (Masjid Agung); RMSE about 43 m. Outside the precinct the plan shrinks distances (the Ogan mouth sits about 0.8 km off, Bukit Siguntang about 2 km), so only the island between the Musi, Sekanak, Kapuran and Tengkuruk is kept.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Nieuwe Kraton (Benteng Kuto Besak), south bastion",
+   "px": [
+    3168,
+    2893
+   ],
+   "lonlat": [
+    104.758444,
+    -2.992703
+   ]
+  },
+  {
+   "name": "Nieuwe Kraton (Benteng Kuto Besak), west bastion",
+   "px": [
+    3572,
+    2882
+   ],
+   "lonlat": [
+    104.757451,
+    -2.991133
+   ]
+  },
+  {
+   "name": "Nieuwe Kraton (Benteng Kuto Besak), east bastion",
+   "px": [
+    3170,
+    3390
+   ],
+   "lonlat": [
+    104.760722,
+    -2.991416
+   ]
+  },
+  {
+   "name": "Nieuwe Kraton (Benteng Kuto Besak), north bastion",
+   "px": [
+    3545,
+    3385
+   ],
+   "lonlat": [
+    104.760036,
+    -2.989841
+   ]
+  },
+  {
+   "name": "S. Skanak mouth",
+   "px": [
+    3140,
+    2500
+   ],
+   "lonlat": [
+    104.75741,
+    -2.99477
+   ]
+  },
+  {
+   "name": "S. Tengkoeroek mouth (north end of Jembatan Ampera)",
+   "px": [
+    2890,
+    3700
+   ],
+   "lonlat": [
+    104.7626,
+    -2.9902
+   ]
+  },
+  {
+   "name": "Inlandsche Kerk (Masjid Agung)",
+   "px": [
+    3815,
+    3570
+   ],
+   "lonlat": [
+    104.760275,
+    -2.987824
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    2920,
+    2420
+   ],
+   [
+    4000,
+    2420
+   ],
+   [
+    4000,
+    3800
+   ],
+   [
+    2920,
+    3800
+   ]
+  ]
+ ],
+ "cut": []
+}

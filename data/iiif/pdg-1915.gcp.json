@@ -1,0 +1,447 @@
+{
+ "file": "data/iiif/pdg-1915.jpg, Leiden University Libraries IIIF (hdl 1887.1/item:2011558), downsampled to 6612 px wide (scale 0.718)",
+ "note": "Matched to OpenStreetMap: street junctions across the town (Rasuna Said, Ujung Gurun, Sudirman, Sawahan, Plein van Rome, Nieuweweg/HOS Cokroaminoto, Nipah), the Rasuna Said bridge over the Banjir Kanal and railway crossings of the Pulau Air line. Title, legend and key block cut, and the blank paper east and south of the Batang Arau (with the N.B. note) left out. Station yard and Simpang Haru not used: both were rebuilt.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Plein van Rome NW corner (Jl M. Yamin x Jl Tuanku Imam Bonjol)",
+   "px": [
+    2722,
+    5478
+   ],
+   "lonlat": [
+    100.361189,
+    -0.951413
+   ]
+  },
+  {
+   "name": "Jl Rasuna Said bridge over Banjir Kanal",
+   "px": [
+    2733,
+    1706
+   ],
+   "lonlat": [
+    100.361277,
+    -0.931114
+   ]
+  },
+  {
+   "name": "Goeroenweg x Nieuweweg (roundabout of Jl Hayam Wuruk, Jl HOS Cokroaminoto, Jl Nipah)",
+   "px": [
+    1305,
+    7180
+   ],
+   "lonlat": [
+    100.353625,
+    -0.960543
+   ]
+  },
+  {
+   "name": "Jl Rasuna Said x Jl Khatib Sulaiman / Jl Ahmad Khatib",
+   "px": [
+    2728,
+    768
+   ],
+   "lonlat": [
+    100.361391,
+    -0.925983
+   ]
+  },
+  {
+   "name": "Jl Ujung Gurun x Jl Veteran",
+   "px": [
+    1442,
+    2378
+   ],
+   "lonlat": [
+    100.354471,
+    -0.93467
+   ]
+  },
+  {
+   "name": "Jl Samudra x Jl Hang Tuah",
+   "px": [
+    1073,
+    5612
+   ],
+   "lonlat": [
+    100.352482,
+    -0.9521
+   ]
+  },
+  {
+   "name": "Jl Ahmad Yani x Jl Jenderal Sudirman",
+   "px": [
+    2848,
+    3857
+   ],
+   "lonlat": [
+    100.361883,
+    -0.942674
+   ]
+  },
+  {
+   "name": "Jl Jati Tanah Tinggi x Jl Perintis Kemerdekaan",
+   "px": [
+    3660,
+    2232
+   ],
+   "lonlat": [
+    100.366209,
+    -0.93396
+   ]
+  },
+  {
+   "name": "railway x Jl Proklamasi",
+   "px": [
+    4083,
+    5329
+   ],
+   "lonlat": [
+    100.36845,
+    -0.950641
+   ]
+  },
+  {
+   "name": "railway x Jl Pasar Hilir",
+   "px": [
+    3828,
+    6940
+   ],
+   "lonlat": [
+    100.367037,
+    -0.959319
+   ]
+  },
+  {
+   "name": "Jl Sawahan x Jl Dr Wahidin",
+   "px": [
+    4672,
+    4250
+   ],
+   "lonlat": [
+    100.3715146,
+    -0.9448
+   ]
+  },
+  {
+   "name": "Jl Sawahan x Jl Andalas",
+   "px": [
+    5500,
+    3985
+   ],
+   "lonlat": [
+    100.375893,
+    -0.943433
+   ]
+  },
+  {
+   "name": "Jl HOS Cokroaminoto x Jl Tepi Pasang",
+   "px": [
+    2655,
+    6902
+   ],
+   "lonlat": [
+    100.360818,
+    -0.959103
+   ]
+  },
+  {
+   "name": "Jl Kampung Dobi x Jl Nipah",
+   "px": [
+    1875,
+    7595
+   ],
+   "lonlat": [
+    100.356682,
+    -0.962774
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    423,
+    467
+   ],
+   [
+    6216,
+    466
+   ],
+   [
+    6211,
+    8521
+   ],
+   [
+    412,
+    8487
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    4000,
+    467
+   ],
+   [
+    6216,
+    466
+   ],
+   [
+    6215,
+    3570
+   ],
+   [
+    4000,
+    3570
+   ]
+  ],
+  [
+   [
+    6216,
+    4480
+   ],
+   [
+    5970,
+    4480
+   ],
+   [
+    5970,
+    4980
+   ],
+   [
+    5790,
+    5400
+   ],
+   [
+    5610,
+    5740
+   ],
+   [
+    5640,
+    5910
+   ],
+   [
+    5560,
+    5930
+   ],
+   [
+    5360,
+    5800
+   ],
+   [
+    5160,
+    5715
+   ],
+   [
+    4975,
+    5650
+   ],
+   [
+    4790,
+    5670
+   ],
+   [
+    4665,
+    5840
+   ],
+   [
+    4640,
+    6000
+   ],
+   [
+    4660,
+    6170
+   ],
+   [
+    4685,
+    6340
+   ],
+   [
+    4700,
+    6514
+   ],
+   [
+    4695,
+    6686
+   ],
+   [
+    4745,
+    6790
+   ],
+   [
+    4830,
+    6840
+   ],
+   [
+    4940,
+    6865
+   ],
+   [
+    5050,
+    6900
+   ],
+   [
+    5160,
+    6990
+   ],
+   [
+    5230,
+    7100
+   ],
+   [
+    5265,
+    7217
+   ],
+   [
+    5265,
+    7330
+   ],
+   [
+    5225,
+    7425
+   ],
+   [
+    5130,
+    7520
+   ],
+   [
+    5020,
+    7595
+   ],
+   [
+    4890,
+    7655
+   ],
+   [
+    4817,
+    7665
+   ],
+   [
+    4729,
+    7635
+   ],
+   [
+    4557,
+    7655
+   ],
+   [
+    4386,
+    7645
+   ],
+   [
+    4214,
+    7620
+   ],
+   [
+    4043,
+    7550
+   ],
+   [
+    3957,
+    7482
+   ],
+   [
+    3871,
+    7412
+   ],
+   [
+    3786,
+    7395
+   ],
+   [
+    3700,
+    7430
+   ],
+   [
+    3529,
+    7575
+   ],
+   [
+    3357,
+    7645
+   ],
+   [
+    3186,
+    7705
+   ],
+   [
+    2843,
+    7858
+   ],
+   [
+    2600,
+    7975
+   ],
+   [
+    2286,
+    8085
+   ],
+   [
+    1971,
+    8245
+   ],
+   [
+    1814,
+    8355
+   ],
+   [
+    1657,
+    8410
+   ],
+   [
+    1500,
+    8400
+   ],
+   [
+    1343,
+    8385
+   ],
+   [
+    1186,
+    8355
+   ],
+   [
+    1029,
+    8322
+   ],
+   [
+    871,
+    8260
+   ],
+   [
+    765,
+    8160
+   ],
+   [
+    750,
+    8061
+   ],
+   [
+    690,
+    7950
+   ],
+   [
+    610,
+    7860
+   ],
+   [
+    530,
+    7800
+   ],
+   [
+    412,
+    7790
+   ],
+   [
+    412,
+    8487
+   ],
+   [
+    6211,
+    8521
+   ]
+  ]
+ ]
+}

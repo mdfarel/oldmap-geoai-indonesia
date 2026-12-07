@@ -1,0 +1,288 @@
+{
+ "file": "data/iiif/mks-1938.jpg, Leiden University Libraries IIIF (hdl 1887.1/item:1997104), downsampled to 6710 x 9000 (0.7269 of full size)",
+ "note": "Tied to OpenStreetMap street junctions from Cohoorn weg (Jl. Yos Sudarso) in the north to Samboengdjawa in the south, plus two bastion tips of Fort Rotterdam. The sheet is drawn about 13 deg off north; affine fit, 1.19 m per pixel. Title and legend, north arrow, library stamp and a paper label cut. The Tallo river (NE) and the islands (W) lie outside the control points and are extrapolated.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Hooge Pad x Komedie laan = Jl. Ahmad Yani x Jl. Kajaolalido (Karebosi NW)",
+   "px": [
+    2438,
+    4322
+   ],
+   "lonlat": [
+    119.41065,
+    -5.13299
+   ]
+  },
+  {
+   "name": "Juliana weg x Hospitaal weg = Jl. Kartini x Jl. Jend. Sudirman (Karebosi SE)",
+   "px": [
+    2805,
+    4535
+   ],
+   "lonlat": [
+    119.413977,
+    -5.136034
+   ]
+  },
+  {
+   "name": "Cohoorn weg x Jl. Yos Sudarso",
+   "px": [
+    2666,
+    2645
+   ],
+   "lonlat": [
+    119.41695,
+    -5.11595
+   ]
+  },
+  {
+   "name": "Klapper laan x Jl. Sudirman/Ratulangi = Jl. Haji Bau",
+   "px": [
+    3205,
+    5607
+   ],
+   "lonlat": [
+    119.415628,
+    -5.14831
+   ]
+  },
+  {
+   "name": "Dadi weg x Jl. Ratulangi = Jl. Kaswari",
+   "px": [
+    3328,
+    5937
+   ],
+   "lonlat": [
+    119.4161,
+    -5.15205
+   ]
+  },
+  {
+   "name": "Matoanging weg x Jl. Ratulangi = Jl. Pajonga Daeng Ngalle",
+   "px": [
+    3664,
+    6790
+   ],
+   "lonlat": [
+    119.41758,
+    -5.16186
+   ]
+  },
+  {
+   "name": "Klapper laan x Jl. Arief Rate / Opu Daeng Risadju",
+   "px": [
+    2976,
+    5675
+   ],
+   "lonlat": [
+    119.41302,
+    -5.14847
+   ]
+  },
+  {
+   "name": "Klapper laan x Jl. Lasinrang / Andi Mappanyukki",
+   "px": [
+    3093,
+    5638
+   ],
+   "lonlat": [
+    119.414444,
+    -5.14841
+   ]
+  },
+  {
+   "name": "Roembia weg x Wahidin = Jl. Tentara Pelajar x Jl. Dr. Wahidin Sudirohusodo",
+   "px": [
+    2457,
+    3283
+   ],
+   "lonlat": [
+    119.41319,
+    -5.12226
+   ]
+  },
+  {
+   "name": "Malimongang weg x Wahidin = Jl. Tarakan x Jl. Dr. Wahidin Sudirohusodo",
+   "px": [
+    2394,
+    3058
+   ],
+   "lonlat": [
+    119.413083,
+    -5.119632
+   ]
+  },
+  {
+   "name": "Schietbaan weg x Hospitaal weg = Jl. Saddang Lama/Karunrung x Jl. Sudirman",
+   "px": [
+    3100,
+    5336
+   ],
+   "lonlat": [
+    119.415253,
+    -5.145252
+   ]
+  },
+  {
+   "name": "Schietbaan weg x Maradekaja weg = Jl. Saddang Lama x Jl. Latimojong",
+   "px": [
+    3683,
+    5293
+   ],
+   "lonlat": [
+    119.4214,
+    -5.14621
+   ]
+  },
+  {
+   "name": "Nieuwe Tello weg bend = Jl. Masjid Raya x Jl. Sunu",
+   "px": [
+    3890,
+    3886
+   ],
+   "lonlat": [
+    119.42685,
+    -5.13203
+   ]
+  },
+  {
+   "name": "Matoanging weg x Samboengdjawa weg = Jl. Kakatua/Pajonga Daeng Ngalle x Jl. Opu Daeng Risadju",
+   "px": [
+    3262,
+    6834
+   ],
+   "lonlat": [
+    119.413277,
+    -5.16124
+   ]
+  },
+  {
+   "name": "Jl. Opu Daeng Risadju x Jl. Baji Dakka I (Samboengdjawa, south end of loop)",
+   "px": [
+    3362,
+    8532
+   ],
+   "lonlat": [
+    119.410441,
+    -5.179487
+   ]
+  },
+  {
+   "name": "Fort Rotterdam, NE bastion tip",
+   "px": [
+    2063,
+    4437
+   ],
+   "lonlat": [
+    119.406395,
+    -5.133073
+   ]
+  },
+  {
+   "name": "Fort Rotterdam, SE bastion tip",
+   "px": [
+    2105,
+    4576
+   ],
+   "lonlat": [
+    119.406489,
+    -5.134818
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    152,
+    217
+   ],
+   [
+    6558,
+    177
+   ],
+   [
+    6541,
+    8833
+   ],
+   [
+    172,
+    8858
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    4590,
+    7860
+   ],
+   [
+    6210,
+    7860
+   ],
+   [
+    6210,
+    8560
+   ],
+   [
+    4590,
+    8560
+   ]
+  ],
+  [
+   [
+    5170,
+    5240
+   ],
+   [
+    5310,
+    5240
+   ],
+   [
+    5700,
+    6900
+   ],
+   [
+    5520,
+    6900
+   ]
+  ],
+  [
+   [
+    5520,
+    7220
+   ],
+   [
+    5950,
+    7220
+   ],
+   [
+    5950,
+    7390
+   ],
+   [
+    5520,
+    7390
+   ]
+  ],
+  [
+   [
+    6110,
+    8550
+   ],
+   [
+    6500,
+    8550
+   ],
+   [
+    6500,
+    8830
+   ],
+   [
+    6110,
+    8830
+   ]
+  ]
+ ]
+}

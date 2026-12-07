@@ -1,0 +1,212 @@
+{
+ "file": "data/iiif/plb-1945.jpg, Leiden University Libraries IIIF (hdl 1887.1/item:815654), downsampled to 9000 px wide (scale 0.914)",
+ "note": "Matched to OpenStreetMap: Benteng Kuto Besak walls, Sekanak bridge on Jl Merdeka, street junctions in Ilir and Seberang Ulu, Boom Baru, Ogan bridge at Kertapati. Title box, key to numbered locations and north arrow cut. South-west corner (Musi upstream of Kertapati, drawn about 250 m south of the real river) left out.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Sekanak x Jl Merdeka bridge",
+   "px": [
+    4605,
+    2495
+   ],
+   "lonlat": [
+    104.75588,
+    -2.99114
+   ]
+  },
+  {
+   "name": "Benteng Kuto Besak, centre of the walled compound",
+   "px": [
+    4999,
+    2543
+   ],
+   "lonlat": [
+    104.759163,
+    -2.991273
+   ]
+  },
+  {
+   "name": "Jl Masjid Lama x Jl Segaran",
+   "px": [
+    5542,
+    1990
+   ],
+   "lonlat": [
+    104.763741,
+    -2.9863
+   ]
+  },
+  {
+   "name": "Jl Dokter Cipto x Jl Talang Kerangga",
+   "px": [
+    3095,
+    2236
+   ],
+   "lonlat": [
+    104.743528,
+    -2.989742
+   ]
+  },
+  {
+   "name": "Jl Dokter Cipto x Jl Jaksa Agung R. Suprapto",
+   "px": [
+    2685,
+    2005
+   ],
+   "lonlat": [
+    104.739992,
+    -2.98793
+   ]
+  },
+  {
+   "name": "Ogan bridge (Kertapati), mid-river",
+   "px": [
+    4265,
+    5545
+   ],
+   "lonlat": [
+    104.75303,
+    -3.01651
+   ]
+  },
+  {
+   "name": "Boom Baru: Jl Perintis Kemerdekaan x Jl Slamet Riyadi",
+   "px": [
+    7327,
+    1232
+   ],
+   "lonlat": [
+    104.778593,
+    -2.979026
+   ]
+  },
+  {
+   "name": "Jl RE Martadinata (road to Betung ferry) x Jl Yos Sudarso",
+   "px": [
+    7798,
+    1012
+   ],
+   "lonlat": [
+    104.782582,
+    -2.977109
+   ]
+  },
+  {
+   "name": "Jl Ali Gatmir x Jl Slamet Riyadi (Segaran road)",
+   "px": [
+    6255,
+    1332
+   ],
+   "lonlat": [
+    104.769606,
+    -2.980662
+   ]
+  },
+  {
+   "name": "Jl Haji Faqih Usman x Jl KH Asyik (Seberang Ulu)",
+   "px": [
+    4785,
+    3935
+   ],
+   "lonlat": [
+    104.757375,
+    -3.002924
+   ]
+  },
+  {
+   "name": "Jl Gubah x Jl Ratna (west of Sekanak)",
+   "px": [
+    4222,
+    2800
+   ],
+   "lonlat": [
+    104.752823,
+    -2.993839
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    402,
+    425
+   ],
+   [
+    8135,
+    442
+   ],
+   [
+    8125,
+    6551
+   ],
+   [
+    1700,
+    6545
+   ],
+   [
+    1700,
+    5350
+   ],
+   [
+    385,
+    5350
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    402,
+    425
+   ],
+   [
+    2545,
+    425
+   ],
+   [
+    2545,
+    1635
+   ],
+   [
+    402,
+    1635
+   ]
+  ],
+  [
+   [
+    6470,
+    3775
+   ],
+   [
+    8135,
+    3775
+   ],
+   [
+    8135,
+    6551
+   ],
+   [
+    6470,
+    6551
+   ]
+  ],
+  [
+   [
+    7440,
+    2740
+   ],
+   [
+    7640,
+    2740
+   ],
+   [
+    7640,
+    3520
+   ],
+   [
+    7440,
+    3520
+   ]
+  ]
+ ]
+}

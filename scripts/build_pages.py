@@ -42,7 +42,7 @@ FAQ = [
     ["Apa itu Peta Lama?",
      "Peta Lama adalah peta web dari GEOAI untuk membandingkan peta kuno kota-kota Indonesia dengan citra satelit sekarang. "
      "Ada " + str(len(old_maps)) + " peta lama dari " + str(min(L["year"] for L in old_maps)) + " sampai " + str(max(L["year"] for L in old_maps)) +
-     " untuk " + str(len(cities)) + " kota, ditambah citra Landsat sekitar 1990 dan Sentinel-2 terbaru. Setiap peta sudah digeoreferensi, "
+     " untuk " + str(len(cities)) + " kota, ditambah citra Landsat sekitar 1990 dan 2001 serta Sentinel-2 terbaru. Setiap peta sudah digeoreferensi, "
      "jadi bisa digeser atau ditumpuk tepat di atas lokasinya hari ini."],
     ["Kota apa saja yang tersedia?", "Saat ini ada " + str(len(cities)) + " kota: " + city_list + "."],
     ["Dari mana peta-peta lama ini berasal?",
@@ -82,7 +82,7 @@ METHOD = ('<section class="block"><h3>Cara peta ini disusun</h3>'
           "<p>Peta lama diambil dari koleksi digital perpustakaan dan arsip melalui IIIF, dan kami hanya memakai yang berstatus domain publik. "
           "Titik kontrolnya berasal dari anotasi georeferensi di Allmaps. Peta yang belum dianotasi di sana, seperti Cronenberg 1866 dan peta laut Admiralty, kami ikat sendiri. "
           "Setiap peta ditransformasi secara afin (polinomial orde 1), jadi bagian yang jauh dari titik kontrol bisa sedikit bergeser.</p>"
-          "<p>Citra sekitar 1990 (untuk Denpasar sekitar 1995) adalah median piksel bebas awan Landsat 5 TM (USGS Collection 2), dan citra terbaru adalah median piksel bebas awan "
+          "<p>Citra sekitar 1990 (untuk Denpasar sekitar 1995) adalah median piksel bebas awan Landsat 5 TM, citra sekitar 2001 dari Landsat 7 ETM+ sebelum Mei 2003 (keduanya USGS Collection 2), dan citra terbaru adalah median piksel bebas awan "
           "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenFreeMap, berbasis data © kontributor OpenStreetMap dan OpenMapTiles.</p></section>")
 def faq_html():
     return ('<section class="block faq"><h3>Tanya jawab</h3>' +
@@ -210,7 +210,7 @@ def city_line(C):
     a, z = span(C); old = [L for L in layers_of(C) if not sat(L)]
     return f"- [{name_old(C)}]({SITE}/kota/{C['id']}/): peta {join_id(year_label(L) for L in old)}, citra satelit sampai {z}. {clip(C['lede'], 220)}"
 intro = ("> Peta Lama adalah peta web gratis dari GEOAI (geoai.id) untuk membandingkan peta kuno kota-kota Indonesia, dari zaman VOC sampai Hindia Belanda "
-         "dan awal kemerdekaan, dengan citra satelit Landsat sekitar 1990 dan Sentinel-2 terbaru. Ada " + str(len(old_maps)) + " peta lama (" + str(first) + " sampai " +
+         "dan awal kemerdekaan, dengan citra satelit Landsat sekitar 1990 dan 2001 serta Sentinel-2 terbaru. Ada " + str(len(old_maps)) + " peta lama (" + str(first) + " sampai " +
          str(max(L["year"] for L in old_maps)) + ") untuk " + str(len(cities)) + " kota. Setiap peta sudah digeoreferensi, ditampilkan dengan penggeser dua sisi, "
          "dan disertai cerita singkat per periode serta sumber arsipnya.\n\n"
          "In English: Peta Lama (Old Maps of Indonesia) is a free web map by GEOAI that overlays georeferenced public-domain colonial maps of " + str(len(cities)) +

@@ -343,6 +343,20 @@
    "circa": true
   },
   {
+   "id": "jkt-2001",
+   "city": "jakarta",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
+   "circa": true
+  },
+  {
    "id": "jkt-2026",
    "city": "jakarta",
    "year": 2026,
@@ -396,6 +410,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "bdg-2001",
+   "city": "bandung",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -454,6 +482,20 @@
    "circa": true
   },
   {
+   "id": "smg-2001",
+   "city": "semarang",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
+   "circa": true
+  },
+  {
    "id": "smg-2026",
    "city": "semarang",
    "year": 2026,
@@ -481,6 +523,55 @@
    "short": "Peta kota"
   },
   {
+   "id": "ygy-1830",
+   "city": "yogyakarta",
+   "year": 1830,
+   "kind": "local",
+   "title": "Platte grond van de hoofdplaats Jogjakarta omstreeks 1830",
+   "creator": "Landsdrukkerij, Batavia (cetakan kemudian, Plaat III), keadaan sekitar 1830, skala 1:5.184",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:815199",
+   "rights": "Domain publik",
+   "note": "Denah kota yang menggambarkan keadaan sekitar 1830, dengan sisipan denah kraton bertahun 1893. Diikat GEOAI dengan 12 titik kontrol pada empat pojok beteng, Plengkung Nirbaya dan Tarunasura, Benteng Vredeburg, Gedung Agung, Masjid Gedhe, Alun-alun Kidul, dan Taman Sari. Wilayah di timur Kali Code tergambar terlalu sempit sehingga Pakualaman bergeser sekitar 450 m ke barat. Kotak judul, sisipan kraton, dan skala dipotong.",
+   "short": "Landsdrukkerij",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:815199"
+   },
+   "circa": true
+  },
+  {
+   "id": "ygy-1925",
+   "city": "yogyakarta",
+   "year": 1925,
+   "kind": "local",
+   "title": "Jogjakarta en omstreken",
+   "creator": "Topografische Dienst, Weltevreden, skala 1:10.000",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:2012431",
+   "rights": "Domain publik",
+   "note": "Peta topografi kota skala 1:10.000. Diikat GEOAI dengan 19 titik kontrol di persimpangan jalan, Tugu, Pura Pakualaman, dan jembatan Kali Winongo. Daftar bangunan, daftar nama jalan, legenda, dan skala dipotong.",
+   "short": "Topografi",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:2012431"
+   }
+  },
+  {
+   "id": "ygy-1945",
+   "city": "yogyakarta",
+   "year": 1945,
+   "kind": "local",
+   "title": "Town plan of Jogjakarta",
+   "creator": "Survey Production Centre South East Asia (Hind 1072), skala 1:10.000, edisi pertama November 1945, cetak Juni 1946",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:2012460",
+   "rights": "Domain publik",
+   "note": "Salinan peta kota Topografische Dienst 1925 yang diperbarui dari lembar 1:25.000 tahun 1935, jadi bukan pengukuran baru. Cakupannya hanya pusat kota, dan batas selatannya memotong kompleks kraton. Diikat GEOAI dengan 17 titik kontrol di persimpangan jalan, jembatan Kali Winongo, Tugu, dan Pura Pakualaman. Legenda dipotong.",
+   "short": "Sekutu",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:2012460"
+   }
+  },
+  {
    "id": "ygy-1990",
    "city": "yogyakarta",
    "year": 1990,
@@ -492,6 +583,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "ygy-2001",
+   "city": "yogyakarta",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -522,6 +627,23 @@
    "short": "Peta Sekutu"
   },
   {
+   "id": "skt-1884",
+   "city": "surakarta",
+   "year": 1884,
+   "kind": "local",
+   "title": "Soerakarta en Omstreken",
+   "creator": "Topographisch Bureau, Batavia, skala 1:20.000",
+   "holder": "Nationaal Archief (4.MIKO 1636)",
+   "link": "https://www.nationaalarchief.nl/onderzoeken/archief/4.MIKO/invnr/1636",
+   "rights": "Domain publik",
+   "note": "Peta topografi skala 1:20.000. Katalog Nationaal Archief mencatat sekitar 1873, tetapi Stasiun Solo Jebres yang dibuka pada 1884 sudah tergambar, jadi peta ini dibuat paling cepat 1884. Diikat GEOAI dengan 13 titik kontrol di persimpangan jalan, perlintasan rel, Benteng Vastenburg, dan Alun-alun Lor. Rel di timur Jebres tergambar sekitar 100 m terlalu ke utara.",
+   "short": "Topographisch Bureau",
+   "src": {
+    "iiif": "https://service.archief.nl/iip/iipsrv?IIIF=bb/2f/50/59/82/57/45/84/9a/e8/79/07/c6/09/23/a3/a57378fe-7653-4453-8e84-6c647945ab17.jp2"
+   },
+   "circa": true
+  },
+  {
    "id": "skt-1990",
    "city": "surakarta",
    "year": 1990,
@@ -533,6 +655,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "skt-2001",
+   "city": "surakarta",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -603,6 +739,20 @@
    "circa": true
   },
   {
+   "id": "sby-2001",
+   "city": "surabaya",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
+   "circa": true
+  },
+  {
    "id": "sby-2026",
    "city": "surabaya",
    "year": 2026,
@@ -629,6 +779,54 @@
    "short": "Admiralty"
   },
   {
+   "id": "mks-1814",
+   "city": "makassar",
+   "year": 1814,
+   "kind": "local",
+   "title": "Situatieplan van het fort Rotterdam op Macassar met de daarvoor leggende rheede",
+   "creator": "C.F. Reimer (benteng) dan A.A. Buyskes (reede), salinan gambar tangan 's-Gravenhage 5 November 1814, skala 1:5.600",
+   "holder": "Nationaal Archief (4.VELH 544)",
+   "link": "https://www.nationaalarchief.nl/onderzoeken/archief/4.VELH/invnr/544",
+   "rights": "Domain publik",
+   "note": "Salinan gambar tangan tahun 1814 dari pengukuran yang lebih tua, digambar dengan arah timur di sisi atas. Diikat GEOAI dengan 12 titik kontrol di bastion Benteng Rotterdam, persimpangan jalan Kampung Baru, dan bekas Redoute Vredenburg. Laut lepas beserta pulau, kotak judul, dan skala batang dipotong, sedangkan tepi utara dan Mariso dapat bergeser 50 sampai 80 m.",
+   "short": "Gambar tangan",
+   "src": {
+    "iiif": "https://service.archief.nl/iip/iipsrv?IIIF=f0/a4/e2/70/2e/80/40/95/a6/07/91/2f/16/a0/2e/8b/03d65a66-0c55-4b60-9664-61e3a4ac9fb9.jp2"
+   }
+  },
+  {
+   "id": "mks-1916",
+   "city": "makassar",
+   "year": 1916,
+   "kind": "local",
+   "title": "Makassar en omstreken",
+   "creator": "Topografische Inrichting, Batavia, skala 1:5.000",
+   "holder": "Nationaal Archief (4.MIKO 2143)",
+   "link": "https://www.nationaalarchief.nl/onderzoeken/archief/4.MIKO/invnr/2143",
+   "rights": "Domain publik",
+   "note": "Peta kota resmi skala 1:5.000. Diikat GEOAI dengan 18 titik kontrol di persimpangan jalan, sebagian besar bertanda titik tinggi pada peta, dan bastion Benteng Rotterdam. Judul, legenda, dan sambungan kain di tengah lembar dipotong.",
+   "short": "Topografi",
+   "src": {
+    "iiif": "https://service.archief.nl/iip/iipsrv?IIIF=db/29/e2/2f/67/71/4d/84/a2/6c/47/5f/25/6a/2f/d0/411874c7-9a28-4e53-9471-fb5237afdb09.jp2"
+   }
+  },
+  {
+   "id": "mks-1938",
+   "city": "makassar",
+   "year": 1938,
+   "kind": "local",
+   "title": "Makasser en omstreken: toestand in het jaar 1938",
+   "creator": "Digambar ulang (gecalqueerd) oleh Aliman, 22 Mei 1937, skala 1:10.000",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:1997104",
+   "rights": "Domain publik",
+   "note": "Peta kota skala 1:10.000 yang menggambarkan keadaan 1938, digambar miring sekitar 13 derajat dari arah utara. Diikat GEOAI dengan 17 titik kontrol di persimpangan jalan dan bastion Benteng Rotterdam. Judul, legenda, panah utara, dan cap perpustakaan dipotong.",
+   "short": "Kota",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:1997104"
+   }
+  },
+  {
    "id": "mks-1990",
    "city": "makassar",
    "year": 1990,
@@ -640,6 +838,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "mks-2001",
+   "city": "makassar",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -696,6 +908,20 @@
    "circa": true
   },
   {
+   "id": "mdn-2001",
+   "city": "medan",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
+   "circa": true
+  },
+  {
    "id": "mdn-2026",
    "city": "medan",
    "year": 2026,
@@ -722,6 +948,39 @@
    "short": "Topografi"
   },
   {
+   "id": "plb-1820",
+   "city": "palembang",
+   "year": 1820,
+   "kind": "local",
+   "title": "Plattegrond van de stad Palembang",
+   "creator": "Tidak diketahui (gambar tangan), sekitar 1820",
+   "holder": "Nationaal Archief (4.VELH 362)",
+   "link": "https://www.nationaalarchief.nl/onderzoeken/archief/4.VELH/invnr/362",
+   "rights": "Domain publik",
+   "note": "Peta gambar tangan dengan arah barat (hulu Musi) di sisi atas. Diikat GEOAI dengan 7 titik kontrol di sudut Benteng Kuto Besak, muara Sekanak dan Tengkuruk, serta Masjid Agung. Hanya kawasan keraton antara Sekanak dan Tengkuruk yang ditampilkan, karena di luar itu jarak pada peta mengecil.",
+   "short": "Gambar tangan",
+   "src": {
+    "iiif": "https://service.archief.nl/iip/iipsrv?IIIF=11/73/fb/eb/ed/85/49/88/91/90/fd/93/31/a2/b0/a9/e6569a16-b08c-4440-9195-14e2edfa023a.jp2"
+   },
+   "circa": true
+  },
+  {
+   "id": "plb-1945",
+   "city": "palembang",
+   "year": 1945,
+   "kind": "local",
+   "title": "Palembang (West Sheet)",
+   "creator": "Survey Production Centre South East Asia (dicetak 110 Map Production Company, Royal Engineers), September 1945, skala 1:10.000",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:815654",
+   "rights": "Domain publik",
+   "note": "Peta kota hasil reduksi peta 1:5.000 tahun 1933 yang diperbarui dengan foto udara sampai 1945. Diikat GEOAI dengan 11 titik kontrol di Benteng Kuto Besak, jembatan, dan persimpangan jalan di Ilir dan Ulu. Kotak judul, daftar nomor lokasi, panah utara, dan sudut barat daya yang menyimpang dipotong.",
+   "short": "Sekutu",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:815654"
+   }
+  },
+  {
    "id": "plb-1990",
    "city": "palembang",
    "year": 1990,
@@ -733,6 +992,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "plb-2001",
+   "city": "palembang",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -762,6 +1035,22 @@
    "short": "Admiralty"
   },
   {
+   "id": "pdg-1915",
+   "city": "padang",
+   "year": 1915,
+   "kind": "local",
+   "title": "Padang",
+   "creator": "Topographische Inrichting, Batavia, skala 1:5.000",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:2011558",
+   "rights": "Domain publik",
+   "note": "Peta kota resmi skala 1:5.000 yang diperbarui dari data kadaster. Diikat GEOAI dengan 14 titik kontrol di persimpangan jalan, jembatan Banjir Kanal, dan perlintasan rel. Judul, legenda, dan kertas kosong di timur dan selatan Batang Arau dipotong.",
+   "short": "Topografi",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:2011558"
+   }
+  },
+  {
    "id": "pdg-1990",
    "city": "padang",
    "year": 1990,
@@ -773,6 +1062,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "pdg-2001",
+   "city": "padang",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -802,6 +1105,22 @@
    "short": "Army Map Service"
   },
   {
+   "id": "mdo-1922",
+   "city": "manado",
+   "year": 1922,
+   "kind": "local",
+   "title": "Kaart aangevende de haventerreinen en de belangengrens voor de haven te Menado",
+   "creator": "Topografische Inrichting, Batavia, skala 1:2.000",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:2012221",
+   "rights": "Domain publik",
+   "note": "Peta lahan pelabuhan Manado skala 1:2.000. Diikat GEOAI dengan 19 titik kontrol di persimpangan jalan dari Jalan Sam Ratulangi sampai Jalan Hasanuddin. Garis pantai, dermaga, dan muara Tondano tidak dipakai karena sudah direklamasi dan dipindah. Judul, catatan pengesahan, legenda, dan cap perpustakaan dipotong.",
+   "short": "Pelabuhan",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:2012221"
+   }
+  },
+  {
    "id": "mdo-1990",
    "city": "manado",
    "year": 1990,
@@ -813,6 +1132,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "mdo-2001",
+   "city": "manado",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -842,6 +1175,54 @@
    "short": "Admiralty"
   },
   {
+   "id": "amb-1718",
+   "city": "ambon",
+   "year": 1718,
+   "kind": "local",
+   "title": "Plan d'Amboine, tel qu'il étoit en 1718 / Platte-grond van Amboina, zoo als het was in den Jaare 1718",
+   "creator": "Jacob van der Schley menurut François Valentijn, cetak 1747 sampai 1780",
+   "holder": "Rijksmuseum (NG-2014-24-6)",
+   "link": "https://www.rijksmuseum.nl/en/collection/NG-2014-24-6",
+   "rights": "Domain publik",
+   "note": "Denah bergambar dengan perbukitan digambar dalam perspektif. Diikat GEOAI dengan 11 titik kontrol di jalan-jalan inti kota, Benteng Victoria, Wai Tomu, dan muara Wai Batu Gajah. Inti kota cocok sekitar 35 m, tetapi ujung Batu Merah serta kebun dan lembah di pedalaman meleset 100 sampai 250 m. Legenda, kotak judul, mawar angin, dan skala dipotong.",
+   "short": "Van der Schley",
+   "src": {
+    "iiif": "https://iiif.micr.io/AGWNb"
+   }
+  },
+  {
+   "id": "amb-1823",
+   "city": "ambon",
+   "year": 1823,
+   "kind": "local",
+   "title": "Kaart van de omlanden van den stad van Amboina",
+   "creator": "Kapitein Ingenieur Brouwer, disalin dari peta-peta lebih tua dengan perbaikan, Directie der Fortificatien, Desember 1823, skala 1:5.760",
+   "holder": "Nationaal Archief (4.VELH 565)",
+   "link": "https://www.nationaalarchief.nl/onderzoeken/archief/4.VELH/invnr/565",
+   "rights": "Domain publik",
+   "note": "Peta gambar tangan yang disusun dari peta-peta lebih tua, jadi ketelitiannya sedang: pusat kota meleset sekitar 20 m, tepi barat daya dan timur laut sampai 60 m. Diikat GEOAI dengan 8 titik kontrol di Benteng Victoria, persimpangan jalan, sungai, dan tanjung antara Batu Merah dan Halong, sebagian dibaca lewat peta 1944. Judul, panah utara, dan skala dipotong.",
+   "short": "Gambar tangan",
+   "src": {
+    "iiif": "https://service.archief.nl/iip/iipsrv?IIIF=f9/4b/8b/be/d4/b9/43/35/82/ec/af/78/5b/33/70/57/7e01cfc7-da13-4d55-ac10-5faefe12a501.jp2"
+   }
+  },
+  {
+   "id": "amb-1944",
+   "city": "ambon",
+   "year": 1944,
+   "kind": "local",
+   "title": "Ambon Town",
+   "creator": "Corps of Engineers, Angkatan Darat Amerika Serikat, skala sekitar 1:5.000",
+   "holder": "Nationaal Archief (4.MIKO 2594)",
+   "link": "https://www.nationaalarchief.nl/onderzoeken/archief/4.MIKO/invnr/2594",
+   "rights": "Domain publik",
+   "note": "Peta kota militer Amerika Serikat. Diikat GEOAI dengan 14 titik kontrol di persimpangan jalan dan jembatan dari Batu Merah sampai Benteng. Garis pantai tidak dipakai karena sudah direklamasi, dan garis bujur yang tercetak meleset sekitar 1,4 km. Daftar bangunan bernomor dan catatan umum yang tercetak di laut dipotong.",
+   "short": "Sekutu",
+   "src": {
+    "iiif": "https://service.archief.nl/iip/iipsrv?IIIF=a1/29/90/5d/a7/2e/42/57/89/37/f2/f2/c3/ad/a1/87/0f6531bd-286e-4c3c-b352-38a6ca59cdbc.jp2"
+   }
+  },
+  {
    "id": "amb-1990",
    "city": "ambon",
    "year": 1990,
@@ -853,6 +1234,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "amb-2001",
+   "city": "ambon",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -882,6 +1277,22 @@
    "short": "Topografische Inrichting"
   },
   {
+   "id": "bjm-1893",
+   "city": "banjarmasin",
+   "year": 1893,
+   "kind": "local",
+   "title": "Bandjermasin (Topografische, geologische, mineralogische en mijnbouwkundige kaart van een gedeelte der afdeeling Martapoera, blad 1)",
+   "creator": "Jaarboek van het Mijnwezen in Nederlandsch-Indië, jaargang 22, dicetak Stemler Czn, Amsterdam, skala 1:50.000",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:56517",
+   "rights": "Domain publik",
+   "note": "Lembar 1 peta geologi Jaarboek van het Mijnwezen 1893, jadi sungai dan jalan hanya digambar sebagai latar. Diikat GEOAI dengan titik kontrol di pertemuan anak sungai dan kelokan Sungai Martapura, karena garis lintang dan bujur yang tercetak meleset sekitar 1 km. Rawa di bagian selatan mengikuti bingkai garis lintang dan bujur yang sudah dikoreksi, dan alur sungai di sana bisa meleset 200 sampai 300 m.",
+   "short": "Geologi",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:56517"
+   }
+  },
+  {
    "id": "bjm-1990",
    "city": "banjarmasin",
    "year": 1990,
@@ -893,6 +1304,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "bjm-2001",
+   "city": "banjarmasin",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -923,6 +1348,38 @@
    "short": "Topographisch Bureau"
   },
   {
+   "id": "pon-1887",
+   "city": "pontianak",
+   "year": 1887,
+   "kind": "local",
+   "title": "Kaart van de hoofdplaats Pontijanak en omstreken en van Soengai Kakap met omliggend terrein, blad 2",
+   "creator": "Topographisch Bureau, Batavia, skala 1:20.000, diukur 1886 sampai 1887",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:91385",
+   "rights": "Domain publik",
+   "note": "Lembar 2 dari 4 lembar peta topografi skala 1:20.000, diukur 1886 sampai 1887. Diikat GEOAI dengan 8 titik kontrol di persimpangan jalan kota lama, kompleks makam kesultanan di Batu Layang, dan muara Sungai Ambawang. Alur Kapuas, Landak, dan Ambawang selaras dengan alur sekarang dalam 50 sampai 100 m.",
+   "short": "Topographisch Bureau",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:56103"
+   }
+  },
+  {
+   "id": "pon-1934",
+   "city": "pontianak",
+   "year": 1934,
+   "kind": "local",
+   "title": "Platte grond van de hoofdplaats Pontianak",
+   "creator": "B.O.W. dan Landschap Opname-Dienst, Pontianak, 1 Maret 1934, skala 1:5.000",
+   "holder": "Universitaire Bibliotheken Leiden",
+   "link": "https://hdl.handle.net/1887.1/item:2012456",
+   "rights": "Domain publik",
+   "note": "Denah kota skala 1:5.000. Diikat GEOAI dengan 11 titik kontrol di persimpangan jalan kota lama. Kawasan pasar meleset sekitar 20 sampai 40 m, dan sisi Siantan di seberang Kapuas tergambar sekitar 90 m terlalu jauh ke utara. Judul, panah utara, legenda, tanda tangan, dan cap perpustakaan dipotong.",
+   "short": "Kota",
+   "src": {
+    "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:2012456"
+   }
+  },
+  {
    "id": "pon-1990",
    "city": "pontianak",
    "year": 1990,
@@ -934,6 +1391,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "pon-2001",
+   "city": "pontianak",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -963,6 +1434,22 @@
    "short": "Admiralty"
   },
   {
+   "id": "dps-1923",
+   "city": "denpasar",
+   "year": 1923,
+   "kind": "local",
+   "title": "Bali, blad XLIV-62 C",
+   "creator": "Topografische Dienst, Weltevreden, skala 1:50.000, diukur 1923, terbit 1925",
+   "holder": "Australian National University",
+   "link": "http://hdl.handle.net/1885/108179",
+   "rights": "Domain publik",
+   "note": "Peta topografi skala 1:50.000. Lembar ini mencakup Mengwi, Peliatan, dan Blahbatuh di utara Denpasar, sedangkan kota Denpasar hanya berada di tepi bawah. Diikat GEOAI dengan 16 titik kontrol di persimpangan jalan kota dan desa.",
+   "short": "Topografi",
+   "src": {
+    "file": "https://digitalcollections.anu.edu.au/server/api/core/bitstreams/b56e174c-8dbd-41ec-9470-cd996db40af9/content"
+   }
+  },
+  {
    "id": "dps-1995",
    "city": "denpasar",
    "year": 1995,
@@ -974,6 +1461,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m. Arsip Landsat 5 untuk Bali di USGS baru lengkap mulai 1995, jadi lapisan ini memakai rekaman 1995 dan 1996.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "dps-2001",
+   "city": "denpasar",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {
@@ -1028,6 +1529,20 @@
    "rights": "Domain publik",
    "note": "Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.",
    "short": "Landsat 5",
+   "circa": true
+  },
+  {
+   "id": "kpg-2001",
+   "city": "kupang",
+   "year": 2001,
+   "kind": "landsat",
+   "title": "Citra Landsat 7 ETM+",
+   "creator": "NASA dan USGS",
+   "holder": "USGS (Planetary Computer)",
+   "link": "https://www.usgs.gov/landsat-missions",
+   "rights": "Domain publik",
+   "note": "Median piksel bebas awan Landsat 7 ETM+ Collection 2 dari pertengahan 1999 sampai Mei 2003, sebelum kerusakan Scan Line Corrector, warna asli, resolusi 30 m.",
+   "short": "Landsat 7",
    "circa": true
   },
   {

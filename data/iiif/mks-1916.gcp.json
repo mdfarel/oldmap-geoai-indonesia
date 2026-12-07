@@ -1,0 +1,281 @@
+{
+ "file": "data/iiif/mks-1916.jpg, Nationaal Archief 4.MIKO 2143 via IIIF, downsampled to 3832 x 9000 (0.4456 of full size)",
+ "note": "Tied to OpenStreetMap street junctions across the whole sheet (most marked by the map's own height benchmarks) plus two bastion tips of Fort Rotterdam. Affine fit; scale 0.95 m per pixel, rotation 0.3 deg. Title, legend and the cloth seam at y 4490-4506 cut. NE corner (fish ponds, now built over) has no control and is extrapolated.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Hooge Pad x west side of Koningsplein = Jl. Jend. Ahmad Yani x Jl. Kajaolalido (Karebosi NW)",
+   "px": [
+    853,
+    3148
+   ],
+   "lonlat": [
+    119.41065,
+    -5.13299
+   ]
+  },
+  {
+   "name": "Juliana weg x Hospitaalweg = Jl. Kartini x Jl. Jend. Sudirman (Karebosi SE)",
+   "px": [
+    1242,
+    3511
+   ],
+   "lonlat": [
+    119.413977,
+    -5.136034
+   ]
+  },
+  {
+   "name": "benchmark 2.2, Jl. Yos Sudarso x Jl. Ujung Tanah / Sabutung road",
+   "px": [
+    1584,
+    1198
+   ],
+   "lonlat": [
+    119.41695,
+    -5.11595
+   ]
+  },
+  {
+   "name": "benchmark 2.1, Roembia weg = Jl. Tentara Pelajar x Jl. Dr. Wahidin Sudirohusodo",
+   "px": [
+    1150,
+    1907
+   ],
+   "lonlat": [
+    119.41319,
+    -5.12226
+   ]
+  },
+  {
+   "name": "benchmark 1.5, Jl. Tentara Pelajar x Jl. Nusantara Baru",
+   "px": [
+    734,
+    1836
+   ],
+   "lonlat": [
+    119.4096,
+    -5.12162
+   ]
+  },
+  {
+   "name": "benchmark 1.2, Jl. Masjid Raya x Jl. Urip Sumoharjo x Jl. Gunung Bawakaraeng",
+   "px": [
+    2885,
+    3392
+   ],
+   "lonlat": [
+    119.4279,
+    -5.1349
+   ]
+  },
+  {
+   "name": "Opu Daeng Risadju x Dangko x Andi Mappaodang (Balang Baru, embankment)",
+   "px": [
+    922,
+    8604
+   ],
+   "lonlat": [
+    119.411244,
+    -5.180171
+   ]
+  },
+  {
+   "name": "Sudirman x Saddang Lama x Karunrung",
+   "px": [
+    1394,
+    4573
+   ],
+   "lonlat": [
+    119.415253,
+    -5.145252
+   ]
+  },
+  {
+   "name": "Sudirman x Ratulangi x Haji Bau",
+   "px": [
+    1430,
+    4925
+   ],
+   "lonlat": [
+    119.415628,
+    -5.14831
+   ]
+  },
+  {
+   "name": "Haji Bau x Arief Rate x Opu Daeng Risadju",
+   "px": [
+    1131,
+    4940
+   ],
+   "lonlat": [
+    119.41302,
+    -5.14847
+   ]
+  },
+  {
+   "name": "Ratulangi x Kaswari",
+   "px": [
+    1490,
+    5363
+   ],
+   "lonlat": [
+    119.4161,
+    -5.15205
+   ]
+  },
+  {
+   "name": "Ratulangi x Onta Lama",
+   "px": [
+    1528,
+    5803
+   ],
+   "lonlat": [
+    119.41645,
+    -5.15594
+   ]
+  },
+  {
+   "name": "Kakatua x Opu Daeng Risadju",
+   "px": [
+    1163,
+    6430
+   ],
+   "lonlat": [
+    119.413277,
+    -5.16124
+   ]
+  },
+  {
+   "name": "Ratulangi x Pajonga Daeng Ngalle",
+   "px": [
+    1650,
+    6505
+   ],
+   "lonlat": [
+    119.41758,
+    -5.16186
+   ]
+  },
+  {
+   "name": "Ratulangi x Veteran Selatan x Kumala",
+   "px": [
+    1921,
+    7121
+   ],
+   "lonlat": [
+    119.41989,
+    -5.16727
+   ]
+  },
+  {
+   "name": "benchmark 0.9, Nieuwe Tello weg = Jl. Masjid Raya x Jl. Sunu",
+   "px": [
+    2741,
+    3041
+   ],
+   "lonlat": [
+    119.42685,
+    -5.13203
+   ]
+  },
+  {
+   "name": "Fort Rotterdam, NE bastion tip",
+   "px": [
+    365,
+    3168
+   ],
+   "lonlat": [
+    119.406395,
+    -5.133073
+   ]
+  },
+  {
+   "name": "Fort Rotterdam, SE bastion tip",
+   "px": [
+    377,
+    3364
+   ],
+   "lonlat": [
+    119.406489,
+    -5.134818
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    78,
+    95
+   ],
+   [
+    3725,
+    95
+   ],
+   [
+    3725,
+    8900
+   ],
+   [
+    78,
+    8900
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    620,
+    170
+   ],
+   [
+    2190,
+    170
+   ],
+   [
+    2190,
+    375
+   ],
+   [
+    620,
+    375
+   ]
+  ],
+  [
+   [
+    2140,
+    7450
+   ],
+   [
+    3360,
+    7450
+   ],
+   [
+    3360,
+    8040
+   ],
+   [
+    2140,
+    8040
+   ]
+  ],
+  [
+   [
+    0,
+    4487
+   ],
+   [
+    3832,
+    4489
+   ],
+   [
+    3832,
+    4509
+   ],
+   [
+    0,
+    4507
+   ]
+  ]
+ ]
+}

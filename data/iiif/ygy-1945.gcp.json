@@ -1,0 +1,234 @@
+{
+ "file": "data/iiif/ygy-1945.jpg, Leiden University Libraries item 2012460 via IIIF, 5700 x 8270 (full size)",
+ "note": "Photographic copy of the 1925 Topografische Dienst town plan (1:10,000), revised from 1935 1:25,000 sheets; SPC SEA Hind 1072, 1st edition Nov. 1945, printed June 1946. Eight points carried over from the ygy-1925 fit by image matching (Tugu, Titik Nol, Pakualaman south front, Pingit, Bundaran UGM corner, Affandi x Urip Sumoharjo, Kyai Mojo Winongo bridge, AM Sangaji x Sardjito); nine more read directly (three Winongo bridges, Ngabean tramway crossing, Gondomanan, Katamso x Ireda, Taman Siswa x Sultan Agung, Decauville line x Kusumanegara, Kali Buntung bridge on Jl. Magelang). Affine, 0.848 m per pixel, rotation 0.1 deg. Kept the inner neatline; cut the legend in the top-right corner of the face. Street index, scale and print notes lie below the neatline.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Tugu Pal Putih",
+   "px": [
+    2255,
+    1912
+   ],
+   "lonlat": [
+    110.367072,
+    -7.782907
+   ]
+  },
+  {
+   "name": "Titik Nol: Residentielaan x Kampementsstraat (Jl. Margo Mulyo x Jl. Senopati)",
+   "px": [
+    1969,
+    4317
+   ],
+   "lonlat": [
+    110.364753,
+    -7.801375
+   ]
+  },
+  {
+   "name": "Pura Pakualaman, outer edge of the south front at the gate",
+   "px": [
+    3446,
+    4276
+   ],
+   "lonlat": [
+    110.3762,
+    -7.80104
+   ]
+  },
+  {
+   "name": "Pingit: Magelangsche weg x Pingit-weg (Jl. Magelang x Jl. Kyai Mojo)",
+   "px": [
+    1440,
+    1903
+   ],
+   "lonlat": [
+    110.36081,
+    -7.78282
+   ]
+  },
+  {
+   "name": "Terban: road corner, now Bundaran UGM",
+   "px": [
+    3421,
+    1022
+   ],
+   "lonlat": [
+    110.375952,
+    -7.775973
+   ]
+  },
+  {
+   "name": "Demangan: Balapan x road north (Jl. Urip Sumoharjo x Jl. Affandi)",
+   "px": [
+    4954,
+    1930
+   ],
+   "lonlat": [
+    110.387719,
+    -7.783094
+   ]
+  },
+  {
+   "name": "Pingit-weg bridge over the Winongo (Jl. Kyai Mojo)",
+   "px": [
+    966,
+    1889
+   ],
+   "lonlat": [
+    110.357112,
+    -7.78268
+   ]
+  },
+  {
+   "name": "Djetis x Prinses Juliana-laan (Jl. AM Sangaji x Jl. Prof. Dr. Sardjito)",
+   "px": [
+    2330,
+    1278
+   ],
+   "lonlat": [
+    110.367661,
+    -7.778101
+   ]
+  },
+  {
+   "name": "Winongo railway bridge (Kroya line)",
+   "px": [
+    725,
+    2643
+   ],
+   "lonlat": [
+    110.3553065,
+    -7.7885384
+   ]
+  },
+  {
+   "name": "Winongo bridge on the road west from Ngabean (Jl. RE Martadinata)",
+   "px": [
+    683,
+    4290
+   ],
+   "lonlat": [
+    110.354794,
+    -7.801065
+   ]
+  },
+  {
+   "name": "Winongo bridge south-west of the kraton (Jl. Letjen S. Parman)",
+   "px": [
+    542,
+    5224
+   ],
+   "lonlat": [
+    110.3537375,
+    -7.8082875
+   ]
+  },
+  {
+   "name": "Ngabean: tramway x road west (Jl. RE Martadinata)",
+   "px": [
+    862,
+    4290
+   ],
+   "lonlat": [
+    110.3562973,
+    -7.8011385
+   ]
+  },
+  {
+   "name": "Gondomanan junction (Jl. Brigjen Katamso x Jl. Senopati)",
+   "px": [
+    2546,
+    4337
+   ],
+   "lonlat": [
+    110.36927,
+    -7.80155
+   ]
+  },
+  {
+   "name": "Kintelan road x road east (Jl. Brigjen Katamso x Jl. Ireda)",
+   "px": [
+    2537,
+    5200
+   ],
+   "lonlat": [
+    110.369166,
+    -7.808134
+   ]
+  },
+  {
+   "name": "Gevangenis-laan x Pakualaman road (Jl. Taman Siswa x Jl. Sultan Agung)",
+   "px": [
+    3772,
+    4364
+   ],
+   "lonlat": [
+    110.3786802,
+    -7.8017354
+   ]
+  },
+  {
+   "name": "Decauville line x Sentoel road (Jl. Soga x Jl. Kusumanegara)",
+   "px": [
+    4300,
+    4376
+   ],
+   "lonlat": [
+    110.3827178,
+    -7.8018546
+   ]
+  },
+  {
+   "name": "Magelangsche weg bridge over Kali Buntung (Jl. Magelang)",
+   "px": [
+    1465,
+    1192
+   ],
+   "lonlat": [
+    110.361037,
+    -7.777362
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    412,
+    600
+   ],
+   [
+    5219,
+    578
+   ],
+   [
+    5244,
+    5494
+   ],
+   [
+    427,
+    5501
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    4040,
+    584
+   ],
+   [
+    5222,
+    584
+   ],
+   [
+    5222,
+    1544
+   ],
+   [
+    4040,
+    1544
+   ]
+  ]
+ ]
+}

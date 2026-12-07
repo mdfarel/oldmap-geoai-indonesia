@@ -1,0 +1,168 @@
+{
+ "file": "data/iiif/mks-1814.jpg, Nationaal Archief 4.VELH 544 via IIIF, downsampled to 9000 x 3848 (0.4507 of full size)",
+ "note": "Manuscript copy (The Hague, 5 Nov 1814) of surveys by C.F. Reimer and A.A. Buyskes; drawn with east at the top. Tied to the five bastion tips of Fort Rotterdam (OSM polygon), six street junctions of Kampong Baroe that survive as Jl. Pattimura, Samiun, Wahab Tarru, Bau Massepe, Somba Opu and Pasar Ikan, and the demolished Redoute Vredenburg placed from the georeferenced 1916 sheet. Affine fit, about 1.07 m per pixel, rotation -89.9 deg. Kept the land strip and the roadstead down to the anchorages; the open sea with the islands Klein and Groot Lely (Groot Lely sits about 200 m from today's Lae-Lae), the title cartouche, the scale bar and the strip right of the paper join at x 7035 are left out. North of Vlaardingen and Mariso in the south have no control: the old beach there agrees with the modern coast road and the 1916 shore to about 50-80 m.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Fort Rotterdam NE bastion tip",
+   "px": [
+    2608,
+    992
+   ],
+   "lonlat": [
+    119.406395,
+    -5.133073
+   ]
+  },
+  {
+   "name": "Fort Rotterdam SE bastion tip",
+   "px": [
+    2792,
+    983
+   ],
+   "lonlat": [
+    119.406489,
+    -5.134818
+   ]
+  },
+  {
+   "name": "Fort Rotterdam SW bastion tip",
+   "px": [
+    2808,
+    1127
+   ],
+   "lonlat": [
+    119.405144,
+    -5.134958
+   ]
+  },
+  {
+   "name": "Fort Rotterdam NW bastion tip",
+   "px": [
+    2592,
+    1149
+   ],
+   "lonlat": [
+    119.404921,
+    -5.132918
+   ]
+  },
+  {
+   "name": "Fort Rotterdam W bastion (Bone) tip",
+   "px": [
+    2704,
+    1166
+   ],
+   "lonlat": [
+    119.40478,
+    -5.133978
+   ]
+  },
+  {
+   "name": "Redoute Vredenburg (demolished, now the NE corner of Karebosi), central building; position taken from the georeferenced 1916 sheet",
+   "px": [
+    2641,
+    185
+   ],
+   "lonlat": [
+    119.41416,
+    -5.133302
+   ]
+  },
+  {
+   "name": "Kampong Baroe: Jl. Pattimura x Jl. Samiun",
+   "px": [
+    2937,
+    958
+   ],
+   "lonlat": [
+    119.4067,
+    -5.1361
+   ]
+  },
+  {
+   "name": "Kampong Baroe: Jl. Samiun x Jl. Wahab Tarru",
+   "px": [
+    3004,
+    940
+   ],
+   "lonlat": [
+    119.406953,
+    -5.137001
+   ]
+  },
+  {
+   "name": "Kampong Baroe: Jl. Samiun x Jl. Bau Massepe",
+   "px": [
+    3112,
+    902
+   ],
+   "lonlat": [
+    119.407298,
+    -5.13802
+   ]
+  },
+  {
+   "name": "Kampong Baroe: Jl. Somba Opu x Jl. Bau Massepe",
+   "px": [
+    3128,
+    1000
+   ],
+   "lonlat": [
+    119.406368,
+    -5.138166
+   ]
+  },
+  {
+   "name": "Kampong Baroe: Jl. Pattimura x Jl. Ujung Pandang x Jl. Pasar Ikan",
+   "px": [
+    2946,
+    1127
+   ],
+   "lonlat": [
+    119.405126,
+    -5.136266
+   ]
+  },
+  {
+   "name": "Kampong Baroe: Jl. Somba Opu x Jl. Wahab Tarru",
+   "px": [
+    3022,
+    1030
+   ],
+   "lonlat": [
+    119.406048,
+    -5.137213
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    106,
+    133
+   ],
+   [
+    7025,
+    119
+   ],
+   [
+    7025,
+    1820
+   ],
+   [
+    1560,
+    1820
+   ],
+   [
+    1560,
+    1650
+   ],
+   [
+    106,
+    1650
+   ]
+  ]
+ ],
+ "cut": []
+}

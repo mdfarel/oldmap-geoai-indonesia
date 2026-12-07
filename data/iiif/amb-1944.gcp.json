@@ -1,0 +1,219 @@
+{
+ "file": "data/iiif/amb-1944.jpg, from the Nationaal Archief IIIF image (4.MIKO 2594), downsampled to 9000 px wide",
+ "note": "Street junctions, road bridges and forks from Batu Merah to Benteng matched to OpenStreetMap. Shore, wharves and the field by the fort left out: the waterfront was filled and rebuilt. Printed graticule is about 1.4 km off in longitude and was not used. Index of numbered buildings and the general note, both printed in the bay, cut.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Roundabout of Jl. A.M. Sangaji, Said Perintah, Diponegoro and Dr. Soetomo",
+   "px": [
+    5272,
+    3324
+   ],
+   "lonlat": [
+    128.18012,
+    -3.6984
+   ]
+  },
+  {
+   "name": "Mardika, Jl. Tulukabessy at the cross street",
+   "px": [
+    6458,
+    1672
+   ],
+   "lonlat": [
+    128.1862,
+    -3.68992
+   ]
+  },
+  {
+   "name": "Jl. Rijali bridge over Wai Tomu",
+   "px": [
+    6630,
+    2955
+   ],
+   "lonlat": [
+    128.187053,
+    -3.69649
+   ]
+  },
+  {
+   "name": "Jl. Dr. Kayadoe at Jl. Dr. Siwabessy, Batu Gantung",
+   "px": [
+    4162,
+    4672
+   ],
+   "lonlat": [
+    128.174453,
+    -3.705125
+   ]
+  },
+  {
+   "name": "Benteng, Jl. Nona Saar Sopacua at the Gudang Arang road",
+   "px": [
+    1922,
+    4711
+   ],
+   "lonlat": [
+    128.16285,
+    -3.70509
+   ]
+  },
+  {
+   "name": "Batu Merah, Jl. Jend. Sudirman at the road east of the bridge",
+   "px": [
+    6752,
+    1088
+   ],
+   "lonlat": [
+    128.187728,
+    -3.687064
+   ]
+  },
+  {
+   "name": "Batu Merah, Jl. Sultan Hasanudin fork",
+   "px": [
+    6658,
+    650
+   ],
+   "lonlat": [
+    128.187234,
+    -3.68472
+   ]
+  },
+  {
+   "name": "Benteng, Jl. Nona Saar Sopacua bridge",
+   "px": [
+    1672,
+    4722
+   ],
+   "lonlat": [
+    128.161606,
+    -3.705121
+   ]
+  },
+  {
+   "name": "Benteng, Jl. Dr. Malaihollo fork",
+   "px": [
+    1368,
+    4650
+   ],
+   "lonlat": [
+    128.160067,
+    -3.704705
+   ]
+  },
+  {
+   "name": "Benteng, Jl. Dr. Kayadoe fork",
+   "px": [
+    1898,
+    5046
+   ],
+   "lonlat": [
+    128.162766,
+    -3.706805
+   ]
+  },
+  {
+   "name": "Kapala Air, road bridge over Wai Batu Gajah",
+   "px": [
+    7143,
+    4733
+   ],
+   "lonlat": [
+    128.18979,
+    -3.70571
+   ]
+  },
+  {
+   "name": "Jl. Rijali at Jl. Skip",
+   "px": [
+    6688,
+    2893
+   ],
+   "lonlat": [
+    128.187274,
+    -3.696211
+   ]
+  },
+  {
+   "name": "Jl. Sultan Babullah at the cross street (Hatiwi)",
+   "px": [
+    4602,
+    3393
+   ],
+   "lonlat": [
+    128.176711,
+    -3.698612
+   ]
+  },
+  {
+   "name": "Kudamati, Jl. Dr. Kayadoe at the road south",
+   "px": [
+    4024,
+    5122
+   ],
+   "lonlat": [
+    128.173617,
+    -3.707413
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    795,
+    517
+   ],
+   [
+    8005,
+    513
+   ],
+   [
+    8010,
+    5477
+   ],
+   [
+    808,
+    5490
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    1330,
+    720
+   ],
+   [
+    2480,
+    720
+   ],
+   [
+    2480,
+    2035
+   ],
+   [
+    1330,
+    2035
+   ]
+  ],
+  [
+   [
+    1490,
+    2460
+   ],
+   [
+    2190,
+    2460
+   ],
+   [
+    2190,
+    3380
+   ],
+   [
+    1490,
+    3380
+   ]
+  ]
+ ]
+}

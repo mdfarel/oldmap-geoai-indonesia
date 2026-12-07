@@ -1,0 +1,222 @@
+{
+ "file": "data/iiif/amb-1718.jpg, from the Rijksmuseum image (NG-2014-24-6)",
+ "note": "Pictorial engraving (plan of 1718 after Valentijn, J. van der Schley), hills drawn in perspective. Tied with 11 points: the Heerenstraat (Jl. Pattimura) and Koningsstraat (Jl. Sultan Hairun, Jan Paays) at four cross streets, the top of the Heerenstraat at the road to Soya, the canal street at the roundabout of Jl. Said Perintah, Fort Victoria, the Wai Tomu loop and its bridge on the road to Batu Merah, and the mouth of the Wai Batu Gajah (Haong); fort and mouth read on the 1944 plan. Town core between Wai Tomu and Wai Batu Gajah within about 35 m. The engraver drew the grid square and the edges too close: the Batu Merah end, the gardens inland and the upper Batu Gajah valley drift 100 to 250 m. Fitted 0.36 to 0.40 m/px against 0.34 m/px from the scale bar of 100 Rhineland roeden. Legend, title cartouche, compass rose and scale bar cut.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Fort Victoria, middle of the fort complex (via the 1944 plan)",
+   "px": [
+    3350,
+    4350
+   ],
+   "lonlat": [
+    128.182199,
+    -3.691592
+   ]
+  },
+  {
+   "name": "Heerenstraat (Jl. Pattimura) at the street below the church and orphanage",
+   "px": [
+    3415,
+    3361
+   ],
+   "lonlat": [
+    128.183792,
+    -3.694685
+   ]
+  },
+  {
+   "name": "Koningsstraat (Jl. Sultan Hairun) at the same street",
+   "px": [
+    3860,
+    3361
+   ],
+   "lonlat": [
+    128.182605,
+    -3.695644
+   ]
+  },
+  {
+   "name": "Heerenstraat (Jl. Pattimura) at the street above the esplanade (Lapangan Merdeka)",
+   "px": [
+    3415,
+    3701
+   ],
+   "lonlat": [
+    128.183115,
+    -3.693711
+   ]
+  },
+  {
+   "name": "Koningsstraat (Jl. Sultan Hairun) at the street in front of the fort (Jl. Slamet Riyadi, A.Y. Patty)",
+   "px": [
+    3870,
+    4040
+   ],
+   "lonlat": [
+    128.181096,
+    -3.693581
+   ]
+  },
+  {
+   "name": "Koningsstraat (Jl. Jan Paays) at the canal street (Jl. Said Perintah)",
+   "px": [
+    3860,
+    3080
+   ],
+   "lonlat": [
+    128.183062,
+    -3.696223
+   ]
+  },
+  {
+   "name": "Top of the Heerenstraat at the road to Soya (Jl. Pattimura, Rijali, Ahmad Yani, Sirimau)",
+   "px": [
+    3465,
+    2120
+   ],
+   "lonlat": [
+    128.186036,
+    -3.697764
+   ]
+  },
+  {
+   "name": "Wai Tomu, corner of the loop where it turns seaward",
+   "px": [
+    2290,
+    3035
+   ],
+   "lonlat": [
+    128.187516,
+    -3.693478
+   ]
+  },
+  {
+   "name": "Wai Tomu, crossing of the road to Batu Merah (Jl. Rijali bridge)",
+   "px": [
+    2955,
+    2205
+   ],
+   "lonlat": [
+    128.187053,
+    -3.69649
+   ]
+  },
+  {
+   "name": "Canal street at the road inland (roundabout of Jl. Said Perintah, Diponegoro, A.M. Sangaji)",
+   "px": [
+    4730,
+    3115
+   ],
+   "lonlat": [
+    128.18012,
+    -3.6984
+   ]
+  },
+  {
+   "name": "Wai Batu Gajah (Haong), mouth of the western branch (via the 1944 plan)",
+   "px": [
+    5640,
+    4170
+   ],
+   "lonlat": [
+    128.175262,
+    -3.696381
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    295,
+    380
+   ],
+   [
+    6115,
+    345
+   ],
+   [
+    6165,
+    4755
+   ],
+   [
+    305,
+    4760
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    290,
+    375
+   ],
+   [
+    1560,
+    375
+   ],
+   [
+    1560,
+    1990
+   ],
+   [
+    290,
+    1990
+   ]
+  ],
+  [
+   [
+    2480,
+    375
+   ],
+   [
+    4030,
+    375
+   ],
+   [
+    4030,
+    1070
+   ],
+   [
+    2480,
+    1070
+   ]
+  ],
+  [
+   [
+    2360,
+    4300
+   ],
+   [
+    2720,
+    4300
+   ],
+   [
+    2720,
+    4720
+   ],
+   [
+    2360,
+    4720
+   ]
+  ],
+  [
+   [
+    4870,
+    4460
+   ],
+   [
+    6170,
+    4460
+   ],
+   [
+    6170,
+    4760
+   ],
+   [
+    4870,
+    4760
+   ]
+  ]
+ ]
+}

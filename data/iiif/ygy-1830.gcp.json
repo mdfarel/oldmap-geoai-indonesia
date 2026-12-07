@@ -1,0 +1,215 @@
+{
+ "file": "data/iiif/ygy-1830.jpg, Leiden University Libraries item 815199 via IIIF, 6190 x 7832 (full size)",
+ "note": "Printed plan (Plaat III, scale 1:5184 = 36 Rijnland roeden to the inch) of the town around 1830, with an inset of the kraton dated 1893, so the plate itself is later. Tied to the beteng and the core landmarks only: the four corner bastions, Plengkung Nirbaya and Plengkung Tarunasura, Fort Vredeburg, Gedung Agung, the Masjid Gedhe main hall, the Alun-alun Kidul square, and Sumur Gumuling and Pulo Kenanga at Taman Sari. Affine, about 0.44 m per pixel (matches the printed scale bar), rotation 0.0 deg. The drawn beteng is a little skewed: the west wall leans more than in reality, so the SW bastion is off by about 55 m. Nothing north of Fort Vredeburg could be tied (the Tugu lies beyond the top edge, 'n. de Witte paal'), so the northern half is extrapolated. East of Kali Code is compressed: the Pakualaman (T) is drawn several hundred metres too far west. Kept the inner neatline; cut the title and legend box, the 1893 kraton inset and the scale bar.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Beteng NW bastion (Pojok Beteng Lor)",
+   "px": [
+    1490,
+    4957
+   ],
+   "lonlat": [
+    110.356418,
+    -7.804471
+   ]
+  },
+  {
+   "name": "Beteng NE bastion (Pojok Beteng Lor Wetan)",
+   "px": [
+    4680,
+    4877
+   ],
+   "lonlat": [
+    110.3691,
+    -7.804008
+   ]
+  },
+  {
+   "name": "Beteng SE bastion (Pojok Beteng Wetan)",
+   "px": [
+    4490,
+    7418
+   ],
+   "lonlat": [
+    110.368369,
+    -7.814521
+   ]
+  },
+  {
+   "name": "Beteng SW bastion (Pojok Beteng Kulon)",
+   "px": [
+    1275,
+    7080
+   ],
+   "lonlat": [
+    110.356134,
+    -7.812796
+   ]
+  },
+  {
+   "name": "A Fort (Vredeburg), centre of the four bastion tips",
+   "px": [
+    3967,
+    3985
+   ],
+   "lonlat": [
+    110.36633,
+    -7.80031
+   ]
+  },
+  {
+   "name": "South gate in the beteng wall (Plengkung Nirbaya / Gading)",
+   "px": [
+    3110,
+    7300
+   ],
+   "lonlat": [
+    110.362876,
+    -7.813757
+   ]
+  },
+  {
+   "name": "North-east gate in the beteng wall (Plengkung Tarunasura / Wijilan)",
+   "px": [
+    4026,
+    4819
+   ],
+   "lonlat": [
+    110.366631,
+    -7.803748
+   ]
+  },
+  {
+   "name": "Mesigit: main hall of Masjid Gedhe",
+   "px": [
+    2923,
+    4795
+   ],
+   "lonlat": [
+    110.362254,
+    -7.803964
+   ]
+  },
+  {
+   "name": "B Residentiehuis main building (Gedung Agung)",
+   "px": [
+    3318,
+    3968
+   ],
+   "lonlat": [
+    110.3638,
+    -7.80022
+   ]
+  },
+  {
+   "name": "R Zuidelijke aloen-aloen, centre of the tree-lined square (Alun-alun Kidul)",
+   "px": [
+    3215,
+    6750
+   ],
+   "lonlat": [
+    110.363205,
+    -7.811855
+   ]
+  },
+  {
+   "name": "L Waterkasteel: ring building west of the lake (Sumur Gumuling)",
+   "px": [
+    2236,
+    5997
+   ],
+   "lonlat": [
+    110.359211,
+    -7.808776
+   ]
+  },
+  {
+   "name": "L Waterkasteel: island building in the lake (Pulo Kenanga)",
+   "px": [
+    2401,
+    6034
+   ],
+   "lonlat": [
+    110.359874,
+    -7.808918
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    426,
+    286
+   ],
+   [
+    5778,
+    265
+   ],
+   [
+    5753,
+    7570
+   ],
+   [
+    418,
+    7584
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    5040,
+    262
+   ],
+   [
+    5781,
+    262
+   ],
+   [
+    5781,
+    2452
+   ],
+   [
+    5040,
+    2452
+   ]
+  ],
+  [
+   [
+    4820,
+    6200
+   ],
+   [
+    5781,
+    6200
+   ],
+   [
+    5781,
+    7318
+   ],
+   [
+    4820,
+    7318
+   ]
+  ],
+  [
+   [
+    1310,
+    7405
+   ],
+   [
+    2920,
+    7405
+   ],
+   [
+    2920,
+    7540
+   ],
+   [
+    1310,
+    7540
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "file": "data/iiif/dps-1923.jpg, Australian National University hdl:1885/108179 (full-size TIFF). Kl. Soenda-Eilanden (Bali), blad XLIV-62 C, surveyed by the Topografische Dienst in 1923, printed Weltevreden 1925.",
+ "note": "Tied to OpenStreetMap at 16 road junctions spread over the sheet: Catur Muka, Jl. Veteran and Sumerta in Denpasar, Kerobokan, Sempidi, Banjar Anyar (Kediri), Mengwi, Marga, Penarungan, Abiansemal, Kengetan, Peliatan, Bedulu, Blahbatuh, Batubulan and Ketewel. The coast was not used. OSM roads north of about 8.54 S were added from Overpass (main roads only). Map face kept inside the neatline; title, legend and sheet index are outside it, nothing cut.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Catur Muka crossroads, Denpasar",
+   "px": [
+    2101,
+    4468
+   ],
+   "lonlat": [
+    115.2169463,
+    -8.655846
+   ]
+  },
+  {
+   "name": "Jl. Raya Batubulan junction at Tegaltamu",
+   "px": [
+    3037,
+    3135
+   ],
+   "lonlat": [
+    115.25285,
+    -8.604744
+   ]
+  },
+  {
+   "name": "Blahbatuh crossroads",
+   "px": [
+    4268,
+    2133
+   ],
+   "lonlat": [
+    115.300315,
+    -8.566196
+   ]
+  },
+  {
+   "name": "Jl. Raya Teges x Jl. Cok Rai Pudak, Peliatan",
+   "px": [
+    3516,
+    1035
+   ],
+   "lonlat": [
+    115.271382,
+    -8.52411
+   ]
+  },
+  {
+   "name": "Kengetan crossroads",
+   "px": [
+    2966,
+    1653
+   ],
+   "lonlat": [
+    115.250152,
+    -8.547744
+   ]
+  },
+  {
+   "name": "Sempidi junction (Jl. Cokroaminoto x Jl. Raya Sading)",
+   "px": [
+    1312,
+    3158
+   ],
+   "lonlat": [
+    115.186535,
+    -8.605657
+   ]
+  },
+  {
+   "name": "Penarungan crossroads",
+   "px": [
+    1648,
+    1452
+   ],
+   "lonlat": [
+    115.198911,
+    -8.539658
+   ]
+  },
+  {
+   "name": "Marga junction",
+   "px": [
+    797,
+    824
+   ],
+   "lonlat": [
+    115.165948,
+    -8.515955
+   ]
+  },
+  {
+   "name": "Ketewel crossroads (Jl. Raya Ketewel x Jl. Wisnu Segara)",
+   "px": [
+    3842,
+    3762
+   ],
+   "lonlat": [
+    115.284459,
+    -8.629022
+   ]
+  },
+  {
+   "name": "Jl. Raya Goa Gajah x Jl. Raya Bedulu",
+   "px": [
+    4045,
+    1031
+   ],
+   "lonlat": [
+    115.29213,
+    -8.523916
+   ]
+  },
+  {
+   "name": "Banjar Anyar junction on Jl. Ngurah Rai (Kediri)",
+   "px": [
+    228,
+    1601
+   ],
+   "lonlat": [
+    115.143588,
+    -8.54558
+   ]
+  },
+  {
+   "name": "Jl. Veteran x Jl. Patimura, Denpasar",
+   "px": [
+    2113,
+    4291
+   ],
+   "lonlat": [
+    115.217506,
+    -8.649097
+   ]
+  },
+  {
+   "name": "Jl. WR Supratman x Jl. Kecubung, Sumerta",
+   "px": [
+    2437,
+    4285
+   ],
+   "lonlat": [
+    115.229877,
+    -8.648995
+   ]
+  },
+  {
+   "name": "Kerobokan junction (Jl. Raya Kerobokan x Jl. Raya Canggu)",
+   "px": [
+    943,
+    4211
+   ],
+   "lonlat": [
+    115.17171,
+    -8.646263
+   ]
+  },
+  {
+   "name": "Mengwi crossroads (Jl. I Gusti Ngurah Rai x Jl. Ayodia)",
+   "px": [
+    902,
+    1552
+   ],
+   "lonlat": [
+    115.170122,
+    -8.543902
+   ]
+  },
+  {
+   "name": "Abiansemal junction (Jl. Badung VII)",
+   "px": [
+    1915,
+    1050
+   ],
+   "lonlat": [
+    115.209262,
+    -8.52458
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    173,
+    410
+   ],
+   [
+    4465,
+    412
+   ],
+   [
+    4462,
+    4733
+   ],
+   [
+    171,
+    4733
+   ]
+  ]
+ ],
+ "cut": []
+}

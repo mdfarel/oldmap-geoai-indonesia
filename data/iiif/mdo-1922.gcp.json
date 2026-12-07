@@ -1,0 +1,282 @@
+{
+ "file": "data/iiif/mdo-1922.jpg, Leiden University Libraries IIIF (hdl 1887.1/item:2012221), downsampled to 10331 x 9200 (0.8712 of full size)",
+ "note": "Tied to OpenStreetMap street junctions across the town: Pier boulevard (Jl. Lembong), Handelsweg (Jl. Rumanbi), Schutterij weg and Kamp. Tjina weg (Jl. Walanda Maramis), Passer weg (Jl. Dotulolong Lasut), Tapekong weg (Jl. Panjaitan), Wajang weg (Jl. S. Parman), Singkilweg (Jl. Sisingamangaraja), Wilhelmina laan (Jl. Sam Ratulangi), Hotel weg and Weg naar Kema (Jl. Sudirman), Kamp. Arab weg and Wenang laan (Jl. Dokter Sutomo), the Tondano bridge (Jl. S.T. Tubun) and the Talawaan road (Jl. Hasanuddin). Affine fit, about 0.195 m per pixel, rotation 0.7 deg. Shore, pier and the Tondano mouth left out: the waterfront was reclaimed and the river mouth moved north, the old mouth is now the harbour basin. Title, ratification note and legend (printed in the bay) and the two library stamps cut. The bay to the west and the spit of Kamp. Ternate lie outside the control points and are extrapolated.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Handelsweg x Pier boulevard = Rumanbi x Lembong",
+   "px": [
+    5360,
+    4015
+   ],
+   "lonlat": [
+    124.840459,
+    1.494498
+   ]
+  },
+  {
+   "name": "Handelsweg x Schutterij weg = Rumanbi x Walanda Maramis",
+   "px": [
+    5035,
+    4805
+   ],
+   "lonlat": [
+    124.83996,
+    1.493162
+   ]
+  },
+  {
+   "name": "Wajang weg x Tapekong weg = S. Parman x Panjaitan",
+   "px": [
+    7212,
+    4297
+   ],
+   "lonlat": [
+    124.843671,
+    1.493946
+   ]
+  },
+  {
+   "name": "Wajang weg x Singkilweg = S. Parman x Sisingamangaraja",
+   "px": [
+    7215,
+    3490
+   ],
+   "lonlat": [
+    124.843678,
+    1.495394
+   ]
+  },
+  {
+   "name": "Singkilweg / Kamp. Arab weg at the south end of the bridge = S.T. Tubun between the Sisingamangaraja and Cik Ditiro junctions",
+   "px": [
+    7800,
+    3225
+   ],
+   "lonlat": [
+    124.84478,
+    1.4959
+   ]
+  },
+  {
+   "name": "Weg naar Talawaan fork = Hasanuddin x Arie Lasut",
+   "px": [
+    8385,
+    2080
+   ],
+   "lonlat": [
+    124.845709,
+    1.497844
+   ]
+  },
+  {
+   "name": "Tapekong/Nieuwe/Kamp Arab weg = Panjaitan/Cokroaminoto/Dokter Sutomo",
+   "px": [
+    8060,
+    4215
+   ],
+   "lonlat": [
+    124.845162,
+    1.494114
+   ]
+  },
+  {
+   "name": "Passer weg x Schutterij weg = Dotulolong Lasut x Walanda Maramis",
+   "px": [
+    5860,
+    4955
+   ],
+   "lonlat": [
+    124.841273,
+    1.492818
+   ]
+  },
+  {
+   "name": "Wilhelmina laan x Hotel weg = Sam Ratulangi x Sudirman roundabout",
+   "px": [
+    4585,
+    6150
+   ],
+   "lonlat": [
+    124.83915,
+    1.49073
+   ]
+  },
+  {
+   "name": "Hotel weg x road south of Passer weg = Sudirman x Dotulolong Lasut/Sarapung",
+   "px": [
+    5505,
+    6345
+   ],
+   "lonlat": [
+    124.840684,
+    1.490367
+   ]
+  },
+  {
+   "name": "Weg naar Kema x Wenang laan = Sudirman x Dokter Sutomo",
+   "px": [
+    7310,
+    6755
+   ],
+   "lonlat": [
+    124.84384,
+    1.489583
+   ]
+  },
+  {
+   "name": "Kamp Tjina weg x Kamp Arab weg x Wenang laan = Walanda Maramis x Dokter Sutomo",
+   "px": [
+    7400,
+    5375
+   ],
+   "lonlat": [
+    124.844062,
+    1.492066
+   ]
+  },
+  {
+   "name": "2e Strandweg x Talawaan road = Hasanudin 6 x Hasanuddin",
+   "px": [
+    8250,
+    1078
+   ],
+   "lonlat": [
+    124.845559,
+    1.499721
+   ]
+  },
+  {
+   "name": "Kamp Bantik road x Talawaan road = Hasanuddin x side road",
+   "px": [
+    8390,
+    1742
+   ],
+   "lonlat": [
+    124.845761,
+    1.498479
+   ]
+  },
+  {
+   "name": "road south of the girls' school x road to the south = Kartini x Sam Ratulangi",
+   "px": [
+    4215,
+    7185
+   ],
+   "lonlat": [
+    124.838393,
+    1.488887
+   ]
+  },
+  {
+   "name": "same road x road to the cemeteries = Kartini x Sarapung x Diponegoro",
+   "px": [
+    5225,
+    7395
+   ],
+   "lonlat": [
+    124.84021,
+    1.48852
+   ]
+  },
+  {
+   "name": "Kamp Kanaka road x road to the northeast = Walanda Maramis x Kolonel Sugiono",
+   "px": [
+    7905,
+    5590
+   ],
+   "lonlat": [
+    124.844874,
+    1.491629
+   ]
+  },
+  {
+   "name": "Kamp Kanaka road x road to the south = Walanda Maramis x Sudirman 6",
+   "px": [
+    8600,
+    6225
+   ],
+   "lonlat": [
+    124.846105,
+    1.490524
+   ]
+  },
+  {
+   "name": "Kamp Kanaka road x road to the southwest = Walanda Maramis x Sudirman 7",
+   "px": [
+    8335,
+    5975
+   ],
+   "lonlat": [
+    124.845647,
+    1.490986
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    3150,
+    288
+   ],
+   [
+    8697,
+    288
+   ],
+   [
+    8686,
+    7739
+   ],
+   [
+    322,
+    7725
+   ],
+   [
+    322,
+    3200
+   ],
+   [
+    3150,
+    3200
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    8020,
+    7130
+   ],
+   [
+    8440,
+    7130
+   ],
+   [
+    8440,
+    7325
+   ],
+   [
+    8020,
+    7325
+   ]
+  ],
+  [
+   [
+    7660,
+    7410
+   ],
+   [
+    8170,
+    7410
+   ],
+   [
+    8170,
+    7739
+   ],
+   [
+    7660,
+    7739
+   ]
+  ]
+ ]
+}

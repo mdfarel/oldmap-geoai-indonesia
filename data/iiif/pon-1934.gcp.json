@@ -1,0 +1,256 @@
+{
+ "file": "data/iiif/pon-1934.jpg, Leiden University Libraries IIIF (hdl 1887.1/item:2012456), full size 7585 x 7216",
+ "note": "Tied to OSM street junctions of the old town on the south-west bank: Palmenlaan = Jl. Merdeka, Soengai Kakap-weg = Jl. Haji Rais A. Rachman along the Sungai Jawi, Gevangenis-weg = Jl. K.H. Wahid Hasyim, Ahmad Dahlan and Ahmad Yani, Heerenstraat = Jl. Zainuddin, Hospitaal-weg = Jl. Sudirman, Landraadweg = Jl. Urip, De Sturlers-weg = Jl. Pattimura, Parit Besar-weg = Jl. Diponegoro, Residents-weg = Jl. Tanjungpura (north end), Pasar Besar-weg = Jl. Sultan Muhammad. Affine fit at about 0.43 x 0.45 m/px, rotation 1.5 deg (the drawn north arrow is straight up). The Siantan side across the Kapuas (Kwit Kang Pak-weg = Gusti Situt Mahmud) is left out of the fit: it sits about 85-100 m north of the modern road, so it is either drawn too far from the river or the old road ran further inland. The market quarter is the weakest part of the town (about 20-40 m). Title, north arrow, legend, library stamp, date and signature cut; the building index, the inset and the update note below the map face are outside the keep polygon.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "P1 Palmenlaan x Soengai Kakap-weg = Jl. Merdeka x Jl. Haji Rais A. Rachman",
+   "px": [
+    2150,
+    1935
+   ],
+   "lonlat": [
+    109.329038,
+    -0.018655
+   ]
+  },
+  {
+   "name": "P2 Palmenlaan bend = Jl. Merdeka x Merdeka Barat",
+   "px": [
+    2225,
+    3372
+   ],
+   "lonlat": [
+    109.329472,
+    -0.024482
+   ]
+  },
+  {
+   "name": "C1 Heerenstraat x Hospitaal-weg x Landraadweg x De Sturlers-weg = Jl. Zainuddin x Sudirman x Urip x Pattimura",
+   "px": [
+    4185,
+    3385
+   ],
+   "lonlat": [
+    109.33719,
+    -0.024223
+   ]
+  },
+  {
+   "name": "C6 Palmenlaan x Landraadweg (o mark) = roundabout centre, Jl. Merdeka x Jl. Urip",
+   "px": [
+    2763,
+    3807
+   ],
+   "lonlat": [
+    109.331648,
+    -0.026228
+   ]
+  },
+  {
+   "name": "C7 De Sturlers-weg x Parit Besar-weg = Jl. Pattimura x Gajah Mada x Diponegoro",
+   "px": [
+    4685,
+    4695
+   ],
+   "lonlat": [
+    109.339061,
+    -0.029493
+   ]
+  },
+  {
+   "name": "W1 Gevangenis-weg x Soengai Kakap-weg = Jl. K.H. Wahid Hasyim x Jl. Haji Rais A. Rachman",
+   "px": [
+    1478,
+    2005
+   ],
+   "lonlat": [
+    109.326538,
+    -0.019151
+   ]
+  },
+  {
+   "name": "W2 Gevangenis-weg bend = Jl. K.H. Wahid Hasyim bend",
+   "px": [
+    1262,
+    3215
+   ],
+   "lonlat": [
+    109.3257409,
+    -0.0240238
+   ]
+  },
+  {
+   "name": "S1 Palmenlaan (south) west end = Jl. Diponegoro x Teuku Umar x Cokroaminoto",
+   "px": [
+    3955,
+    4842
+   ],
+   "lonlat": [
+    109.336263,
+    -0.030217
+   ]
+  },
+  {
+   "name": "S2 Gevangenis-weg x Electriciteits-weg = Jl. Ahmad Yani x Gusti Sulung Lelanang",
+   "px": [
+    3052,
+    6072
+   ],
+   "lonlat": [
+    109.33285,
+    -0.03532
+   ]
+  },
+  {
+   "name": "E1 Hospitaal-weg x Residents-weg = Jl. Sudirman x Tanjungpura",
+   "px": [
+    4850,
+    3100
+   ],
+   "lonlat": [
+    109.339644,
+    -0.023069
+   ]
+  },
+  {
+   "name": "E2 Pasar Besar-weg x Parit Besar-weg = Jl. Sultan Muhammad x Indragiri Barat",
+   "px": [
+    6090,
+    3850
+   ],
+   "lonlat": [
+    109.344381,
+    -0.026214
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    490,
+    490
+   ],
+   [
+    7120,
+    490
+   ],
+   [
+    7120,
+    6195
+   ],
+   [
+    490,
+    6195
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    520,
+    620
+   ],
+   [
+    2700,
+    620
+   ],
+   [
+    2700,
+    995
+   ],
+   [
+    2100,
+    995
+   ],
+   [
+    2100,
+    1155
+   ],
+   [
+    520,
+    1155
+   ]
+  ],
+  [
+   [
+    790,
+    2510
+   ],
+   [
+    880,
+    2510
+   ],
+   [
+    880,
+    3800
+   ],
+   [
+    790,
+    3800
+   ]
+  ],
+  [
+   [
+    1160,
+    5240
+   ],
+   [
+    1980,
+    5240
+   ],
+   [
+    1980,
+    6100
+   ],
+   [
+    770,
+    6100
+   ],
+   [
+    770,
+    5960
+   ],
+   [
+    1160,
+    5960
+   ]
+  ],
+  [
+   [
+    6620,
+    5720
+   ],
+   [
+    7120,
+    5720
+   ],
+   [
+    7120,
+    6090
+   ],
+   [
+    6620,
+    6090
+   ]
+  ],
+  [
+   [
+    5120,
+    5960
+   ],
+   [
+    5500,
+    5960
+   ],
+   [
+    5500,
+    6160
+   ],
+   [
+    5120,
+    6160
+   ]
+  ]
+ ]
+}

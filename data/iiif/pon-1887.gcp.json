@@ -1,0 +1,116 @@
+{
+ "file": "data/iiif/pon-1887.jpg, Leiden University Libraries IIIF (hdl 1887.1/item:56103, KITLV 911 21 West-Borneo blad 2), downsampled to 9632 x 7895 (0.9344 of full size)",
+ "note": "Tied to six street junctions of the old town that still exist (the roads that became Palmenlaan, Landraadweg, Heerenstraat and Parit Besar-weg on the 1934 plan, now Jl. Merdeka, Urip, Zainuddin and Diponegoro), the square enclosure of the royal tombs at Batu Layang, and the Ambawang mouth on the Landak. Affine fit at about 1.79 x 1.83 m/px, rotation 0.9 deg (the scan itself is turned about 0.3 deg). River banks and the confluence point are not used: banks have moved and the OSM centreline junction is not a fixed point. Checks: the Kapuas, Landak, Ambawang and the Sungai Jawi canal along the Kakap road follow the modern lines within about 50-100 m; the Mandor road matches Jl. Sei Selamat Darat within about 20 m up to km 37, and north of km 36 the old road bends NNW away from the modern straight road (about 220 m apart at km 35). Batu Layang and the Ambawang mouth are single far points, so the west and east ends rest on one control each. Only the map face inside the graticule band is kept; the graticule minutes and the KITLV label lie outside it.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "G1 road west of the town (later Palmenlaan) x Soengai djawi road = Jl. Merdeka x Jl. Haji Rais A. Rachman",
+   "px": [
+    3855,
+    4455
+   ],
+   "lonlat": [
+    109.329038,
+    -0.018655
+   ]
+  },
+  {
+   "name": "G2 same road, bend = Jl. Merdeka x Merdeka Barat",
+   "px": [
+    3868,
+    4795
+   ],
+   "lonlat": [
+    109.329472,
+    -0.024482
+   ]
+  },
+  {
+   "name": "G3 same road x road to the fort (later Landraadweg) = roundabout, Jl. Merdeka x Jl. Urip",
+   "px": [
+    3990,
+    4905
+   ],
+   "lonlat": [
+    109.331648,
+    -0.026228
+   ]
+  },
+  {
+   "name": "TC road north to the fort x road from G3 = Jl. Zainuddin x Sudirman x Urip x Pattimura",
+   "px": [
+    4352,
+    4795
+   ],
+   "lonlat": [
+    109.33719,
+    -0.024223
+   ]
+  },
+  {
+   "name": "G4 same road, south-east end (later Palmenlaan west end) = Jl. Diponegoro x Teuku Umar x Cokroaminoto",
+   "px": [
+    4292,
+    5152
+   ],
+   "lonlat": [
+    109.336263,
+    -0.030217
+   ]
+  },
+  {
+   "name": "GM N-S road x Parit Besar road = Jl. Pattimura/Gajah Mada x Diponegoro",
+   "px": [
+    4478,
+    5100
+   ],
+   "lonlat": [
+    109.339061,
+    -0.029493
+   ]
+  },
+  {
+   "name": "BL square enclosure at Batoe lajang = royal tomb complex (Makam Kesultanan) Batu Layang",
+   "px": [
+    2118,
+    2948
+   ],
+   "lonlat": [
+    109.300625,
+    0.005628
+   ]
+  },
+  {
+   "name": "AM Ambawang mouth on the Landak = OSM river junction",
+   "px": [
+    7320,
+    4865
+   ],
+   "lonlat": [
+    109.385033,
+    -0.024762
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    738,
+    424
+   ],
+   [
+    8402,
+    452
+   ],
+   [
+    8382,
+    6828
+   ],
+   [
+    738,
+    6828
+   ]
+  ]
+ ],
+ "cut": []
+}

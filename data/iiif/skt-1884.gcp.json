@@ -1,0 +1,171 @@
+{
+ "file": "data/iiif/skt-1884.jpg, Nationaal Archief 4.MIKO 1636 via IIIF (full size)",
+ "note": "Tied to OpenStreetMap at road junctions and bends, two level crossings of the railway, Fort Vastenburg and the Alun-alun Lor. Map face kept inside the inner neatline; title and scale are outside it, nothing cut. Rivers (Pepe, Bengawan Solo) not used: their beds have moved. East of Jebres the railway is drawn about 100 m north of today's track.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Jl. S. Parman level crossing east of Balapan station",
+   "px": [
+    1876,
+    1000
+   ],
+   "lonlat": [
+    110.82407,
+    -7.5562
+   ]
+  },
+  {
+   "name": "Jl. Urip Sumoharjo level crossing west of Jebres station",
+   "px": [
+    2672,
+    1357
+   ],
+   "lonlat": [
+    110.83657,
+    -7.56108
+   ]
+  },
+  {
+   "name": "Fort Vastenburg, centre of the fort",
+   "px": [
+    2370,
+    2042
+   ],
+   "lonlat": [
+    110.831236,
+    -7.572122
+   ]
+  },
+  {
+   "name": "Jl. Teuku Umar x Jl. Sugiyopranoto, SE of Pura Mangkunegaran",
+   "px": [
+    1917,
+    1731
+   ],
+   "lonlat": [
+    110.824251,
+    -7.566935
+   ]
+  },
+  {
+   "name": "Alun-alun Lor, centre of the square",
+   "px": [
+    2225,
+    2215
+   ],
+   "lonlat": [
+    110.8288,
+    -7.5747
+   ]
+  },
+  {
+   "name": "Jl. Solo-Bekonang x Jl. Gadingan (Landhuis), SE",
+   "px": [
+    3858,
+    3700
+   ],
+   "lonlat": [
+    110.853912,
+    -7.597105
+   ]
+  },
+  {
+   "name": "Tugu Cembengan, road bend NE of Jebres",
+   "px": [
+    3372,
+    1135
+   ],
+   "lonlat": [
+    110.847488,
+    -7.557715
+   ]
+  },
+  {
+   "name": "Jl. Tanjung Anom x Jl. Ir. Soekarno (Pasangrahan Tandjonganom), SW",
+   "px": [
+    1497,
+    3365
+   ],
+   "lonlat": [
+    110.81679,
+    -7.59212
+   ]
+  },
+  {
+   "name": "Jl. Slamet Riyadi x Jl. Dr. Wahidin (Manahan), W",
+   "px": [
+    716,
+    1614
+   ],
+   "lonlat": [
+    110.806019,
+    -7.565303
+   ]
+  },
+  {
+   "name": "Jl. Veteran x Jl. Kapten Mulyadi x Jl. Kyai Maja, S",
+   "px": [
+    2245,
+    2872
+   ],
+   "lonlat": [
+    110.829259,
+    -7.584645
+   ]
+  },
+  {
+   "name": "Jl. Ir. Sutami bend beside the railway (paal 2), E",
+   "px": [
+    3552,
+    1458
+   ],
+   "lonlat": [
+    110.85012,
+    -7.56285
+   ]
+  },
+  {
+   "name": "Jl. Veteran x Jl. Bhayangkara (Laweyan), W",
+   "px": [
+    918,
+    2482
+   ],
+   "lonlat": [
+    110.808827,
+    -7.578852
+   ]
+  },
+  {
+   "name": "Jl. Slamet Riyadi x Jl. Bhayangkara (Sriwedari), W",
+   "px": [
+    1046,
+    1712
+   ],
+   "lonlat": [
+    110.811073,
+    -7.566846
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    330,
+    288
+   ],
+   [
+    4172,
+    288
+   ],
+   [
+    4172,
+    4100
+   ],
+   [
+    330,
+    4100
+   ]
+  ]
+ ],
+ "cut": []
+}

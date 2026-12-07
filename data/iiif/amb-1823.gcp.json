@@ -1,0 +1,171 @@
+{
+ "file": "data/iiif/amb-1823.jpg, from the Nationaal Archief IIIF image (4.VELH 565), downsampled to 9000 px wide",
+ "note": "Manuscript compiled in 1823 by the Directie der Fortificatien after Kapitein Ingenieur Brouwer, scale bar in Rhineland roeden. Tied with 8 points: Fort Victoria, the roundabout at the town corner, Jl. Diponegoro by the governor's garden, the Titar bend, the Batu Gantung and Wai Nitu crossings/mouth, the Benteng road junction and the rocky headland north of Halong. Fort, river and Wai Nitu points read on the 1944 Corps of Engineers plan (amb-1944) where the modern ground has changed. Moderate fit: town grid and fort within about 20 m, SW and NE edges 50 to 80 m. Title, north arrow and scale bar with signature cut.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Fort Victoria, centre of the fort (via the 1944 plan)",
+   "px": [
+    4730,
+    3820
+   ],
+   "lonlat": [
+    128.182199,
+    -3.691592
+   ]
+  },
+  {
+   "name": "Roundabout of Jl. A.M. Sangaji, Said Perintah, Diponegoro and Dr. Soetomo",
+   "px": [
+    5718,
+    3488
+   ],
+   "lonlat": [
+    128.18012,
+    -3.6984
+   ]
+  },
+  {
+   "name": "Wai Titar bend by the Klooster (via the 1944 plan)",
+   "px": [
+    5355,
+    3697
+   ],
+   "lonlat": [
+    128.180823,
+    -3.695445
+   ]
+  },
+  {
+   "name": "Wai Batu Gantung, road crossing at Waihaong (via the 1944 plan)",
+   "px": [
+    6605,
+    3840
+   ],
+   "lonlat": [
+    128.174554,
+    -3.701507
+   ]
+  },
+  {
+   "name": "Wai Nitu mouth (via the 1944 plan)",
+   "px": [
+    7290,
+    4125
+   ],
+   "lonlat": [
+    128.170253,
+    -3.704587
+   ]
+  },
+  {
+   "name": "Benteng, Jl. Nona Saar Sopacua at the Gudang Arang road",
+   "px": [
+    8168,
+    4952
+   ],
+   "lonlat": [
+    128.16285,
+    -3.70509
+   ]
+  },
+  {
+   "name": "Jl. Diponegoro at Jl. Ahmad Yani, by the governor's garden",
+   "px": [
+    5818,
+    2652
+   ],
+   "lonlat": [
+    128.184,
+    -3.7021
+   ]
+  },
+  {
+   "name": "Headland between Batu Merah and Halong, seaward point of the rocky shore",
+   "px": [
+    2140,
+    4408
+   ],
+   "lonlat": [
+    128.18929,
+    -3.67548
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    215,
+    223
+   ],
+   [
+    8805,
+    177
+   ],
+   [
+    8770,
+    5695
+   ],
+   [
+    168,
+    5688
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    6830,
+    690
+   ],
+   [
+    8460,
+    690
+   ],
+   [
+    8460,
+    1500
+   ],
+   [
+    6830,
+    1500
+   ]
+  ],
+  [
+   [
+    3480,
+    4560
+   ],
+   [
+    4050,
+    4560
+   ],
+   [
+    4050,
+    4930
+   ],
+   [
+    3480,
+    4930
+   ]
+  ],
+  [
+   [
+    170,
+    5440
+   ],
+   [
+    1260,
+    5440
+   ],
+   [
+    1260,
+    5688
+   ],
+   [
+    170,
+    5688
+   ]
+  ]
+ ]
+}
