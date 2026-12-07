@@ -16,8 +16,45 @@
   /* ---------- theme ---------- */
   var mq = window.matchMedia("(prefers-color-scheme: dark)");
   function resolved() { return S.theme === "auto" ? (mq.matches ? "dark" : "light") : S.theme; }
+  /* paper grain and linen weave, drawn once per theme on a canvas and handed to the CSS (--paper, --linen) */
+  var TEX = {};
+  function grain(ctx, n, rgb, amax) {
+    var img = ctx.createImageData(n, n), d = img.data;
+    for (var i = 0; i < d.length; i += 4) { d[i] = rgb[0]; d[i + 1] = rgb[1]; d[i + 2] = rgb[2]; d[i + 3] = Math.random() * amax; }
+    ctx.putImageData(img, 0, 0);
+  }
+  function makeTextures(t) {
+    if (TEX[t]) return TEX[t];
+    var dark = t === "dark", ink = dark ? [235, 223, 198] : [60, 44, 26], c, x, i, n;
+    try {
+      c = document.createElement("canvas"); c.width = c.height = n = 180; x = c.getContext("2d");
+      grain(x, n, ink, dark ? 9 : 14);
+      x.lineCap = "round";
+      for (i = 0; i < 26; i++) {           // stray fibres in the sheet
+        var px = Math.random() * n, py = Math.random() * n, a = Math.random() * Math.PI, l = 4 + Math.random() * 12;
+        x.strokeStyle = "rgba(" + ink.join(",") + "," + (dark ? .05 : .07) * (0.4 + Math.random()) + ")"; x.lineWidth = .6;
+        x.beginPath(); x.moveTo(px, py);
+        x.quadraticCurveTo(px + Math.cos(a) * l / 2 + Math.random() * 3, py + Math.sin(a) * l / 2, px + Math.cos(a) * l, py + Math.sin(a) * l);
+        x.stroke();
+      }
+      var paper = c.toDataURL("image/png");
+      c = document.createElement("canvas"); c.width = c.height = n = 120; x = c.getContext("2d");
+      grain(x, n, ink, dark ? 10 : 16);
+      for (i = 0; i < n; i += 3) {         // warp and weft, each thread a little thicker or thinner than the next
+        x.fillStyle = "rgba(" + ink.join(",") + "," + (dark ? .05 : .07) * (0.5 + Math.random()) + ")"; x.fillRect(0, i, n, 1);
+        x.fillStyle = "rgba(" + ink.join(",") + "," + (dark ? .04 : .06) * (0.5 + Math.random()) + ")"; x.fillRect(i, 0, 1, n);
+      }
+      TEX[t] = { paper: paper, linen: c.toDataURL("image/png") };
+    } catch (e) { TEX[t] = null; }
+    return TEX[t];
+  }
+  function paintTextures(t) {
+    var T = makeTextures(t), r = document.documentElement.style;
+    r.setProperty("--paper", T ? "url(" + T.paper + ")" : "none");
+    r.setProperty("--linen", T ? "url(" + T.linen + ")" : "none");
+  }
   function applyTheme() {
-    var t = resolved(); document.documentElement.dataset.theme = t;
+    var t = resolved(); document.documentElement.dataset.theme = t; paintTextures(t);
     if (mapA && S.styleKey !== t) { S.styleKey = t; [mapA, mapB].forEach(function (m) { m.__ready = false; m.setStyle(STYLES[t], { diff: false }); }); }
   }
   mq.addEventListener("change", function () { if (S.theme === "auto") applyTheme(); });
@@ -29,7 +66,7 @@
     b.setAttribute("role", "radio"); b.innerHTML = (window.OLDMAP_ICONS || {})[THEME_ICON[b.dataset.theme]] || b.title;
     b.addEventListener("click", function () { S.theme = b.dataset.theme; store.set("oldmap-theme", S.theme); markTheme(); applyTheme(); });
   });
-  markTheme();
+  markTheme(); paintTextures(resolved());
 
   /* ---------- labels for layers ---------- */
   function yearLabel(L) { return (L.circa ? "sekitar " : "") + L.year; }
@@ -57,9 +94,9 @@
     m.getStyle().layers.forEach(function (l) {
       if (l.type !== "symbol" || l.id.indexOf("coast") === 0) return;
       m.setLayoutProperty(l.id, "visibility", S.labels ? "visible" : "none");
-      if (S.labels && l.layout && l.layout["text-field"]) {   // labels sit on old maps and imagery, so use white text with a dark halo
-        m.setPaintProperty(l.id, "text-color", "#ffffff"); m.setPaintProperty(l.id, "text-halo-color", "rgba(20,24,28,.85)");
-        m.setPaintProperty(l.id, "text-halo-width", 1.4);
+      if (S.labels && l.layout && l.layout["text-field"]) {   // labels sit on old maps and imagery: ink lettering on a paper halo
+        m.setPaintProperty(l.id, "text-color", "#2b2218"); m.setPaintProperty(l.id, "text-halo-color", "rgba(242,234,216,.92)");
+        m.setPaintProperty(l.id, "text-halo-width", 1.6);
       }
     });
   }
@@ -83,8 +120,33 @@
       "text-font": ["Noto Sans Regular"], "text-size": 13, "text-offset": [0, -1] },
       paint: { "text-color": "#ffffff", "text-halo-color": "#1d2327", "text-halo-width": 1.4 } });
   }
+  // the basemap shows only where an old sheet does not reach: tint it as blank paper and a pale sea, not a modern street map
+  var TINT = {
+    light: { bg: "#e9dfc8", water: "#c6d1c8", green: "#e1d7bd", built: "#ddd0b5", road: "#f4ecda", line: "#cdbf9f" },
+    dark: { bg: "#1a1611", water: "#121b1c", green: "#1e1a14", built: "#241e17", road: "#2e271e", line: "#3a3126" }
+  };
+  function tint(m) {
+    var T = TINT[resolved()];
+    m.getStyle().layers.forEach(function (l) {
+      var id = l.id, set = function (k, v) { try { m.setPaintProperty(id, k, v); } catch (e) {} };
+      if (id === "old" || id.indexOf("coast") === 0) return;
+      if (l.type === "background") set("background-color", T.bg);
+      else if (l.type === "fill") {
+        if (/water|ocean|lake|river/.test(id)) set("fill-color", T.water);
+        else if (/park|wood|grass|landcover|landuse|forest/.test(id)) set("fill-color", T.green);
+        else if (/building|aeroway|pier/.test(id)) set("fill-color", T.built);
+        else set("fill-color", T.green);
+        set("fill-outline-color", T.line);
+      } else if (l.type === "line") {
+        if (/water|river|waterway/.test(id)) set("line-color", T.water);
+        else if (/boundary|admin/.test(id)) set("line-color", T.line);
+        else if (/casing/.test(id)) set("line-color", T.line);
+        else set("line-color", T.road);
+      }
+    });
+  }
   function decorate(m, side) {
-    setRaster(m, side === "a" ? S.a : S.b); setOverlay(m); setLabels(m);
+    tint(m); setRaster(m, side === "a" ? S.a : S.b); setOverlay(m); setLabels(m);
   }
   function makeMap(el, side) {
     var m = new maplibregl.Map({ container: el, style: STYLES[resolved()], center: [106.826, -6.152], zoom: 12, minZoom: 8, maxZoom: 18,
