@@ -1,6 +1,9 @@
 // Static assets serve everything that exists; this Worker only runs on misses.
 // - /tiles/...webp outside a map's footprint were never written: answer with a transparent tile.
 // - /api/*: sign-in by email code (visitors are recorded in D1) and the "kirim peta lama" contribution form.
+// - /api/hub/*: geoai.id's back-office reads visitors and offers and can block or erase an address (hub.js).
+import { coversHub, handleHub } from "./hub.js";
+
 const EMPTY = Uint8Array.from(atob("UklGRiIAAABXRUJQVlA4TBUAAAAv/8A/EAcQEREAUKT//ymi/6n//QcA"), (c) => c.charCodeAt(0));
 const CODE_TTL = 10 * 60 * 1000;          // a code is valid for 10 minutes
 const RESEND_AFTER = 60 * 1000;           // one new code per email per minute
@@ -28,6 +31,9 @@ const fail = (msg, status = 400) => json({ ok: false, error: msg }, status);
 const cleanEmail = (e) => String(e || "").trim().toLowerCase();
 const validEmail = (e) => e.length <= 200 && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
 const clip = (s, n) => String(s == null ? "" : s).trim().slice(0, n);
+const BLOCKED = "Alamat email ini tidak dapat digunakan untuk Peta Lama. Hubungi email@geoai.id apabila menurut Anda hal ini keliru.";
+const isBlocked = async (env, email) =>
+  (await env.DB.prepare("SELECT 1 AS hit FROM visitors WHERE email = ? AND blocked_at IS NOT NULL").bind(email).first()) !== null;
 const escHtml = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 async function makePass(env, email) {
@@ -55,6 +61,7 @@ async function requestCode(req, env) {
   if (prev && now - prev.sent_at < RESEND_AFTER) return json({ ok: false, wait: true, error: "Kode sebelumnya baru saja dikirim dan masih berlaku." }, 429);
   const sent = await env.DB.prepare("SELECT COUNT(*) AS n FROM sends WHERE ip = ? AND at > ?").bind(ip, now - 3600e3).first();
   if (sent && sent.n >= SENDS_PER_IP_HOUR) return fail("Terlalu banyak permintaan kode. Coba lagi dalam satu jam.", 429);
+  if (await isBlocked(env, email)) return fail(BLOCKED, 403);
   const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1e6).padStart(6, "0");
   await env.DB.batch([
     env.DB.prepare("INSERT INTO codes (email, hash, expires, tries, sent_at) VALUES (?, ?, ?, 0, ?) " +
@@ -85,6 +92,7 @@ async function verifyCode(req, env) {
   if (!validEmail(email) || code.length !== 6) return fail("Masukkan kode 6 angka dari email.");
   const row = await env.DB.prepare("SELECT hash, expires, tries FROM codes WHERE email = ?").bind(email).first();
   if (!row || row.expires < Date.now() || row.tries >= MAX_TRIES) return fail("Kode sudah tidak berlaku. Minta kode baru.", 410);
+  if (await isBlocked(env, email)) return fail(BLOCKED, 403);
   if (!same(row.hash, await hmac(env.SECRET, "code|" + email + "|" + code))) {
     await env.DB.prepare("UPDATE codes SET tries = tries + 1 WHERE email = ?").bind(email).run();
     return fail("Kode salah. Periksa lagi email Anda.", 401);
@@ -103,7 +111,10 @@ async function ping(req, env) {
   const { pass } = await req.json().catch(() => ({}));
   const email = await readPass(env, pass);
   if (!email) return fail("Sesi tidak berlaku.", 401);
-  await env.DB.prepare("UPDATE visitors SET last_seen = ?, visits = visits + 1 WHERE email = ?").bind(Date.now(), email).run();
+  // A pass whose address geoai.id blocked or erased reads as signed out, and the browser goes back to the gate.
+  const r = await env.DB.prepare("UPDATE visitors SET last_seen = ?, visits = visits + 1 WHERE email = ? AND blocked_at IS NULL")
+    .bind(Date.now(), email).run();
+  if (!r.meta.changes) return fail("Sesi tidak berlaku.", 401);
   return json({ ok: true, email });
 }
 
@@ -115,9 +126,12 @@ async function contribute(req, env) {
   if (!validEmail(f.email)) return fail("Alamat email tidak valid.");
   if (!f.city && !f.message) return fail("Ceritakan sedikit tentang peta yang Anda punya.");
   const visitor = await readPass(env, b.pass);
+  if (await isBlocked(env, f.email) || (visitor && visitor !== f.email && await isBlocked(env, visitor))) return fail(BLOCKED, 403);
   const r = await env.DB.prepare("INSERT INTO contributions (created, name, email, org, city, year, source, message, visitor) " +
     "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING id")
     .bind(Date.now(), f.name, f.email, f.org, f.city, f.year, f.source, f.message, visitor || "").first();
+  // With the hub connected, geoai.id collects the offer within minutes and emails the team itself.
+  if (String(env.HUB_TOKEN || "").trim()) return json({ ok: true });
   const rows = [["Nama", f.name], ["Email", f.email], ["Instansi", f.org], ["Kota", f.city], ["Tahun", f.year],
     ["Sumber atau tautan", f.source], ["Pesan", f.message]].filter((x) => x[1]);
   try {
@@ -135,6 +149,9 @@ export default {
     const url = new URL(request.url), { pathname } = url;
     if (pathname.startsWith("/tiles/") && pathname.endsWith(".webp")) {
       return new Response(EMPTY, { headers: { "content-type": "image/webp", "cache-control": "public, max-age=604800" } });
+    }
+    if (coversHub(pathname) && String(env.HUB_TOKEN || "").trim()) {
+      return handleHub(request, env, () => fail("Tidak ditemukan.", 404));
     }
     if (pathname.startsWith("/api/")) {
       if (request.method !== "POST") return fail("Metode tidak didukung.", 405);
