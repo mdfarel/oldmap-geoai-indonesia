@@ -117,6 +117,16 @@ button, select, input { font: inherit; color: inherit; }
 .foot { padding: 20px 0 32px; font-size: var(--t4); color: var(--muted); border-top: 3px double var(--line); }
 .spacer { height: 45vh; }
 
+/* tanya jawab and the list of cities, under every story */
+.faq h4 { font-size: var(--t3); font-weight: 500; margin: 16px 0 4px; color: var(--text); }
+.faq h4:first-of-type { margin-top: 0; }
+.towns { list-style: none; margin: 0; padding: 0; }
+.towns li { break-inside: avoid; display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.towns a { text-decoration: none; }
+.towns a:hover { text-decoration: underline; }
+.towns a[aria-current="page"] { color: var(--accent); font-weight: 500; }
+.towns span { font-size: var(--t4); color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
 /* ---------- stage: a sheet mounted on linen, inside a double neatline ---------- */
 .stage { position: relative; overflow: hidden; min-height: 0; margin: 12px; background: var(--sea);
   box-shadow: 0 0 0 1px var(--rule), 0 0 0 5px var(--surface), 0 0 0 6px var(--rule), 0 8px 22px rgba(20, 14, 8, .3); }
@@ -158,12 +168,12 @@ button, select, input { font: inherit; color: inherit; }
 .city-list[hidden] { display: none; }
 .city-group { break-inside: avoid; margin: 0 0 12px; }
 .city-group h4 { margin: 0 0 4px; padding-bottom: 4px; border-bottom: 1px solid var(--line); font-size: var(--t4); font-weight: 500; color: var(--muted); }
-.city-group button { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; width: 100%; border: 0; background: none;
+.city-group a { color: inherit; text-decoration: none; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; width: 100%; border: 0; background: none;
   padding: 3px 6px; margin: 0 -6px; width: calc(100% + 12px); border-radius: var(--r); cursor: pointer; text-align: left; font-size: var(--t3); }
-.city-group button span { font-size: var(--t4); color: var(--muted); }
-.city-group button:hover { background: var(--line); }
-.city-group button[aria-current="true"] { background: var(--accent); color: var(--accent-ink); }
-.city-group button[aria-current="true"] span { color: inherit; opacity: .8; }
+.city-group a span { font-size: var(--t4); color: var(--muted); }
+.city-group a:hover { background: var(--line); }
+.city-group a[aria-current="true"] { background: var(--accent); color: var(--accent-ink); }
+.city-group a[aria-current="true"] span { color: inherit; opacity: .8; }
 
 /* dock: icon buttons with a tooltip name */
 .dock { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 5; display: flex; align-items: center; gap: 2px;

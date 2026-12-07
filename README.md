@@ -43,6 +43,7 @@ python3 scripts/warp_tiles.py                                         # georefer
 python3 scripts/sat_composite.py s2 && python3 scripts/sat_composite.py landsat
 python3 scripts/qa_blend.py                                           # cek kecocokan di data/qa
 python3 scripts/export_xyz.py && python3 scripts/build_catalog.py     # ke public/
+python3 scripts/build_pages.py                                         # halaman kota, sitemap, llms.txt
 npx wrangler deploy
 ```
 
@@ -50,7 +51,11 @@ Rentang tanggal bisa diganti dengan `OLDMAP_DT`, misalnya `OLDMAP_DT=1995-01-01/
 Kota yang sering berawan seperti Medan butuh filter awan lebih longgar dan lebih banyak scene agar semua piksel
 terisi, misalnya `OLDMAP_CC=60 OLDMAP_N=30 python3 scripts/sat_composite.py s2 medan`.
 
-Cerita per kota ada di `data/stories.src.json`. Setelah mengubahnya, jalankan `scripts/build_catalog.py` lagi.
+Cerita per kota ada di `data/stories.src.json`. Setelah mengubahnya, jalankan `scripts/build_catalog.py` lalu `scripts/build_pages.py` lagi.
+
+`scripts/build_pages.py` membuat halaman statis `public/kota/<kota>/` berisi cerita lengkap, sumber, tanya jawab, dan data terstruktur
+(schema.org), lalu `sitemap.xml`, `robots.txt`, `llms.txt`, dan `llms-full.txt`, sehingga mesin pencari dan mesin jawaban AI bisa membaca
+isinya tanpa menjalankan JavaScript. Gambar pratinjau per kota ada di `public/assets/og/`.
 
 ## Ketelitian
 

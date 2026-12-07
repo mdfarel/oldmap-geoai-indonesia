@@ -1,0 +1,439 @@
+# Peta Lama (GEOAI): teks lengkap
+
+> Peta Lama adalah peta web gratis dari GEOAI (geoai.id) untuk membandingkan peta kuno kota-kota Indonesia, dari zaman VOC sampai Hindia Belanda dan awal kemerdekaan, dengan citra satelit Landsat sekitar 1990 dan Sentinel-2 terbaru. Ada 26 peta lama (1682 sampai 1963) untuk 16 kota. Setiap peta sudah digeoreferensi, ditampilkan dengan penggeser dua sisi, dan disertai cerita singkat per periode serta sumber arsipnya.
+
+In English: Peta Lama (Old Maps of Indonesia) is a free web map by GEOAI that overlays georeferenced public-domain colonial maps of 16 Indonesian cities, including Batavia (Jakarta) from 1682, on Landsat and Sentinel-2 imagery with a swipe comparison. Text is in Indonesian.
+
+## Jakarta (Batavia), 1682 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/jakarta/
+
+Batavia lahir di muara Ciliwung pada 1619 dan tumbuh menjadi Jakarta yang sekarang. Tujuh lembar peta dan citra satelit di sini merekam perjalanan itu selama hampir 350 tahun.
+
+### 1682 dan 2026: Kota bertembok di muara Ciliwung
+
+VOC mendirikan Batavia pada 1619 di atas reruntuhan Jayakarta. Peta Johan Nieuhof yang terbit pada 1682 memperlihatkan kastel di tepi laut, kota bertembok dengan kanal lurus, dan benteng-benteng kecil yang menjaga jalan dari pedalaman.
+
+Peta ini dibuat lebih sebagai gambar daripada hasil ukur, sehingga hanya bisa dicocokkan secara kasar. Kota lamanya sekarang menjadi kawasan Kota Tua dan Pasar Ikan.
+
+### 1733 dan 2026: Kebun dan kanal di luar tembok
+
+Peta terbitan ahli waris Homann di Nürnberg ini menggambar Ommelanden, daerah di luar tembok kota. Lahan di barat dan selatan Batavia dibagi menjadi petak kebun dan sawah yang dibatasi kanal lurus.
+
+Peta ini digambar seperti lukisan dari udara, dan kota bertemboknya dibuat jauh lebih besar dari ukuran sebenarnya. Jadi yang bisa dibandingkan adalah pola kanal dan kebunnya. Pada masa yang sama, kanal yang tergenang dan tambak di pesisir menjadi sarang nyamuk, dan mulai sekitar 1733 wabah malaria membuat angka kematian di Batavia naik tajam.
+
+### 1866 dan 2026: Pusat kota pindah ke Weltevreden
+
+Kota lama yang sempit dan tidak sehat akhirnya ditinggalkan. Tembok kota mulai dibongkar pada 1808, dan pusat pemerintahan pindah ke Weltevreden, sekitar 4 km ke selatan.
+
+Di peta G.P.F. Cronenberg tahun 1866, lapangan Koningsplein kini menjadi Medan Merdeka dengan Monas di tengahnya. Citadel Prins Frederik kini menjadi lokasi Masjid Istiqlal, dan Waterlooplein kini menjadi Lapangan Banteng.
+
+### 1866 dan 2026: Daratan baru di pesisir utara
+
+Peta yang sama juga merekam pantai. Garis putus-putus di peta adalah garis pantai pada 1866 yang kami gambar ulang dari peta Cronenberg.
+
+Di sepanjang sekitar 8 km pesisir, dari Muara Karang sampai Muara Ancol, ada sekitar 5,3 km² daratan yang dulu masih laut. Pulau reklamasi di Pantai Indah Kapuk dan terminal peti kemas di Kalibaru menambah daratan lagi di luar cakupan peta 1866.
+
+### sekitar 1880 dan 2026: Rel kereta dan pelabuhan baru
+
+Jalur kereta dari Batavia ke Buitenzorg (Bogor) dibuka pada 1873. Pelabuhan lama di muara Ciliwung makin dangkal, sehingga kapal besar harus membuang sauh jauh di tengah laut.
+
+Pemerintah lalu membangun pelabuhan Tanjung Priok antara 1877 dan 1883, sekitar 8 km di timur laut kota lama. Pelabuhan baru itu sudah tergambar di pojok kanan atas peta ini, lengkap dengan rel yang menghubungkannya ke kota.
+
+### 1940 dan 2026: Menteng, kota taman di selatan
+
+Menjelang akhir masa kolonial, Batavia sudah meluas jauh ke selatan. Menteng dirancang sebagai kawasan hunian sejak 1910-an, dengan jalan melengkung, taman, dan rumah berhalaman luas.
+
+Bandingkan peta 1940 dengan citra sekarang. Pola jalan Menteng hampir sama seperti sekitar 85 tahun lalu, padahal kota di sekelilingnya sudah jauh berubah.
+
+### sekitar 1990 dan 2026: Kota yang meluas cepat
+
+Pada Sensus 1990, penduduk Jakarta tercatat sekitar 8,3 juta jiwa. Citra Landsat 5 dari masa itu masih memperlihatkan sawah dan kebun di pinggir timur dan barat kota.
+
+Geser garisnya untuk melihat berapa banyak lahan hijau itu yang sekarang sudah menjadi permukiman, jalan tol, dan kawasan industri.
+
+### Sumber
+
+- 1682: [Landt Caerte van Batavia met haer onder hoorende forten](https://hdl.handle.net/1887.1/item:2013435). Johan Nieuhof, terbit di Amsterdam (Wed. van J. van Meurs). Universitaire Bibliotheken Leiden. Domain publik. Peta daratan sekitar Batavia dan benteng-benteng pertahanannya, skala sekitar 1:30.000. Ketelitiannya rendah karena hanya diikat dengan 3 titik. Titik kontrol dari Allmaps, 3 titik. Dengan 3 titik, selisihnya tidak dapat dihitung, jadi anggap letaknya perkiraan.
+- 1733: [Der Hollaendisch-Ostindianischen Compagnie weltberühmte Haupt-Stadt Batavia](https://www.nationaalarchief.nl). Ahli waris Homann, Nürnberg. Nationaal Archief. Domain publik. Kota bertembok dengan kanal-kanal Belanda dan perkebunan di sekelilingnya. Titik kontrol dari Allmaps, 5 titik, selisih rata-rata 24 m (terbesar 40 m).
+- 1866: [Plattegrond der Stad Batavia](https://commons.wikimedia.org/wiki/File:Plattegrond_der_stad_Batavia..._-_door_G._P._F._Cronenberg..._-_btv1b53064404r.jpg). G.P.F. Cronenberg, terbit G. Kolff & Co., skala 1:20.000. Bibliothèque nationale de France (Gallica). Domain publik. Diikat GEOAI dengan 4 titik kontrol (galat terbesar 18 m). Kota sudah meluas ke selatan sampai Weltevreden. Diikat GEOAI, 4 titik, selisih rata-rata 12 m (terbesar 18 m).
+- sekitar 1880: [Platte Grond van Batavia](https://library.harvard.edu/collections/harvard-map-collection). Boekhandel Visser & Co., Batavia (cetak litografi Tresling & Co.). Harvard Map Collection (G8074 J3 1880 .P5). Domain publik. Katalog Harvard mencatat tahun 1880, tetapi pelabuhan Tanjung Priok yang selesai dibangun pada 1883 sudah tergambar. Peta ini kemungkinan terbit pada pertengahan 1880-an. Peta sisipan Meester Cornelis dan legenda tidak ditampilkan karena letaknya bukan di posisi sebenarnya. Titik kontrol dari Allmaps, 7 titik, selisih rata-rata 82 m (terbesar 179 m).
+- 1940: [Plattegrond van Batavia](https://cdm21033.contentdm.oclc.org/digital/collection/krt/id/6245). G. Kolff & Co., skala 1:20.000. Universiteitsbibliotheek Utrecht. Domain publik. Batavia menjelang akhir masa kolonial: Menteng, Gondangdia, dan Tanjung Priok sudah terbangun. Titik kontrol dari Allmaps, 9 titik, selisih rata-rata 2 m (terbesar 3 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Bandung (Bandoeng), 1946 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/bandung/
+
+Bandung di dataran tinggi Priangan pada masa revolusi, direkam oleh peta tentara Sekutu tahun 1946 dan peta kota sekitar 1950.
+
+### 1946 dan 2026: Peta panduan tentara Sekutu
+
+Peta ini disusun dari peta kota tahun 1933 dan 1937, lalu diperbarui dengan foto udara sampai Desember 1945. Tidak lama setelah itu, pada Maret 1946, sebagian Bandung selatan dibakar dalam peristiwa yang dikenal sebagai Bandung Lautan Api.
+
+Jalan Asia Afrika, alun-alun, dan rel kereta yang membelah kota masih mudah dikenali di citra sekarang.
+
+### sekitar 1950 dan 2026: Bandung sekitar 1950
+
+Peta kota terbitan N. Visser & Co. ini menunjukkan Bandung pada tahun-tahun awal kemerdekaan.
+
+Bandingkan dengan citra Landsat sekitar 1990 dan Sentinel-2 sekarang untuk melihat bagaimana kota mengisi cekungan Bandung.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Lahan hijau di pinggir kota banyak yang sudah menjadi permukiman.
+
+### Sumber
+
+- 1946: [Bandoeng guide map](https://cdm21033.contentdm.oclc.org/digital/collection/krt). Survey Directorate HQ AFNEI, skala 1:10.000. Universiteitsbibliotheek Utrecht. Domain publik. Disusun dari peta kota 1933 dan 1937, diperbarui dengan foto udara sampai Desember 1945. Titik kontrol dari Allmaps, 10 titik, selisih rata-rata 9 m (terbesar 13 m).
+- sekitar 1950: [Bandung](https://hdl.handle.net/1887.1/item:817207). N. Visser & Co., skala 1:14.000. Universitaire Bibliotheken Leiden. Domain publik. Tahun terbit sekitar 1950 menurut katalog Leiden. Titik kontrol dari Allmaps, 18 titik, selisih rata-rata 11 m (terbesar 21 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Semarang (Samarang), 1909 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/semarang/
+
+Semarang, kota pelabuhan di pantai utara Jawa Tengah, pada awal abad ke-20.
+
+### 1909 dan 2026: Peta topografi 1909
+
+Peta topografi skala 1:25.000 ini diukur pada 1906 sampai 1908. Kota lama berkembang di sekitar Kali Semarang, dengan pelabuhan di muaranya dan perbukitan Candi di selatan.
+
+Pesisir utara Semarang sekarang menghadapi penurunan tanah dan banjir rob, jadi perbandingan garis pantai di sini menarik untuk diperhatikan.
+
+### 1914 dan 2026: Jaringan kereta dan trem
+
+Peta terbitan De Bussy untuk perusahaan trem Samarang-Joana ini memperlihatkan jaringan kereta dan trem kota sekitar 1913. Peta ini hanya diikat dengan 3 titik, jadi letaknya perkiraan.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru.
+
+### Sumber
+
+- 1909: [Semarang, diukur 1906-1908 (Java 1:25.000, lembar XXI q)](https://hdl.handle.net/1887.1/item:812923). Topografische Inrichting, Batavia. Universitaire Bibliotheken Leiden. Domain publik. Peta topografi 1:25.000. Titik kontrol dari Allmaps, 9 titik, selisih rata-rata 53 m (terbesar 122 m).
+- 1914: [Semarang: spoor- en tramverbindingen](https://hdl.handle.net/1887.1/item:2012694). De Bussy, Amsterdam, untuk Samarang-Joana Stoomtram. Universitaire Bibliotheken Leiden (KIT). Domain publik. Jaringan kereta dan trem kota tahun 1913. Titik kontrol dari Allmaps, 3 titik. Dengan 3 titik, selisihnya tidak dapat dihitung, jadi anggap letaknya perkiraan.
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Yogyakarta (Jogjakarta), 1903 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/yogyakarta/
+
+Yogyakarta pada 1903, dengan Kraton sebagai pusat kota.
+
+### 1903 dan 2026: Kota di sekitar Kraton
+
+Peta kota skala 1:10.000 ini berpusat pada Kraton Yogyakarta, diapit alun-alun utara dan selatan. Benteng Vredeburg berdiri di ujung selatan jalan yang sekarang menjadi Malioboro.
+
+Sumbu jalan dari Kraton ke utara masih bisa diikuti dengan jelas di citra sekarang.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota tumbuh terutama ke utara, ke arah Sleman.
+
+### Sumber
+
+- 1903: [Platte grond van de hoofdplaats Jogjakarta](https://hdl.handle.net/1887.1/item:816843). skala 1:10.000. Universitaire Bibliotheken Leiden. Domain publik. Kraton, benteng Vredeburg, dan kampung-kampung di sekitarnya. Titik kontrol dari Allmaps, 55 titik, selisih rata-rata 18 m (terbesar 66 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Surakarta (Soerakarta), 1946 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/surakarta/
+
+Surakarta pada 1946, kota dua istana di sebelah barat Bengawan Solo.
+
+### 1946 dan 2026: Peta militer Sekutu 1946
+
+Peta yang dicetak Survey Production Centre South East Asia pada Juni 1946 ini memperlihatkan Surakarta dengan dua istananya, Kasunanan dan Mangkunegaran.
+
+Peta ini diikat dengan 16 titik, tetapi selisihnya masih cukup besar. Gunakan untuk melihat pola kota secara umum, dan jangan untuk mengukur jarak.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru.
+
+### Sumber
+
+- 1946: [Soerakarta](https://hdl.handle.net/1887.1/item:2012422). Survey Production Centre South East Asia, dicetak Juni 1946. Universitaire Bibliotheken Leiden (KIT). Domain publik. Peta militer Sekutu, skala sekitar 1:14.400. Titik kontrol dari Allmaps, 16 titik, selisih rata-rata 220 m (terbesar 602 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Surabaya (Soerabaja), 1905 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/surabaya/
+
+Surabaya, salah satu kota pelabuhan terbesar di Hindia Belanda, tumbuh memanjang mengikuti Kalimas dari muara sampai Wonokromo.
+
+### sekitar 1905 dan 2026: Kota di tepi Kalimas
+
+Peta topografi skala 1:20.000 ini memperlihatkan Surabaya sebelum Pelabuhan Tanjung Perak dibangun. Kapal masih membuang sauh di Reede, lepas pantai, lalu barang dibawa perahu lewat Kalimas ke gudang di sekitar Jembatan Merah.
+
+Geser garis ke utara. Daratan tempat dermaga Tanjung Perak berdiri sekarang sebagian besar masih berupa laut dan rawa pantai.
+
+### 1929 dan 2026: Pelabuhan baru, kota ke selatan
+
+Pada denah 1929 kolam-kolam Tanjung Perak sudah lengkap dengan rel yang masuk sampai ke dermaga. Kota juga meluas ke selatan sampai Darmo dan Wonokromo, permukiman baru dengan jalan-jalan lebar.
+
+Denah ini dibuat untuk pendatang, jadi sungai dan jalan digambar lebih lebar dari aslinya. Pakai untuk melihat susunan kota, bukan untuk mengukur.
+
+### 1943 dan 2026: Peta militer masa perang
+
+Peta ini dibuat unit pemetaan Angkatan Darat Inggris pada 1943, ketika Surabaya berada di bawah pendudukan Jepang. Yang ditandai adalah hal penting bagi militer: pelabuhan, rel, lapangan terbang, pabrik, rumah sakit, sampai lokasi yang diduga kamp tawanan perang.
+
+Dua tahun kemudian, pada November 1945, kota yang sama menjadi medan Pertempuran Surabaya.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Di timur laut, Jembatan Suramadu yang dibuka pada 2009 kini menghubungkan Surabaya dengan Madura.
+
+### Sumber
+
+- sekitar 1905: [Kaart van de hoofdplaats Soerabaja en omstreken](https://commons.wikimedia.org/wiki/File:Kaart_van_de_hoofdplaats_Soerabaja_en_omstreken.tif). Topografische Dienst Hindia Belanda, Batavia, skala 1:20.000. Universitaire Bibliotheken Leiden (KITLV). CC0. Peta topografi resmi. Diikat GEOAI dengan 6 titik kontrol di sekitar Kalimas. Kotak judul dan daftar jalan dipotong. Diikat GEOAI, 6 titik, selisih rata-rata 35 m (terbesar 60 m).
+- 1929: [Plattegrond van Soerabaja](https://commons.wikimedia.org/wiki/File:Plattegrond_van_Soerabaja_-_uitgave_en_lithografie_H._van_Ingen_-_btv1b531728814.jpg). Terbitan dan litografi H. van Ingen, Soerabaja. Bibliothèque nationale de France (Gallica). Domain publik. Denah kota untuk pendatang, sungai dan jalan digambar lebih lebar dari aslinya. Diikat GEOAI dengan 7 titik kontrol. Kotak penerbit dan iklan di tengah peta dipotong. Diikat GEOAI, 7 titik, selisih rata-rata 105 m (terbesar 171 m).
+- 1943: [Java: Soerabaja](https://commons.wikimedia.org/wiki/File:Java_Soerabaja.jpg). 110 Map Production Coy, Royal Engineers, London. Wikimedia Commons (dari colonialarchitecture.eu). Domain publik. Peta militer Sekutu masa perang. Diikat GEOAI dengan 6 titik kontrol (jembatan, tikungan Kalimas, stasiun, pintu air Jagir). Legenda dan peta sisipan dipotong. Diikat GEOAI, 6 titik, selisih rata-rata 122 m (terbesar 205 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Makassar (Makasser), 1903 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/makassar/
+
+Makassar, kota pelabuhan di pantai barat Sulawesi Selatan, berawal dari Benteng Rotterdam di tepi laut.
+
+### 1903 dan 2026: Peta laut Makassar Road
+
+Peta laut Inggris ini disurvei pada 1844 dan diperbarui sampai 1903. Daratannya dibiarkan kosong, tetapi kota di sekitar Benteng Rotterdam, garis pantai, dan gosong karang di depannya tergambar rinci.
+
+Geser garis di sekitar Pantai Losari. Pantai 1903 berada di sisi timur, sedangkan di depannya sekarang berdiri daratan reklamasi Center Point of Indonesia.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Reklamasi di pesisir barat dan Makassar New Port di utara kota tampak jelas.
+
+### Sumber
+
+- 1903: [Celebes, Makassar Road (Admiralty Chart 2662)](https://commons.wikimedia.org/wiki/File:Makassar_Road_Cropped_from_Admiralty_Chart_No_2662_Ports_in_Makassar_Strait,_Published_1859,_Large_Corrections_1903.jpg). Kantor Hidrografi Inggris, survei Edward Belcher 1844, terbit 1859, koreksi besar 1903. Wikimedia Commons. Domain publik. Peta laut, jadi daratan dibiarkan kosong. Diikat GEOAI dengan Benteng Rotterdam dan tiga pulau. Gambar sisipan dan kotak judul dipotong. Diikat GEOAI, 4 titik, selisih rata-rata 48 m (terbesar 69 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Medan, 1913 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/medan/
+
+Medan tumbuh dari kampung di pertemuan Sungai Deli dan Babura menjadi pusat perkebunan tembakau Deli pada akhir abad ke-19.
+
+### 1913 dan 2026: Kota tembakau Deli
+
+Peta kota skala 1:5.000 ini dibuat empat tahun setelah Medan menjadi gemeente pada 1909. Esplanade, yang sekarang Lapangan Merdeka, stasiun, dan Kesawan berjajar di tepi rel. Istana Maimun dan Masjid Raya Al-Mashun berdiri di selatan.
+
+Di sekeliling kota masih terbentang kebun tembakau, antara lain Polonia Estate di barat daya.
+
+### 1945 dan 2026: Peta Sekutu dari foto udara
+
+Peta ini disusun Sekutu dari denah Belanda 1913, lalu diperbarui dengan foto udara Januari sampai Maret 1945, menjelang akhir pendudukan Jepang. Di bekas kebun Polonia kini ada lapangan terbang.
+
+Sungai Deli digambar biru tebal, jadi kelokannya mudah dibandingkan dengan aliran sekarang.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Bandara Polonia berhenti melayani penerbangan sipil setelah Kualanamu dibuka pada 2013, dan kini menjadi Pangkalan Udara Soewondo.
+
+### Sumber
+
+- 1913: [Hoofdplaats Medan](https://commons.wikimedia.org/wiki/File:Hoofdplaats_Medan_-_btv1b531213693.jpg). Topographische Inrichting, Batavia, skala 1:5.000. Bibliothèque nationale de France (Gallica). Domain publik. Peta kota resmi skala 1:5.000. Diikat GEOAI dengan 4 titik kontrol (Lapangan Merdeka, Istana Maimun, Masjid Raya, rumah sakit Deli Maatschappij). Kotak legenda dipotong. Diikat GEOAI, 4 titik, selisih rata-rata 55 m (terbesar 85 m).
+- 1945: [Town plan of Medan](https://commons.wikimedia.org/wiki/File:Town_plan_of_Medan,_KK_140-06-04.tif). Inter-Services Topographical Department, terbit War Office, London, skala 1:5.000. Universitaire Bibliotheken Leiden (KITLV). CC BY 4.0. Peta militer Sekutu berdasarkan denah Belanda 1913 yang diperbarui dari foto udara Januari sampai Maret 1945. Diikat GEOAI dengan 6 titik kontrol. Diikat GEOAI, 6 titik, selisih rata-rata 55 m (terbesar 90 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Palembang, 1915 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/palembang/
+
+Palembang tumbuh di kedua tepi Sungai Musi, dengan kawasan Ilir di utara dan Ulu di selatan.
+
+### 1915 dan 2026: Kota di dua tepi Musi
+
+Peta skala 1:5.000 ini diukur pada 1914 sampai 1915. Kraton, yaitu Benteng Kuto Besak, dan Masjid Agung berada di tepi utara. Permukiman diberi nomor per kampung, dari I sampai XXXVI Ilir di utara dan I sampai XIV Ulu di selatan.
+
+Belum ada jembatan. Jembatan Ampera baru dibuka pada 1965, tepat di muara Sungai Tengkuruk yang pada peta ini masih berupa kanal. Di seberang, rel kereta dari pedalaman berakhir di Kertapati, di muara Sungai Ogan.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Di selatan Musi, kompleks olahraga Jakabaring kini berdiri di atas bekas rawa.
+
+### Sumber
+
+- 1915: [Hoofdplaats Palembang](https://commons.wikimedia.org/wiki/File:Hoofdplaats_Palembang._1_-_5.000._Opgenomen_in_de_jaren_1914-1915_-_btv1b53260420z.jpg). Topographische Inrichting, Batavia, skala 1:5.000, diukur 1914 sampai 1915, terbit 1922. Bibliothèque nationale de France (Gallica). Domain publik. Peta kota resmi skala 1:5.000. Diikat GEOAI dengan 4 titik kontrol di sepanjang Musi. Judul dan legenda dipotong. Diikat GEOAI, 4 titik, selisih rata-rata 18 m (terbesar 28 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Padang, 1894 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/padang/
+
+Padang tumbuh di muara Batang Arau, di kaki bukit yang oleh Belanda disebut Apenberg dan kini dikenal sebagai Gunung Padang.
+
+### 1894 dan 2026: Pelabuhan baru di Teluk Bayur
+
+Peta laut Inggris ini disalin dari peta pemerintah Batavia tahun 1894. Kota Padang hanya tampak di sudut utara, di tepi Batang Arau. Kapal besar saat itu berlabuh di perairan terbuka di depan muara.
+
+Di selatan tergambar Emmahaven yang baru selesai dibangun, lengkap dengan dermaga, stasiun, dan rel. Pelabuhan ini dibangun untuk mengapalkan batu bara Ombilin dari Sawahlunto. Sekarang namanya Pelabuhan Teluk Bayur, dan teluk yang di peta disebut Koninginne Bay kini dikenal sebagai Teluk Bayur.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota meluas ke utara di sepanjang pantai dan ke timur sampai kaki perbukitan.
+
+### Sumber
+
+- 1894: [Sumatra West Coast, Koninginne Bay and Padang Road (Admiralty Chart 212)](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_212_Koninginne_Bay_and_Padang_Road,_Published_1894.jpg). Kantor Hidrografi Inggris, dari peta pemerintah Batavia 1894. Wikimedia Commons. Domain publik. Peta laut, jadi daratan hanya digambar di tepi pantai. Diikat GEOAI dengan titik kontrol di pantai, muara, dan pelabuhan. Kotak judul dipotong. Diikat GEOAI, 8 titik, selisih rata-rata 46 m (terbesar 89 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Manado (Menado), 1943 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/manado/
+
+Manado berada di teluk di ujung utara Sulawesi, menghadap Pulau Manado Tua dan Bunaken, dengan Gunung Klabat dan Lokon di belakangnya.
+
+### 1943 dan 2026: Peta Angkatan Darat Amerika
+
+Lembar skala 1:200.000 ini dicetak Army Map Service Amerika Serikat pada 1943 dari peta jalan Minahasa serta peta sketsa topografi dan geologi buatan Belanda. Saat itu Manado sudah diduduki Jepang sejak Januari 1942.
+
+Skalanya kecil, jadi kota Manado hanya tampil sebagai satu blok abu-abu di tepi teluk. Lembar ini juga disusun dari peta sketsa, sehingga letak pulau dan pantainya bisa meleset sekitar 1 km. Yang bisa dibandingkan adalah bentuk teluk, sungai, jalan utama, dan pulau-pulau di Teluk Manado.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Di sepanjang Jalan Piere Tendean, pantai Teluk Manado sudah direklamasi untuk kawasan pertokoan.
+
+### Sumber
+
+- 1943: [Celebes 1:200.000, lembar Menado](https://commons.wikimedia.org/wiki/File:Map_by_the_US_Army_Map_Service_-_Menado_-_celebes_-_txu-pclmaps-oclc-6563664-celebes-sheet_90-92_13-14.jpg). Army Map Service, Angkatan Darat Amerika Serikat, dari peta jalan Minahasa serta peta sketsa topografi dan geologi Belanda. Wikimedia Commons (dari University of Texas Libraries). Domain publik. Peta topografi skala kecil, jadi kota Manado hanya tampil sebagai satu blok. Diikat GEOAI dengan 20 titik di pulau, tanjung, pantai, dan muara sungai. Lembar ini disusun dari peta sketsa, jadi selisihnya rata-rata sekitar 860 m. Diikat GEOAI, 20 titik, selisih rata-rata 863 m (terbesar 1838 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Ambon (Amboina), 1914 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/ambon/
+
+Ambon tumbuh di sisi selatan Teluk Ambon, di sekitar Benteng Victoria yang direbut VOC dari Portugis pada 1605.
+
+### 1914 dan 2026: Teluk Ambon di peta laut
+
+Peta laut Inggris ini pertama terbit pada 1896 dan diperbarui pada 1914 dari peta pemerintah Hindia Belanda tahun 1911. Kota Amboina tergambar di sekitar Benteng Victoria, dengan dermaga batu bara di Wainitu dan kebun cengkih di lereng bukit.
+
+Di utara kota, Teluk Ambon menyempit di antara Poka dan Galala sebelum melebar lagi menjadi teluk dalam. Sejak 2016, Jembatan Merah Putih melintas tepat di bagian sempit itu.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Permukiman kini menyambung di sepanjang pantai dari Galala sampai Amahusu, naik ke lereng bukit di belakang kota, dan meluas di Poka, Rumah Tiga, dan Passo di sekitar teluk dalam.
+
+### Sumber
+
+- 1914: [Eastern Archipelago, Amboina Island, Amboina Bay (Admiralty Chart 2611)](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2611_Amboina_Bay,_Published_1896,_New_Edition_1914.jpg). Kantor Hidrografi Inggris, dari peta pemerintah Hindia Belanda 1911. Wikimedia Commons. Domain publik. Peta laut, jadi daratan hanya digambar di tepi pantai dan perbukitan. Diikat GEOAI dengan 8 titik kontrol di tanjung, selat antara Poka dan Galala, dan Benteng Victoria. Kotak judul dan dua peta sisipan dipotong. Diikat GEOAI, 8 titik, selisih rata-rata 132 m (terbesar 200 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Banjarmasin (Bandjermasin), 1916 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/banjarmasin/
+
+Banjarmasin tumbuh di pertemuan Sungai Martapura dan Barito. Kesultanan Banjar bermula di Kuin, di tepi sungai di utara kota.
+
+### 1916 dan 2026: Kota di atas sungai dan kanal
+
+Peta sketsa skala 1:20.000 ini diukur pada 1901 dan diperbarui pada 1916 oleh Topografische Inrichting di Batavia. Pusat kota ada di sekitar Fort Tatas, di tepi barat Sungai Martapura, lengkap dengan barak, penjara, kantor pos, dan Pasar Sudimampir.
+
+Bekas Fort Tatas kini ditempati Masjid Raya Sabilal Muhtadin. Hampir semua kampung di peta berjajar di tepi sungai dan kanal, sementara lahan di antaranya masih kosong.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota yang dulu terpusat di tepi Martapura kini meluas ke utara sampai Sungai Andai dan ke tenggara di sepanjang Jalan Ahmad Yani, di atas bekas sawah dan lahan basah.
+
+### Sumber
+
+- 1916: [Schetskaart van de hoofdplaats Bandjermasin en omliggend terrein, 1:20.000](https://commons.wikimedia.org/wiki/File:Peta_Banjarmasin_1916.jpg). Topografische Inrichting, Batavia. Wikimedia Commons (dari National Library of Australia). Domain publik. Peta sketsa skala 1:20.000, diukur 1901 dan diperbarui 1916. Diikat GEOAI dengan 5 titik kontrol di pertemuan sungai dan kanal. Karena dibuat sebagai sketsa, bagian barat daya (Basirih sampai Mantuil) bisa meleset sampai sekitar 700 m. Diikat GEOAI, 5 titik, selisih rata-rata 94 m (terbesar 145 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Pontianak (Pontijanak), 1889 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/pontianak/
+
+Pontianak berdiri pada 1771 sebagai kesultanan di pertemuan Sungai Kapuas Kecil dan Sungai Landak. Garis khatulistiwa melintas sekitar 3 km di utara pusat kota.
+
+### 1889 dan 2026: Kota di simpang tiga sungai
+
+Lembar Pontijanak ini bagian dari peta jalan dan sungai Keresidenan Borneo Bagian Barat berskala 1:50.000. Topographisch Bureau di Batavia mengukurnya pada 1886 sampai 1888 dan menerbitkannya pada 1889.
+
+Rumah residen dan kampung seperti Kantor, Darat, dan Kebon Tjina ada di tepi barat Sungai Kapuas Kecil. Keraton sultan berada di Kampung Dalam, di seberangnya, dekat muara Sungai Landak. Legenda peta memberi huruf M pada kampung Melayu dan C pada kampung Tionghoa.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota meluas ke selatan dan barat daya di atas lahan gambut. Jalan dan rumah baru mengikuti parit-parit lurus yang digali tegak lurus dari sungai, sehingga pola kota di pinggiran tampak seperti sisir.
+
+### Sumber
+
+- 1889: [Residentie Wester-Afdeeling van Borneo, Blad III Pontijanak (weg- en rivierkaart)](https://vu.contentdm.oclc.org/digital/collection/krt/id/2226). Topographisch Bureau, Batavia; diukur 1886 sampai 1888. Universiteitsbibliotheek Vrije Universiteit Amsterdam. Domain publik. Peta jalan dan sungai skala 1:50.000, diukur 1886 sampai 1888. Titik kontrol dari anotasi Allmaps. Tepi atas lembar berada tepat di utara khatulistiwa, jadi sebagian Siantan di seberang sungai terpotong. Titik kontrol dari Allmaps, 6 titik, selisih rata-rata 3 m (terbesar 4 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Denpasar (Den Pasar), 1963 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/denpasar/
+
+Denpasar dan pesisir selatan Bali tumbuh paling cepat setelah pariwisata massal datang pada 1970-an. Sebagian besar perubahannya terjadi di laut dan di teluk, bukan hanya di darat.
+
+### 1963 dan 2026: Teluk Benoa sebelum reklamasi
+
+Peta laut Admiralty Chart 946 terbit pada 1963 dari survei pemerintah Belanda tahun 1949. Pusat Denpasar berada sedikit di utara tepi peta, ditandai jalan bertulisan To Denpasar. Pesisir Sanur, Kuta, Jimbaran, dan Tanjung Benoa sudah digambar dengan rinci.
+
+Pulau Serangan di peta masih pulau kecil memanjang di tengah dataran lumpur. Reklamasi pada 1990-an memperluasnya sekitar empat kali lipat dan menyambungkannya ke daratan. Dermaga kecil Udjung di ujung jalan dari utara kini menjadi Pelabuhan Benoa di atas lahan urukan.
+
+### sekitar 1995 dan 2026: Dari 1995 ke sekarang
+
+Arsip Landsat 5 untuk Bali baru lengkap mulai 1995, jadi bab ini membandingkan citra 1995 sampai 1996 dengan komposit Sentinel-2 terbaru. Landasan bandara di Tuban sudah menjorok ke laut, tetapi Serangan masih berbentuk aslinya.
+
+Sawah di antara Denpasar, Kuta, dan Sanur kini hampir habis tertutup permukiman. Di Teluk Benoa, jalan tol di atas laut kini melintas di samping hutan mangrove yang masih bertahan.
+
+### Sumber
+
+- 1963: [Bali South-East Coast, Pantai Timur and Rede Sanur (Admiralty Chart 946)](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_946_Plans_in_Bali,_Lombok_and_Kangean,_Published_1963.jpg). Kantor Hidrografi Inggris, dari survei pemerintah Belanda 1949. Wikimedia Commons. Domain publik. Peta laut dari survei pemerintah Belanda 1949, jadi daratan hanya digambar di tepi pantai. Diikat GEOAI ke garis lintang dan bujur yang tercetak, lalu digeser sekitar 200 m agar pulau-pulau kecil Nusa Dua dan pantai Sanur pas dengan peta sekarang. Kotak judul dipotong. Diikat GEOAI, 4 titik, selisih rata-rata 23 m (terbesar 23 m).
+- sekitar 1995: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m. Arsip Landsat 5 untuk Bali di USGS baru lengkap mulai 1995, jadi lapisan ini memakai rekaman 1995 dan 1996.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Kupang (Koepang), 1912 sampai 2026
+
+Halaman: https://oldmap.geoai.id/kota/kupang/
+
+Kupang tumbuh di sekitar Benteng Concordia yang didirikan VOC pada 1653 di tepi Teluk Kupang, di ujung barat Pulau Timor. Kini Kupang menjadi ibu kota Nusa Tenggara Timur.
+
+### 1912 dan 2026: Benteng, syahbandar, dan rumah residen
+
+Denah Kupang Road skala 1:10.000 ini terbit dalam peta laut Inggris tahun 1916, disalin dari denah pemerintah Belanda tahun 1912. Suar di ujung Benteng Concordia menjadi titik acuan bujur untuk seluruh peta. Kantor syahbandar berdiri di seberang muara sungai, dan rumah residen sedikit ke darat.
+
+Kompleks benteng kini menjadi markas Yonif 743, sedangkan muara di sebelahnya masuk kawasan Kota Lama. Garis pantai antara Batu Kepala dan Benteng Concordia hampir tidak berubah.
+
+### 1926 dan 2026: Kota kecil di antara kampung
+
+Lembar 1:100.000 dari pengukuran cepat Topografische Dienst tahun 1926 memperlihatkan Koepang sebagai kota kecil di pesisir. Kampung seperti Airmata, Fatoefeto, Kampoengbaroe, Oëbofoe, dan Oësapa masih terpisah oleh ladang dan semak. Kini semuanya berada di dalam kota.
+
+Lembar aslinya ditempel di kain dalam enam panel. Celah di antara panel dibuat transparan, dan salah satunya memotong kota lama, jadi bagian itu lebih jelas dilihat pada denah 1912.
+
+### sekitar 1990 dan 2026: Dari 1990 ke sekarang
+
+Citra Landsat 5 sekitar 1990 dibandingkan dengan komposit Sentinel-2 terbaru. Kota yang dulu menempel di pesisir antara Kota Lama dan Oesapa kini menyebar ke selatan di atas perbukitan kapur dan ke timur sampai Bandara El Tari.
+
+### Sumber
+
+- 1912: [Plans in Timor: Kupang Road (Admiralty Chart 3296)](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_3296_Plans_in_Timor,_Published_1916.jpg). Kantor Hidrografi Inggris, dari peta pemerintah Belanda 1912. Wikimedia Commons. Domain publik. Peta laut skala 1:10.000 dari denah pemerintah Belanda 1912, jadi daratan hanya digambar di tepi pantai. Diikat GEOAI ke garis lintang dan bujur yang tercetak, lalu digeser sekitar 400 m agar suar Benteng Concordia, Batu Kepala, dan muara sungai pas dengan peta sekarang. Kartusi judul dan skala dipotong. Diikat GEOAI, 4 titik, selisih rata-rata 0 m (terbesar 0 m).
+- 1926: [Residentie Timor en Onderhoorigheden, Blad XLIX/L-87](https://vu.contentdm.oclc.org/digital/collection/krt/id/5674). Topografische Dienst; diukur cepat 1926, dicetak 1929. Universiteitsbibliotheek Vrije Universiteit Amsterdam. Domain publik. Peta topografi skala 1:100.000 dari pengukuran cepat Topografische Dienst tahun 1926, dicetak 1929. Titik kontrol dari anotasi Allmaps. Lembar aslinya ditempel di kain dalam enam panel; celah di antara panel dibuat transparan, dan salah satunya memotong kota lama. Titik kontrol dari Allmaps, 9 titik, selisih rata-rata 5 m (terbesar 6 m).
+- sekitar 1990: [Citra Landsat 5 TM](https://www.usgs.gov/landsat-missions). NASA dan USGS. USGS (Planetary Computer). Domain publik. Median piksel bebas awan Landsat 5 TM Collection 2, warna asli, resolusi 30 m.
+- 2026: [Citra Sentinel-2](https://dataspace.copernicus.eu). Copernicus (ESA). Copernicus Sentinel-2 L2A (Planetary Computer). Data terbuka Copernicus. Median piksel bebas awan Sentinel-2 L2A, warna asli, resolusi 10 m.
+
+## Metode
+
+Peta lama diambil dari koleksi digital perpustakaan dan arsip melalui IIIF, dan kami hanya memakai yang berstatus domain publik. Titik kontrolnya berasal dari anotasi georeferensi di Allmaps. Peta yang belum dianotasi di sana, seperti Cronenberg 1866 dan peta laut Admiralty, kami ikat sendiri. Setiap peta ditransformasi secara afin (polinomial orde 1), jadi bagian yang jauh dari titik kontrol bisa sedikit bergeser. Citra sekitar 1990 (untuk Denpasar sekitar 1995) adalah median piksel bebas awan Landsat 5 TM (USGS Collection 2), dan citra terbaru adalah median piksel bebas awan Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenFreeMap, berbasis data © kontributor OpenStreetMap dan OpenMapTiles.

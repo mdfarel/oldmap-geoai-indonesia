@@ -251,10 +251,34 @@
     "Setiap peta ditransformasi secara afin (polinomial orde 1), jadi bagian yang jauh dari titik kontrol bisa sedikit bergeser.</p>" +
     "<p>Citra sekitar 1990 (untuk Denpasar sekitar 1995) adalah median piksel bebas awan Landsat 5 TM (USGS Collection 2), dan citra terbaru adalah median piksel bebas awan " +
     "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenFreeMap, berbasis data © kontributor OpenStreetMap dan OpenMapTiles.</p></section>";
+  // same markup as scripts/build_pages.py, which pre-renders it into /kota/<id>/ for crawlers
+  function faqHTML() {
+    var f = S.cat.faq || []; if (!f.length) return "";
+    return '<section class="block faq"><h3>Tanya jawab</h3>' + f.map(function (x) { return "<h4>" + esc(x[0]) + "</h4><p>" + esc(x[1]) + "</p>"; }).join("") + "</section>";
+  }
+  function townsHTML(cur) {
+    return '<section class="block"><h3>Kota lain di Peta Lama</h3><ul class="towns">' + S.cat.cities.map(function (c) {
+      var ys = S.cat.layers.filter(function (L) { return L.city === c.id; }).map(function (L) { return L.year; });
+      return '<li><a href="/kota/' + c.id + '/" data-city="' + c.id + '"' + (c.id === cur ? ' aria-current="page"' : "") + ">" + esc(c.name) +
+        "</a> <span>" + Math.min.apply(null, ys) + "&nbsp;sampai&nbsp;" + Math.max.apply(null, ys) + "</span></li>";
+    }).join("") + "</ul></section>";
+  }
+  function setPageMeta(C) {   // keep the tab title, heading and canonical in step with the city on screen
+    if (location.pathname === "/" && C.id === S.cat.cities[0].id) return;   // the home page keeps its own title
+    var ys = cityLayers().map(function (L) { return L.year; }), a = Math.min.apply(null, ys), z = Math.max.apply(null, ys);
+    var nm = C.name + (C.old && C.old !== C.name ? " (" + C.old + ")" : "");
+    document.title = "Peta Lama " + nm + " " + a + " sampai " + z + " | GEOAI";
+    var h1 = $("#pageTitle"); if (h1) h1.textContent = "Peta lama " + nm + ", " + a + " sampai " + z;
+    var can = document.querySelector('link[rel="canonical"]'); if (can) can.href = "https://oldmap.geoai.id/kota/" + C.id + "/";
+  }
+  $("#story").addEventListener("click", function (ev) {
+    var a = ev.target.closest("a[data-city]"); if (!a || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+    ev.preventDefault(); if (a.dataset.city !== S.city.id) setCity(a.dataset.city);
+  });
   function renderCity() {
     var C = S.city;
     $("#cityName").textContent = C.name; $("#cityOld").textContent = C.old && C.old !== C.name ? C.old : "";
-    document.querySelectorAll("#cityList button").forEach(function (b) { b.setAttribute("aria-current", b.dataset.city === C.id); });
+    document.querySelectorAll("#cityList a").forEach(function (b) { b.setAttribute("aria-current", b.dataset.city === C.id); });
     var h = '<p class="lede">' + esc(C.lede) + "</p>" + (C.guide ? '<p class="guide">' + esc(C.guide) + "</p>" : "");
     C.story.forEach(function (ch, i) {
       var A = S.byId[ch.a], B = S.byId[ch.b];
@@ -262,14 +286,14 @@
         "<h2>" + esc(ch.title) + "</h2>" + ch.body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
         (ch.overlay === "coast1866" ? '<p class="key"><i></i>Garis pantai 1866, digambar ulang GEOAI dari peta Cronenberg</p>' : "") + "</section>";
     });
-    h += sourcesHTML() + METHOD + '<p class="foot">Disusun oleh <a href="https://geoai.id" target="_blank" rel="noopener">GEOAI</a>, Desember 2026.</p><div class="spacer"></div>';
+    h += sourcesHTML() + METHOD + faqHTML() + townsHTML(C.id) + '<p class="foot">Disusun oleh <a href="https://geoai.id" target="_blank" rel="noopener">GEOAI</a>, Desember 2026.</p><div class="spacer"></div>';
     $("#story").innerHTML = h;
     fillPickers(); renderTimeline();
     document.querySelectorAll(".ch").forEach(function (el) {
       el.addEventListener("click", function () { lockScroll(); activate(+el.dataset.i); });
       el.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { lockScroll(); activate(+el.dataset.i); } });
     });
-    observeChapters();
+    observeChapters(); setPageMeta(C);
   }
   function renderTimeline() {
     var ls = cityLayers();
@@ -325,17 +349,17 @@
     list.innerHTML = groups.filter(function (g) { return g[1].length; }).map(function (g) {
       return '<div class="city-group" role="group" aria-label="' + esc(g[0]) + '"><h4>' + esc(g[0]) + "</h4>" + g[1].map(function (id) {
         var c = byId[id];
-        return '<button type="button" data-city="' + id + '">' + esc(c.name) + (c.old && c.old !== c.name ? "<span>" + esc(c.old) + "</span>" : "") + "</button>";
+        return '<a href="/kota/' + id + '/" data-city="' + id + '">' + esc(c.name) + (c.old && c.old !== c.name ? "<span>" + esc(c.old) + "</span>" : "") + "</a>";
       }).join("") + "</div>";
     }).join("");
     function open(on) {
       list.hidden = !on; btn.setAttribute("aria-expanded", on);
-      if (on) { var cur = list.querySelector('[aria-current="true"]') || list.querySelector("button"); if (cur) cur.focus(); }
+      if (on) { var cur = list.querySelector('[aria-current="true"]') || list.querySelector("a"); if (cur) cur.focus(); }
     }
     btn.addEventListener("click", function () { open(list.hidden); });
     list.addEventListener("click", function (ev) {
-      var b = ev.target.closest("button[data-city]"); if (!b) return;
-      open(false); btn.focus(); if (b.dataset.city !== S.city.id) setCity(b.dataset.city);
+      var b = ev.target.closest("a[data-city]"); if (!b || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+      ev.preventDefault(); open(false); btn.focus(); if (b.dataset.city !== S.city.id) setCity(b.dataset.city);
     });
     document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !list.hidden) { open(false); btn.focus(); } });
     document.addEventListener("pointerdown", function (ev) { if (!list.hidden && !$("#city").contains(ev.target)) open(false); });
@@ -348,12 +372,14 @@
     hashTimer = setTimeout(function () {
       if (!mapB || !S.city) return;
       var c = mapB.getCenter();
-      history.replaceState(null, "", "#" + [S.city.id, S.a, S.b, mapB.getZoom().toFixed(2), c.lat.toFixed(5), c.lng.toFixed(5)].join("/"));
+      // the path names the city (/kota/<id>/, crawlable); the hash keeps the exact view, as before
+      var path = location.pathname === "/" && S.city.id === S.cat.cities[0].id ? "/" : "/kota/" + S.city.id + "/";
+      history.replaceState(null, "", path + "#" + [S.city.id, S.a, S.b, mapB.getZoom().toFixed(2), c.lat.toFixed(5), c.lng.toFixed(5)].join("/"));
     }, 250);
   }
   function readHash() {
     var p = location.hash.replace(/^#/, "").split("/");
-    if (p.length < 3) return null;
+    if (p.length < 3) { var m = location.pathname.match(/^\/kota\/([a-z-]+)\/?$/); return m ? { city: m[1] } : null; }
     return { city: p[0], a: p[1], b: p[2], zoom: +p[3], lat: +p[4], lng: +p[5] };
   }
 
@@ -463,7 +489,7 @@
       if (isFinite(h.zoom) && isFinite(h.lat) && isFinite(h.lng)) mapB.jumpTo({ center: [h.lng, h.lat], zoom: h.zoom });
       else mapB.jumpTo({ center: C.center, zoom: C.zoom });
     } else {
-      setCity(cat.cities[0].id, true); activate(0, true);
+      setCity((C || cat.cities[0]).id, true); activate(0, true);
     }
     layout();
   }).catch(function (e) {

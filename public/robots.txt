@@ -1,0 +1,6 @@
+# Peta Lama (oldmap.geoai.id). Search engines and AI answer engines are welcome to read and cite every page.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://oldmap.geoai.id/sitemap.xml
