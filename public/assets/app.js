@@ -73,10 +73,6 @@
   function yearLabel(L) { return (L.circa ? "sekitar " : "") + L.year; }
   var BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
   function monthYear(d) { var p = d.split("-"); return BULAN[+p[1] - 1] + " " + p[0]; }
-  function credit(L) {
-    if (L.kind === "s2" || L.kind === "landsat") return L.title + " " + L.dates[0].slice(0, 4) + " sampai " + L.dates[L.dates.length - 1].slice(0, 4);
-    return L.short + " " + L.year + ", " + L.holder.replace(/ \(.*\)$/, "");
-  }
   function accuracy(L) {
     if (L.kind === "s2" || L.kind === "landsat") return "";
     var who = L.kind === "local" ? "Diikat GEOAI" : "Titik kontrol dari Allmaps";
@@ -151,7 +147,7 @@
   }
   function makeMap(el, side) {
     var m = new maplibregl.Map({ container: el, style: STYLES[resolved()], center: [106.826, -6.152], zoom: 12, minZoom: 8, maxZoom: 18,
-      attributionControl: side === "b" ? { compact: true } : false, dragRotate: false, pitchWithRotate: false, fadeDuration: 0 });
+      attributionControl: false, dragRotate: false, pitchWithRotate: false, fadeDuration: 0 });
     m.touchZoomRotate.disableRotation();
     m.on("style.load", function () { m.__ready = true; decorate(m, side); });
     m.on("error", function (e) { if (!(e && e.error && /404|Failed to fetch/.test(String(e.error.message || e.error.status)))) console.warn(e && e.error); });
@@ -218,7 +214,6 @@
     if (!S.byId[lid]) return;
     S[side] = lid; showPick(side.toUpperCase(), lid);
     var m = side === "a" ? mapA : mapB; if (m && m.__ready) setRaster(m, lid);
-    $("#credit").textContent = "Kiri: " + credit(S.byId[S.a] || S.byId[lid]) + ". Kanan: " + credit(S.byId[S.b] || S.byId[lid]) + ".";
     markTimeline();
     if (!keepHash) writeHash();
   }
@@ -255,7 +250,7 @@
     "Titik kontrolnya berasal dari anotasi georeferensi di Allmaps. Peta yang belum dianotasi di sana, seperti Cronenberg 1866 dan peta laut Admiralty, kami ikat sendiri. " +
     "Setiap peta ditransformasi secara afin (polinomial orde 1), jadi bagian yang jauh dari titik kontrol bisa sedikit bergeser.</p>" +
     "<p>Citra sekitar 1990 (untuk Denpasar sekitar 1995) adalah median piksel bebas awan Landsat 5 TM (USGS Collection 2), dan citra terbaru adalah median piksel bebas awan " +
-    "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenStreetMap melalui OpenFreeMap.</p></section>";
+    "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenFreeMap, berbasis data © kontributor OpenStreetMap dan OpenMapTiles.</p></section>";
   function renderCity() {
     var C = S.city;
     $("#cityName").textContent = C.name; $("#cityOld").textContent = C.old && C.old !== C.name ? C.old : "";
@@ -368,12 +363,10 @@
     buildCityList(cat.cities);
     S.styleKey = resolved();
     mapB = makeMap("mapB", "b"); mapA = makeMap("mapA", "a");
-    mapB.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
+    // bottom corners stack upwards from the last control added, so the scale bar goes in first to sit under the zoom buttons
     mapB.addControl(new maplibregl.ScaleControl({ maxWidth: 100 }), "bottom-right");
+    mapB.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     syncMaps(mapA, mapB);
-    mapB.once("load", function () {
-      if (stage.clientWidth < 640) { var at = document.querySelector("#mapB .maplibregl-ctrl-attrib"); if (at) at.classList.remove("maplibregl-compact-show"); }
-    });
     window.__oldmap = { mapA: mapA, mapB: mapB, S: S };
     mapB.on("moveend", writeHash);
     var h = readHash(), C = h && cat.cities.filter(function (c) { return c.id === h.city; })[0];

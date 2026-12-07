@@ -40,6 +40,17 @@ a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3
 a:hover { text-decoration-color: currentColor; }
 button, select, input { font: inherit; color: inherit; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* scrollbars: a thin ink rule on paper, the same 2 px corner as every slip */
+:root { --thumb: rgba(43, 34, 24, .28); --thumb-hover: rgba(43, 34, 24, .5); }
+:root[data-theme="dark"] { --thumb: rgba(235, 223, 198, .22); --thumb-hover: rgba(235, 223, 198, .42); }
+.panel::-webkit-scrollbar, .city-list::-webkit-scrollbar { width: 8px; }
+.panel::-webkit-scrollbar-track, .city-list::-webkit-scrollbar-track { background: transparent; }
+.panel::-webkit-scrollbar-thumb, .city-list::-webkit-scrollbar-thumb { background: var(--thumb); border-radius: var(--r);
+  border: 2px solid transparent; background-clip: padding-box; }
+.panel::-webkit-scrollbar-thumb:hover, .city-list::-webkit-scrollbar-thumb:hover { background-color: var(--thumb-hover); }
+@supports not selector(::-webkit-scrollbar) {
+  .panel, .city-list { scrollbar-width: thin; scrollbar-color: var(--thumb) transparent; }
+}
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .app { display: grid; grid-template-columns: var(--panel) 1fr; height: 100vh; height: 100dvh; }
@@ -122,7 +133,7 @@ button, select, input { font: inherit; color: inherit; }
 .stage.dragging, .stage.dragging * { cursor: ew-resize !important; user-select: none; }
 
 /* everything placed on the sheet is a paper slip with an ink rule */
-.pick, .city-btn, .city-list, .dock, .maplibregl-ctrl-group, .credit {
+.pick, .city-btn, .city-list, .dock, .maplibregl-ctrl-group {
   background: var(--surface) var(--paper); border: 1px solid var(--rule); border-radius: var(--r); box-shadow: var(--shadow); }
 .pick { position: absolute; top: 12px; z-index: 5; display: flex; align-items: baseline; gap: 8px; max-width: calc(50% - 110px);
   height: 36px; padding: 6px 12px 0; }
@@ -168,15 +179,12 @@ button, select, input { font: inherit; color: inherit; }
 .fade[hidden] { display: none; }
 .fade input { width: 110px; accent-color: var(--accent); }
 
-.credit { position: absolute; left: 12px; bottom: 6px; z-index: 4; margin: 0; max-width: calc(100% - 200px); font-size: var(--t4);
-  color: var(--text); padding: 0 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: none; }
 
 .maplibregl-ctrl-group button + button { border-top-color: var(--line); }
 :root[data-theme="dark"] .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(.88) sepia(.35); }
 .maplibregl-ctrl-scale { background: var(--surface); border-color: var(--rule); color: var(--text); font: 400 12px/1.5 var(--serif); }
-.maplibregl-ctrl-attrib.maplibregl-compact { background: var(--surface); color: var(--text); }
-.maplibregl-ctrl-attrib a { color: var(--text); }
-.maplibregl-ctrl-bottom-right { bottom: 0; }
+.maplibregl-ctrl-bottom-right { bottom: 6px; right: 2px; }
+.maplibregl-ctrl-bottom-right .maplibregl-ctrl-scale { margin-top: 6px; }
 .map-a .maplibregl-control-container { display: none; }
 
 /* mid widths: the picker names give way before the city slip does */
@@ -206,6 +214,5 @@ button, select, input { font: inherit; color: inherit; }
   .city-list { top: 40px; width: calc(100vw - 32px); max-width: 420px; max-height: calc(56svh - 64px); padding: 12px 14px 6px; column-gap: 18px; }
   .dock { bottom: 22px; }
   .fade input { width: 84px; }
-  .credit { max-width: calc(100% - 40px); }
   .maplibregl-ctrl-top-right { top: 48px; }
 }
