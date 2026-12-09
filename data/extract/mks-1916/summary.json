@@ -1,0 +1,13 @@
+{
+ "layer": "mks-1916",
+ "fit": "helmert",
+ "rmse_m": 11.7,
+ "m_per_px": 0.96,
+ "classes": {
+  "kampung": {
+   "label": "Kampung (Kampoeng)",
+   "poligon": 190,
+   "luas_ha": 458.98
+  }
+ }
+}

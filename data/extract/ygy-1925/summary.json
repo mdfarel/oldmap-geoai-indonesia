@@ -1,0 +1,23 @@
+{
+ "layer": "ygy-1925",
+ "fit": "affine",
+ "rmse_m": 7.9,
+ "m_per_px": 1.0,
+ "classes": {
+  "bangunan_batu": {
+   "label": "Bangunan batu (Steenen gebouwen)",
+   "poligon": 2407,
+   "luas_ha": 69.32
+  },
+  "bangunan_kayu": {
+   "label": "Bangunan kayu dan bambu (Houten, Bamboe gebouwen)",
+   "poligon": 367,
+   "luas_ha": 6.03
+  },
+  "kampung": {
+   "label": "Kampung (Kampoeng)",
+   "poligon": 211,
+   "luas_ha": 1140.64
+  }
+ }
+}

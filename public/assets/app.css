@@ -184,6 +184,24 @@ button, select, input { font: inherit; color: inherit; }
 .ico svg { width: 20px; height: 20px; }
 .ico:hover { color: var(--text); }
 .ico[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.ico[hidden] { display: none; }
+/* land use read off an old sheet: legend slip at the foot of the sheet */
+.lu { position: absolute; left: 12px; bottom: 28px; z-index: 5; width: 272px; padding: 10px 12px 9px; background: var(--surface) var(--paper);
+  border: 1px solid var(--rule); border-radius: var(--r); box-shadow: var(--shadow); }
+.lu[hidden] { display: none; }
+.lu h4 { margin: 0 0 6px; padding-bottom: 5px; border-bottom: 1px solid var(--line); font-size: var(--t3); font-weight: 500; }
+.lu ul { list-style: none; margin: 0; padding: 0; }
+.lu li { display: grid; grid-template-columns: 12px 1fr auto; gap: 8px; align-items: baseline; padding: 2px 0; font-size: var(--t4); }
+.lu li i { width: 12px; height: 12px; border: 1px solid var(--rule); align-self: center; }
+.lu li span { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lu p { margin: 6px 0 0; font-size: var(--t4); color: var(--muted); line-height: 1.35; }
+@media (max-width: 760px) {
+  .lu { left: 12px; right: 12px; width: auto; bottom: 70px; padding: 7px 10px 6px; }
+  .lu h4 { margin-bottom: 4px; padding-bottom: 3px; }
+  .lu ul { display: flex; flex-wrap: wrap; gap: 0 14px; }
+  .lu li { grid-template-columns: 12px auto; gap: 6px; }
+  .lu li span, .lu p { display: none; }
+}
 .dock .sep { width: 1px; align-self: stretch; margin: 3px 3px; background: var(--line); }
 .fade { display: flex; align-items: center; padding: 0 6px 0 4px; }
 .fade[hidden] { display: none; }

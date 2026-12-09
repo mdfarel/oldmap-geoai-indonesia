@@ -9,7 +9,7 @@
   };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
 
-  var S = { cat: null, byId: {}, city: null, a: null, b: null, mode: "swipe", split: 0.5, fade: 0.65, labels: false,
+  var S = { cat: null, byId: {}, city: null, a: null, b: null, mode: "swipe", split: 0.5, fade: 0.65, labels: false, landuse: false,
             overlay: null, chapter: -1, theme: store.get("oldmap-theme") || "auto", styleKey: null };
   var stage = $("#stage"), panel = $("#panel"), mapA, mapB, observer, chapterLock = 0;
 
@@ -82,7 +82,7 @@
   /* ---------- maps ---------- */
   // rasters go above every fill and line of the basemap (buildings, roads) and below its top block of labels
   function firstSymbol(m) {
-    var ls = m.getStyle().layers.filter(function (l) { return l.id !== "old" && l.id.indexOf("coast") !== 0; }), last = -1;
+    var ls = m.getStyle().layers.filter(function (l) { return l.id !== "old" && l.id.indexOf("coast") !== 0 && l.id.indexOf("lu-") !== 0; }), last = -1;
     ls.forEach(function (l, i) { if (l.type !== "symbol") last = i; });
     return ls[last + 1] && ls[last + 1].id;
   }
@@ -104,6 +104,28 @@
     m.addSource("old", { type: "raster", tileSize: 256, bounds: L.bounds, minzoom: L.minzoom, maxzoom: L.maxzoom,
       tiles: [location.origin + "/tiles/" + L.id + "/{z}/{x}/{y}.webp?v=" + S.cat.version] });
     m.addLayer({ id: "old", type: "raster", source: "old", paint: { "raster-fade-duration": 150 } }, firstSymbol(m));
+  }
+  /* land use read off the old sheet itself (scripts/extract_landuse.py), drawn on both maps so it can be held against today */
+  var LU = { bangunan_batu: "#b3261e", bangunan_kayu: "#d99a1c", blok_pertokoan: "#cf6f8c", kampung: "#5f8f3e", tegalan: "#a9b04c", perairan: "#3f7fb5" };
+  function luLayer() { var a = S.byId[S.a], b = S.byId[S.b]; return a && a.landuse ? a : b && b.landuse ? b : null; }
+  function setLanduse(m) {
+    if (!m.__ready) return;
+    ["lu-line", "lu-fill"].forEach(function (id) { if (m.getLayer(id)) m.removeLayer(id); });
+    if (m.getSource("lu")) m.removeSource("lu");
+    var L = luLayer(); if (!S.landuse || !L) return;
+    var col = ["match", ["get", "kelas"]]; Object.keys(LU).forEach(function (k) { col.push(k, LU[k]); }); col.push("#888888");
+    m.addSource("lu", { type: "geojson", data: "/data/extract/" + L.id + ".geojson?v=" + S.cat.version });
+    m.addLayer({ id: "lu-fill", type: "fill", source: "lu", paint: { "fill-color": col, "fill-opacity": 0.72 } }, firstSymbol(m));
+    m.addLayer({ id: "lu-line", type: "line", source: "lu", paint: { "line-color": col, "line-width": 1 } }, firstSymbol(m));
+  }
+  function refreshLanduse() {
+    var L = luLayer(), btn = $("#landuse"), box = $("#luLegend"), nf = function (v, d) { return v.toLocaleString("id-ID", { maximumFractionDigits: d }); };
+    btn.hidden = !L; btn.setAttribute("aria-pressed", !!(S.landuse && L));
+    box.hidden = !(S.landuse && L);
+    if (!box.hidden) box.innerHTML = "<h4>Tutupan lahan " + esc(yearLabel(L)) + "</h4><ul>" + L.landuse.map(function (c) {
+      return '<li><i style="background:' + LU[c.id] + '"></i>' + esc(c.label) + "<span>" + nf(c.n, 0) + " poligon, " + nf(c.ha, 1) + " ha</span></li>"; }).join("") +
+      "</ul><p>Dibaca otomatis dari warna cetak peta " + esc(L.short) + " " + L.year + " dan belum diperiksa satu per satu.</p>";
+    [mapA, mapB].forEach(function (m) { if (m) setLanduse(m); });
   }
   function setOverlay(m) {
     ["coast-label", "coast", "coast-casing"].forEach(function (id) { if (m.getLayer(id)) m.removeLayer(id); });
@@ -142,7 +164,7 @@
     });
   }
   function decorate(m, side) {
-    tint(m); setRaster(m, side === "a" ? S.a : S.b); setOverlay(m); setLabels(m);
+    tint(m); setRaster(m, side === "a" ? S.a : S.b); setLanduse(m); setOverlay(m); setLabels(m);
   }
   function makeMap(el, side) {
     var m = new maplibregl.Map({ container: el, style: STYLES[resolved()], center: [106.826, -6.152], zoom: 12, minZoom: 8, maxZoom: 18,
@@ -180,6 +202,7 @@
   }
   document.querySelectorAll("#mode button").forEach(function (b) { b.addEventListener("click", function () { setMode(b.dataset.mode); }); });
   $("#fade").addEventListener("input", function (e) { S.fade = e.target.value / 100; layout(); });
+  $("#landuse").addEventListener("click", function () { S.landuse = !S.landuse; refreshLanduse(); });
   $("#labels").addEventListener("click", function () {
     S.labels = !S.labels; this.setAttribute("aria-pressed", S.labels); [mapA, mapB].forEach(function (m) { if (m.__ready) setLabels(m); });
   });
@@ -213,6 +236,7 @@
     if (!S.byId[lid]) return;
     S[side] = lid; showPick(side.toUpperCase(), lid);
     var m = side === "a" ? mapA : mapB; if (m && m.__ready) setRaster(m, lid);
+    refreshLanduse();
     markTimeline();
     if (!keepHash) writeHash();
   }

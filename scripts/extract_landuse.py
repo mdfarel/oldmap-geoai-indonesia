@@ -24,6 +24,20 @@ RULES = {"pdg-1915": {
     "blok_pertokoan": {"label": "Blok bangunan batu rapat (Kampung Cina, pasar)", "min": 150, "rule": lambda r, g, b: (r - g > 35) & (r - g < 85) & (r - b > 55) & (r - b < 110) & (r > 195)},
     "tegalan":        {"label": "Tegalan", "min": 400, "rule": lambda r, g, b: (g - b > 28) & (r < 175) & (abs(r - g) < 18) & (g > 100)},
     "perairan":       {"label": "Laut, sungai, kanal (isian biru)", "min": 300, "rule": lambda r, g, b: (r - b < 14) & (np.minimum(np.minimum(r, g), b) > 135) & (r < 200)},
+},
+"mdn-1913": {
+    "bangunan_batu":  {"label": "Bangunan batu (Steenen gebouwen)", "min": 40, "open": 1, "rule": lambda r, g, b: (r - g > 50) & (r - b > 80) & (r > 180)},
+    "bangunan_kayu":  {"label": "Bangunan kayu dan bambu (Houten, Bamboe gebouwen)", "min": 40, "open": 1, "rule": lambda r, g, b: (r - g > 12) & (r - g < 50) & (g - b > 70) & (r > 200)},
+    "kampung":        {"label": "Kampung (Kampong)", "min": 1500, "rule": lambda r, g, b: (g - b > 42) & (r - g < 8) & (g > 150)},
+},
+"ygy-1925": {
+    "bangunan_batu":  {"label": "Bangunan batu (Steenen gebouwen)", "min": 30, "rule": lambda r, g, b: ((r - g > 110) & (r > 150)) | ((r - g > 40) & (r - g < 85) & (r - b > 90) & (r - b < 140) & (r > 205))},
+    "bangunan_kayu":  {"label": "Bangunan kayu dan bambu (Houten, Bamboe gebouwen)", "min": 30, "rule": lambda r, g, b: (r - b > 150) & (r - g > 30) & (r - g < 85)},
+    "kampung":        {"label": "Kampung (Kampoeng)", "min": 1500, "rule": lambda r, g, b: (g - b > 38) & (r - g < 16) & (r < 205) & (g > 120)},
+},
+"mks-1916": {
+    # buildings are printed in a salmon too close to the paper tone to separate by colour alone; not read here
+    "kampung":        {"label": "Kampung (Kampoeng)", "min": 1500, "rule": lambda r, g, b: (g - b > 40) & (abs(r - g) < 12) & (g > 150)},
 }}
 
 def main(lid, preview=None):
@@ -39,10 +53,10 @@ def main(lid, preview=None):
         X = M[0, 0] * x + M[0, 1] * y + M[0, 2]; Y = M[1, 0] * x + M[1, 1] * y + M[1, 2]
         return np.degrees(X / R), np.degrees(2 * np.arctan(np.exp(Y / R)) - np.pi / 2)
     os.makedirs(f"data/extract/{lid}", exist_ok=True); summary = {"layer": lid, "fit": rep["fit"], "rmse_m": rep["rmse_m"], "m_per_px": mpp, "classes": {}}
-    prev = np.asarray(im).copy() // 3 + 170 if preview else None; tint = [(200, 0, 0), (225, 150, 0), (230, 90, 140), (60, 150, 40), (40, 110, 220)]
+    prev = np.asarray(im).copy() // 3 + 170 if preview else None; TINT = {"bangunan_batu": (200, 0, 0), "bangunan_kayu": (225, 150, 0), "blok_pertokoan": (230, 90, 140), "tegalan": (150, 170, 40), "kampung": (60, 150, 40), "perairan": (40, 110, 220)}
     for k, (cid, c) in enumerate(RULES[lid].items()):
         mask = c["rule"](r, g, b) & face
-        mask = ndi.binary_closing(ndi.binary_opening(mask, iterations=2), iterations=2)
+        mask = ndi.binary_closing(ndi.binary_opening(mask, iterations=c.get("open", 2)), iterations=2)
         lab, n = ndi.label(mask); px = ndi.sum(mask, lab, range(1, n + 1)); keep = np.flatnonzero(px * mpp * mpp >= c["min"]) + 1
         mask = np.isin(lab, keep)
         if c["min"] >= 150: mask = ndi.binary_fill_holes(ndi.binary_closing(mask, iterations=4)) if cid != "perairan" else ndi.binary_closing(mask, iterations=4)
@@ -55,7 +69,7 @@ def main(lid, preview=None):
         ha = sum(f["properties"]["luas_m2"] for f in feats) / 1e4
         summary["classes"][cid] = {"label": c["label"], "poligon": len(feats), "luas_ha": round(ha, 2)}
         print(f"{cid:15} {len(feats):5d} poligon {ha:8.2f} ha")
-        if preview: prev[mask] = tint[k % len(tint)]
+        if preview: prev[mask] = TINT[cid]
     json.dump(summary, open(f"data/extract/{lid}/summary.json", "w"), ensure_ascii=False, indent=1)
     if preview: Image.fromarray(prev.astype(np.uint8)).save(preview, quality=85)
 

@@ -71,19 +71,80 @@ isinya tanpa menjalankan JavaScript. Gambar pratinjau per kota ada di `public/as
 
 ## Ketelitian
 
-Selisih rata-rata titik kontrol (transformasi afin): Jakarta 1940 2 m, 1866 12 m, 1733 24 m, 1880 82 m; Bandung 1946
-9 m dan 1950 11 m; Yogyakarta 1903 18 m; Semarang 1909 53 m; Surakarta 1946 220 m; Surabaya 1905 35 m, 1929 105 m,
-1943 122 m; Makassar 1903 48 m; Medan 1913 55 m dan 1945 55 m; Palembang 1915 18 m; Padang 1894 46 m; Manado 1943 860 m; Ambon 1914 132 m; Banjarmasin 1916 94 m; Pontianak 1889 3 m; Denpasar 1963 23 m; Kupang 1912 kurang dari 1 m dan 1926 5 m. Lembar Manado berskala 1:200.000 dan disusun dari peta sketsa Belanda. Garis lintang dan bujur yang tercetak menggeser lembar sekitar 1,5 km ke barat, jadi lembar ini diikat ke pulau dan pantai. Banjarmasin 1916 adalah peta sketsa; bagian barat dayanya (Basirih sampai Mantuil) bisa meleset sampai sekitar 700 m. Denpasar 1963 diikat ke empat titik potong garis lintang dan bujur, jadi angka 23 m hanya mengukur kecocokan grid; selisih pantai terhadap OpenStreetMap sekitar 50 sampai 150 m. Kupang 1912 juga diikat ke grid lalu digeser sekitar 400 m; selisihnya terhadap OpenStreetMap sekitar 30 m. Lembar Kupang 1926 ditempel di kain dalam enam panel, dan celah antarpanel dibuat transparan (`CUTS` di `scripts/warp_tiles.py`). Peta 1682 dan Semarang 1914 hanya punya 3 titik, jadi selisihnya tidak dapat dihitung.
-Peta 1682 dan 1733 adalah gambar perspektif, jadi hanya cocok secara kasar.
-Peta gelombang Desember 2026: Yogyakarta sekitar 1830 26 m, 1925 8 m, 1945 7 m; Surakarta sekitar 1884 28 m; Makassar 1814 8 m,
-1916 9 m, 1938 9 m; Palembang sekitar 1820 43 m, 1945 10 m; Padang 1915 4 m; Manado 1922 5 m; Ambon 1718 34 m, 1823 33 m,
-1944 7 m; Banjarmasin 1893 40 m; Pontianak 1887 18 m, 1934 11 m; Denpasar 1923 25 m. Yogyakarta 1830 menggambar wilayah timur
-Kali Code terlalu sempit (Pakualaman bergeser sekitar 450 m). Ambon 1718 adalah denah bergambar yang tepinya meleset 100 sampai
-250 m. Palembang 1820 hanya ditampilkan untuk kawasan keraton, karena di luarnya jarak pada peta mengecil.
+Setiap peta ditempatkan dengan transformasi Helmert di Web Mercator (geser, putar, satu skala), sehingga bentuk lembar
+tidak berubah. Transformasi afin hanya dipakai bila lembar punya sedikitnya 6 titik kontrol, selisih uji silang
+(leave-one-out) turun sedikitnya 20%, dan beda skala kedua sumbunya paling banyak 8%. Homografi dan polinomial orde
+lebih tinggi tidak dipakai, karena dengan titik sesedikit ini hasilnya melenceng jauh di luar titik kontrol. Aturannya
+ada di `scripts/georef.py`, dan `scripts/warp_tiles.py` memberi GDAL geotransform yang sudah jadi, bukan titik kontrol.
+Denpasar 1963 dipaksa afin (`"fit": "affine"` di katalog) karena keempat titiknya adalah titik potong grid.
 
-GDAL 3.12 memakai homografi untuk 4 titik atau lebih walaupun diminta orde 1. Lembar yang diikat GEOAI sendiri
-memakai `"method": "polynomial"` agar transformasinya benar-benar afin. Lapisan lama tidak diubah karena sudah lolos
-pemeriksaan visual.
+| Lapisan | Titik | Transformasi | Selisih rata-rata | Terbesar | Uji silang |
+|---|---|---|---|---|---|
+| Jakarta 1682 | 6 | Helmert | 116 m | 155 m | 174 m |
+| Jakarta 1733 | 5 | Helmert | 27 m | 37 m | 49 m |
+| Jakarta 1866 | 19 | Helmert | 19 m | 33 m | 22 m |
+| Jakarta sekitar 1880 | 20 | Helmert | 44 m | 133 m | 49 m |
+| Jakarta 1940 | 9 | afin | 2 m | 4 m | 4 m |
+| Bandung 1946 | 10 | afin | 9 m | 13 m | 13 m |
+| Bandung sekitar 1950 | 18 | afin | 11 m | 21 m | 13 m |
+| Semarang 1909 | 17 | Helmert | 18 m | 36 m | 20 m |
+| Semarang 1914 | 17 | Helmert | 12 m | 22 m | 14 m |
+| Yogyakarta 1903 | 55 | Helmert | 18 m | 67 m | 19 m |
+| Yogyakarta sekitar 1830 | 12 | Helmert | 30 m | 69 m | 38 m |
+| Yogyakarta 1925 | 19 | afin | 8 m | 16 m | 10 m |
+| Yogyakarta 1945 | 17 | afin | 7 m | 15 m | 9 m |
+| Surakarta 1946 | 16 | Helmert | 226 m | 617 m | 252 m |
+| Surakarta sekitar 1884 | 13 | afin | 28 m | 41 m | 37 m |
+| Surabaya sekitar 1905 | 16 | Helmert | 21 m | 31 m | 26 m |
+| Surabaya 1929 | 20 | afin | 34 m | 55 m | 41 m |
+| Surabaya 1943 | 20 | Helmert | 42 m | 80 m | 46 m |
+| Makassar 1903 | 11 | Helmert | 85 m | 176 m | 100 m |
+| Makassar 1814 | 12 | Helmert | 10 m | 18 m | 13 m |
+| Makassar 1916 | 18 | Helmert | 12 m | 36 m | 13 m |
+| Makassar 1938 | 17 | Helmert | 12 m | 29 m | 14 m |
+| Medan 1913 | 18 | Helmert | 8 m | 13 m | 9 m |
+| Medan 1945 | 16 | Helmert | 14 m | 31 m | 16 m |
+| Palembang 1915 | 17 | afin | 14 m | 25 m | 18 m |
+| Palembang sekitar 1820 | 8 | Helmert | 21 m | 32 m | 31 m |
+| Palembang 1945 | 11 | afin | 10 m | 16 m | 14 m |
+| Padang 1894 | 17 | Helmert | 39 m | 78 m | 44 m |
+| Padang 1915 | 14 | afin | 4 m | 9 m | 6 m |
+| Manado 1943 | 20 | Helmert | 1059 m | 2898 m | 1244 m |
+| Manado 1922 | 19 | afin | 5 m | 9 m | 6 m |
+| Ambon 1914 | 12 | Helmert | 170 m | 303 m | 222 m |
+| Ambon 1718 | 11 | Helmert | 39 m | 66 m | 52 m |
+| Ambon 1823 | 8 | Helmert | 35 m | 62 m | 49 m |
+| Ambon 1944 | 14 | afin | 7 m | 12 m | 9 m |
+| Banjarmasin 1916 | 13 | Helmert | 31 m | 59 m | 37 m |
+| Banjarmasin 1893 | 16 | Helmert | 48 m | 82 m | 58 m |
+| Pontianak 1889 | 6 | afin | 3 m | 4 m | 8 m |
+| Pontianak 1887 | 12 | afin | 16 m | 29 m | 22 m |
+| Pontianak 1934 | 11 | afin | 11 m | 23 m | 17 m |
+| Denpasar 1963 | 4 | afin | 23 m | 23 m | 93 m |
+| Denpasar 1923 | 16 | Helmert | 31 m | 56 m | 36 m |
+| Kupang 1912 | 4 | Helmert | 3 m | 3 m | 5 m |
+| Kupang 1926 | 9 | afin | 5 m | 7 m | 7 m |
+
+Selisih rata-rata adalah RMSE titik kontrol terhadap transformasi yang dipakai. Uji silang adalah RMSE bila tiap titik
+dikeluarkan bergiliran lalu diprediksi dari titik lain, jadi lebih jujur untuk lembar yang titiknya sedikit.
+
+Lembar yang selisihnya besar karena petanya sendiri: Manado 1943 berskala 1:200.000 dan disusun dari peta sketsa (grid
+tercetaknya menggeser lembar sekitar 1,5 km, jadi diikat ke pulau dan pantai). Ambon 1914 dan Makassar 1903 adalah peta
+laut dari survei lama yang tidak konsisten di dalam. Surakarta 1946 skematis. Jakarta 1682 dan 1733 serta Ambon 1718
+adalah peta bergambar tanpa skala seragam. Banjarmasin 1916 adalah sketsa: pusat kota cocok 20 sampai 40 m, Mantuil dan
+Banua Anyar bisa meleset 300 sampai 400 m. Palembang sekitar 1820 hanya ditampilkan untuk kawasan keraton. Yogyakarta
+sekitar 1830 menggambar wilayah timur Kali Code terlalu sempit (Pakualaman bergeser sekitar 450 m). Denpasar 1963 dan
+Kupang 1912 diikat ke grid tercetak lalu digeser ke fitur darat; selisihnya terhadap OpenStreetMap sekitar 50 sampai
+150 m dan 30 m. Medan 1913 dan Palembang 1915 adalah gabungan beberapa panel cetak, jadi tiap sambungan bisa bergeser
+10 sampai 20 m. Lembar Kupang 1926 ditempel di kain dalam enam panel, dan celah antarpanel dibuat transparan (`CUTS` di
+`scripts/warp_tiles.py`).
+
+## Tutupan lahan dari peta lama
+
+`scripts/extract_landuse.py <lapisan>` membaca warna cetak datar pada legenda (bangunan batu, bangunan kayu, blok
+pertokoan, tegalan, perairan), menjadikannya poligon, dan membawanya ke koordinat bumi dengan transformasi yang sama
+dengan ubinnya. Hasilnya ada di `data/extract/<lapisan>/` sebagai GeoJSON per kelas dan `summary.json`. Kelas yang
+digambar dengan simbol (kebun kelapa, sawah, rawa) belum dibaca.
 
 ## Lisensi
 

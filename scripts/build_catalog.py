@@ -1,5 +1,5 @@
 """catalog.src.json + data/work/*.meta.json + data/stories.src.json -> public/data/catalog.json"""
-import json, os, time
+import json, os, re, time
 src = json.load(open("data/catalog.src.json")); stories = json.load(open("data/stories.src.json"))
 layers = []
 for L in src["layers"]:
@@ -9,6 +9,14 @@ for L in src["layers"]:
     for k in ("bounds", "minzoom", "maxzoom", "gcp", "fit", "rmse_m", "max_m", "loo_m", "own_gcp", "dates", "scenes"):
         if k in m: L[k] = m[k]
     L.pop("src", None)
+    ex = f"data/extract/{L['id']}/summary.json"
+    if os.path.exists(ex):   # land use read off the sheet (scripts/extract_landuse.py): one GeoJSON for the app, classes for its legend
+        sm = json.load(open(ex)); feats = []
+        for cid in sm["classes"]: feats += json.load(open(f"data/extract/{L['id']}/{cid}.geojson"))["features"]
+        os.makedirs("public/data/extract", exist_ok=True)
+        txt = json.dumps({"type": "FeatureCollection", "features": feats}, separators=(",", ":"))
+        open(f"public/data/extract/{L['id']}.geojson", "w").write(re.sub(r"(\d+\.\d{6})\d+", r"\1", txt))
+        L["landuse"] = [{"id": cid, "label": v["label"].split(" (")[0], "n": v["poligon"], "ha": v["luas_ha"]} for cid, v in sm["classes"].items()]
     if L["kind"] == "allmaps" and not L.get("own_gcp"): L["georef"] = f"https://viewer.allmaps.org/?url=https%3A%2F%2Fannotations.allmaps.org%2Fmaps%2F{L['allmaps']}"
     layers.append(L)
 cities = []
