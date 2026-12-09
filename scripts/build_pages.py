@@ -176,6 +176,8 @@ def city_desc(C):
     return clip("Bandingkan peta kuno " + name_old(C) + " " + join_id(year_label(L) for L in old) + " dengan citra satelit sekarang. " + C["lede"])
 
 tpl = open(os.path.join(PUB, "index.html")).read()
+# app.js and app.css are cached for an hour; the catalogue version in the link makes every build fetch fresh ones
+tpl = re.sub(r'(/assets/app\.(?:css|js))(?:\?v=\d+)?"', lambda m: f'{m.group(1)}?v={cat["version"]}"', tpl)
 def fill(doc, seo, h1, story):
     doc = re.sub(r"<!--seo-->.*?<!--/seo-->", lambda m: seo, doc, flags=re.S)
     doc = re.sub(r"<!--h1-->.*?<!--/h1-->", lambda m: "<!--h1-->" + e(h1) + "<!--/h1-->", doc, flags=re.S)
