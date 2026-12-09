@@ -12,11 +12,11 @@ for L in src["layers"]:
     ex = f"data/extract/{L['id']}/summary.json"
     if os.path.exists(ex):   # land use read off the sheet (scripts/extract_landuse.py): one GeoJSON for the app, classes for its legend
         sm = json.load(open(ex)); feats = []
-        for cid in sm["classes"]: feats += json.load(open(f"data/extract/{L['id']}/{cid}.geojson"))["features"]
+        for cid in sorted(sm["classes"], key=lambda k: "simbol" not in sm["classes"][k]): feats += json.load(open(f"data/extract/{L['id']}/{cid}.geojson"))["features"]
         os.makedirs("public/data/extract", exist_ok=True)
         txt = json.dumps({"type": "FeatureCollection", "features": feats}, separators=(",", ":"))
         open(f"public/data/extract/{L['id']}.geojson", "w").write(re.sub(r"(\d+\.\d{6})\d+", r"\1", txt))
-        L["landuse"] = [{"id": cid, "label": v["label"].split(" (")[0], "n": v["poligon"], "ha": v["luas_ha"]} for cid, v in sm["classes"].items()]
+        L["landuse"] = [{"id": cid, "label": v["label"].split(" (")[0], "n": v["poligon"], "ha": v["luas_ha"], **({"zona": True} if "simbol" in v else {})} for cid, v in sm["classes"].items()]
     if L["kind"] == "allmaps" and not L.get("own_gcp"): L["georef"] = f"https://viewer.allmaps.org/?url=https%3A%2F%2Fannotations.allmaps.org%2Fmaps%2F{L['allmaps']}"
     layers.append(L)
 cities = []

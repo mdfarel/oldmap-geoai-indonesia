@@ -144,7 +144,10 @@ Kupang 1912 diikat ke grid tercetak lalu digeser ke fitur darat; selisihnya terh
 `scripts/extract_landuse.py <lapisan>` membaca warna cetak datar pada legenda (bangunan batu, bangunan kayu, blok
 pertokoan, tegalan, perairan), menjadikannya poligon, dan membawanya ke koordinat bumi dengan transformasi yang sama
 dengan ubinnya. Hasilnya ada di `data/extract/<lapisan>/` sebagai GeoJSON per kelas dan `summary.json`. Kelas yang
-digambar dengan simbol (kebun kelapa, sawah, rawa) belum dibaca.
+digambar dengan simbol dibaca lewat `SYMBOLS`: simbolnya dicari (pohon kelapa dengan pencocokan templat, lahan basah
+sebagai garis putus pendek), lalu kerapatannya dihaluskan menjadi zona. Baru Padang 1915 yang punya zona simbol;
+pindaian Makassar 1916 dan Medan 1913 terlalu kasar (simbol hanya 7 sampai 9 piksel) sehingga hasilnya tidak layak.
+Sawah (arsir halus), rumbia, dan bambu belum dibaca.
 
 ## Lisensi
 

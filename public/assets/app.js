@@ -106,7 +106,8 @@
     m.addLayer({ id: "old", type: "raster", source: "old", paint: { "raster-fade-duration": 150 } }, firstSymbol(m));
   }
   /* land use read off the old sheet itself (scripts/extract_landuse.py), drawn on both maps so it can be held against today */
-  var LU = { bangunan_batu: "#b3261e", bangunan_kayu: "#d99a1c", blok_pertokoan: "#cf6f8c", kampung: "#5f8f3e", tegalan: "#a9b04c", perairan: "#3f7fb5" };
+  var LU = { bangunan_batu: "#b3261e", bangunan_kayu: "#d99a1c", blok_pertokoan: "#cf6f8c", kampung: "#5f8f3e", perairan: "#3f7fb5", kebun_kelapa: "#2f8f7a", lahan_basah: "#7fb2d9" };
+  var LU_ZONE = ["kebun_kelapa", "lahan_basah"];   // read from scattered symbols: a soft zone, not a traced outline
   function luLayer() { var a = S.byId[S.a], b = S.byId[S.b]; return a && a.landuse ? a : b && b.landuse ? b : null; }
   function setLanduse(m) {
     if (!m.__ready) return;
@@ -115,16 +116,17 @@
     var L = luLayer(); if (!S.landuse || !L) return;
     var col = ["match", ["get", "kelas"]]; Object.keys(LU).forEach(function (k) { col.push(k, LU[k]); }); col.push("#888888");
     m.addSource("lu", { type: "geojson", data: "/data/extract/" + L.id + ".geojson?v=" + S.cat.version });
-    m.addLayer({ id: "lu-fill", type: "fill", source: "lu", paint: { "fill-color": col, "fill-opacity": 0.72 } }, firstSymbol(m));
-    m.addLayer({ id: "lu-line", type: "line", source: "lu", paint: { "line-color": col, "line-width": 1 } }, firstSymbol(m));
+    m.addLayer({ id: "lu-fill", type: "fill", source: "lu", paint: { "fill-color": col, "fill-opacity": ["case", ["in", ["get", "kelas"], ["literal", LU_ZONE]], 0.4, 0.72] } }, firstSymbol(m));
+    m.addLayer({ id: "lu-line", type: "line", source: "lu", paint: { "line-color": col, "line-width": 1 }, filter: ["!", ["in", ["get", "kelas"], ["literal", LU_ZONE]]] }, firstSymbol(m));
   }
   function refreshLanduse() {
     var L = luLayer(), btn = $("#landuse"), box = $("#luLegend"), nf = function (v, d) { return v.toLocaleString("id-ID", { maximumFractionDigits: d }); };
     btn.hidden = !L; btn.setAttribute("aria-pressed", !!(S.landuse && L));
     box.hidden = !(S.landuse && L);
     if (!box.hidden) box.innerHTML = "<h4>Tutupan lahan " + esc(yearLabel(L)) + "</h4><ul>" + L.landuse.map(function (c) {
-      return '<li><i style="background:' + LU[c.id] + '"></i>' + esc(c.label) + "<span>" + nf(c.n, 0) + " poligon, " + nf(c.ha, 1) + " ha</span></li>"; }).join("") +
-      "</ul><p>Dibaca otomatis dari warna cetak peta " + esc(L.short) + " " + L.year + " dan belum diperiksa satu per satu.</p>";
+      return '<li><i style="background:' + LU[c.id] + '"></i>' + esc(c.label) + "<span>" + (c.zona ? "sekitar " + nf(c.ha, 0) : nf(c.n, 0) + " poligon, " + nf(c.ha, 1)) + " ha</span></li>"; }).join("") +
+      "</ul><p>Dibaca otomatis dari warna cetak" + (L.landuse.some(function (c) { return c.zona; }) ? " dan simbol" : "") + " peta " + esc(L.short) + " " + L.year + " dan belum diperiksa satu per satu." +
+      (L.landuse.some(function (c) { return c.zona; }) ? " Zona simbol adalah perkiraan sebaran, dengan tepi yang bisa meleset sekitar 40 m." : "") + "</p>";
     [mapA, mapB].forEach(function (m) { if (m) setLanduse(m); });
   }
   function setOverlay(m) {
