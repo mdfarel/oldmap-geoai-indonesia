@@ -1,94 +1,192 @@
 {
  "file": "data/iiif/pdg-1894.jpg, from scripts/fetch_commons.py (Wikimedia Commons, Admiralty Chart 212, original size)",
- "note": "Coast, islands and headlands matched to OpenStreetMap. Emmahaven wharves left out: Teluk Bayur port was rebuilt. Title circle and scale bar cut.",
- "method": "polynomial",
+ "note": "Rocky headlands, islands, the Emmahaven breakwater head, the Karsik pier and the Bukit Lampu lighthouse matched to Esri World Imagery. The other Emmahaven wharves are left out (Teluk Bayur port was rebuilt), as are river mouths and beaches, which have moved. Pasir Gadang is a sand cay and is tied at its centre. Title circle and scale bar cut. Residuals of 10 to 80 m are drawing error of the chart: Bukit Tampat is drawn larger than it is and the Emmahaven block sits about 50 m north of the rest.",
  "gcp": [
   {
-   "name": "apenberg light, NE tip of Gunung Padang",
+   "name": "Apenberg (Gunung Padang), north tip with the light",
    "px": [
-    2565,
-    975
+    2582,
+    979
    ],
    "lonlat": [
-    100.3509,
-    -0.9645
+    100.3501,
+    -0.9634
+   ]
+  },
+  {
+   "name": "Whale Rock (Batu Mandi)",
+   "px": [
+    2100,
+    1125
+   ],
+   "lonlat": [
+    100.3465,
+    -0.96462
+   ]
+  },
+  {
+   "name": "Apenberg, southwest tip",
+   "px": [
+    2247,
+    1644
+   ],
+   "lonlat": [
+    100.3476,
+    -0.9688
    ]
   },
   {
    "name": "Pulau Pisang Gadang, north tip",
    "px": [
-    1040,
-    4118
+    1065,
+    4200
    ],
    "lonlat": [
-    100.338,
-    -0.99007
+    100.3379,
+    -0.99005
    ]
   },
   {
-   "name": "Pisang Ketek, west tip",
+   "name": "Pulau Pisang Gadang, south tip",
    "px": [
-    2700,
-    4450
+    985,
+    4975
    ],
    "lonlat": [
-    100.35227,
-    -0.9919
+    100.33775,
+    -0.99635
+   ]
+  },
+  {
+   "name": "Pisang Ketek, southwest rocky tip",
+   "px": [
+    2783,
+    4455
+   ],
+   "lonlat": [
+    100.35215,
+    -0.99187
    ]
   },
   {
    "name": "Pisang Ketek, northeast tip",
    "px": [
     3125,
-    4175
+    4195
    ],
    "lonlat": [
-    100.35473,
-    -0.99007
+    100.3546,
+    -0.9899
    ]
   },
   {
-   "name": "Jungut Batu Pati point",
+   "name": "Jungut Batu Pati point, south tip",
    "px": [
-    4343,
-    6105
+    4345,
+    6115
    ],
    "lonlat": [
-    100.36477,
-    -1.0056
+    100.36475,
+    -1.00565
    ]
   },
   {
-   "name": "Pasir Gadang islet",
+   "name": "Jungut Batu Pati headland, west point",
    "px": [
-    4115,
-    7737
+    4131,
+    5596
    ],
    "lonlat": [
-    100.36293,
-    -1.01907
+    100.3631,
+    -1.0012
    ]
   },
   {
-   "name": "Bukit Tampat, west tip",
+   "name": "Emmahaven breakwater head",
    "px": [
-    6927,
-    6258
+    5815,
+    5900
    ],
    "lonlat": [
-    100.38573,
-    -1.00733
+    100.37665,
+    -1.00418
    ]
   },
   {
-   "name": "Baramas river mouth",
+   "name": "Karsik pier, southwest end",
    "px": [
-    7624,
-    6547
+    5640,
+    5490
    ],
    "lonlat": [
-    100.39117,
-    -1.00883
+    100.3753,
+    -1.001
+   ]
+  },
+  {
+   "name": "Karsik pier, northeast end",
+   "px": [
+    5842,
+    5303
+   ],
+   "lonlat": [
+    100.3769,
+    -0.9994
+   ]
+  },
+  {
+   "name": "Bukit Tampat, west point",
+   "px": [
+    6925,
+    6270
+   ],
+   "lonlat": [
+    100.38565,
+    -1.0072
+   ]
+  },
+  {
+   "name": "Bukit Tampat, south point",
+   "px": [
+    7137,
+    6580
+   ],
+   "lonlat": [
+    100.3869,
+    -1.00897
+   ]
+  },
+  {
+   "name": "Pasir Gadang islet (Kasiak Gadang), centre",
+   "px": [
+    4131,
+    7746
+   ],
+   "lonlat": [
+    100.363,
+    -1.019
+   ]
+  },
+  {
+   "name": "Batu si Kabau point",
+   "px": [
+    5900,
+    10182
+   ],
+   "lonlat": [
+    100.37757,
+    -1.0385
+   ]
+  },
+  {
+   "name": "Bukit Lampu lighthouse",
+   "px": [
+    6253,
+    10431
+   ],
+   "lonlat": [
+    100.38043,
+    -1.04058
    ]
   }
  ],

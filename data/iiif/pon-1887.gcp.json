@@ -1,23 +1,22 @@
 {
  "file": "data/iiif/pon-1887.jpg, Leiden University Libraries IIIF (hdl 1887.1/item:56103, KITLV 911 21 West-Borneo blad 2), downsampled to 9632 x 7895 (0.9344 of full size)",
- "note": "Tied to six street junctions of the old town that still exist (the roads that became Palmenlaan, Landraadweg, Heerenstraat and Parit Besar-weg on the 1934 plan, now Jl. Merdeka, Urip, Zainuddin and Diponegoro), the square enclosure of the royal tombs at Batu Layang, and the Ambawang mouth on the Landak. Affine fit at about 1.79 x 1.83 m/px, rotation 0.9 deg (the scan itself is turned about 0.3 deg). River banks and the confluence point are not used: banks have moved and the OSM centreline junction is not a fixed point. Checks: the Kapuas, Landak, Ambawang and the Sungai Jawi canal along the Kakap road follow the modern lines within about 50-100 m; the Mandor road matches Jl. Sei Selamat Darat within about 20 m up to km 37, and north of km 36 the old road bends NNW away from the modern straight road (about 220 m apart at km 35). Batu Layang and the Ambawang mouth are single far points, so the west and east ends rest on one control each. Only the map face inside the graticule band is kept; the graticule minutes and the KITLV label lie outside it.",
- "method": "polynomial",
+ "note": "Tied to 12 points: six street junctions of the old town that still exist (the roads that became Palmenlaan, Landraadweg, Heerenstraat and Parit Besar-weg on the 1934 plan, now Jl. Merdeka, Urip, Zainuddin and Diponegoro; four of them re-measured on enlarged crops), the riverside road over the Sungai Jawi canal at its mouth, the crossing of the road south (Jl. Gajah Mada) over the Parit Tokaya canal, the Sultan's palace (Keraton Kadriah), the bend of the Mandor road and its canal at km 39.7 north of Siantan, the square enclosure of the royal tombs at Batu Layang, and the Ambawang mouth on the Landak. Affine fit (accepted by the build rule: 12 points, scale ratio 1.02), 1 px = 1.81 m, RMSE 15.8 m, maximum 29.2 m, leave-one-out 22.1 m, i.e. about 0.8 mm at 1:20,000. The largest residuals (20 to 30 m) are among the town junctions themselves, where the sheet draws the roads wider than scale. River banks are not used. Checks after the warp: the Sungai Jawi road and canal follow the modern canal within about 15 m to the sheet edge, the Mandor road lies on the modern road north to about km 37 and then bends NNW away from the modern straight road, and the creeks Nipah Kuning, Sero and Beliung fall on the canals that replaced them. The northern half and the south-west and south-east corners of the sheet are swamp with no fixed feature, so they carry no control point; Batu Layang and the Ambawang mouth are single far points in the west and east, and the Ambawang mouth is a river confluence, the weakest point of the set. Only the map face inside the graticule band is kept; the graticule minutes and the KITLV label lie outside it.",
  "gcp": [
   {
    "name": "G1 road west of the town (later Palmenlaan) x Soengai djawi road = Jl. Merdeka x Jl. Haji Rais A. Rachman",
    "px": [
-    3855,
-    4455
+    3850,
+    4460
    ],
    "lonlat": [
-    109.329038,
-    -0.018655
+    109.32905,
+    -0.01877
    ]
   },
   {
    "name": "G2 same road, bend = Jl. Merdeka x Merdeka Barat",
    "px": [
-    3868,
+    3876,
     4795
    ],
    "lonlat": [
@@ -28,8 +27,8 @@
   {
    "name": "G3 same road x road to the fort (later Landraadweg) = roundabout, Jl. Merdeka x Jl. Urip",
    "px": [
-    3990,
-    4905
+    4000,
+    4901
    ],
    "lonlat": [
     109.331648,
@@ -61,12 +60,12 @@
   {
    "name": "GM N-S road x Parit Besar road = Jl. Pattimura/Gajah Mada x Diponegoro",
    "px": [
-    4478,
-    5100
+    4485,
+    5102
    ],
    "lonlat": [
-    109.339061,
-    -0.029493
+    109.33914,
+    -0.02952
    ]
   },
   {
@@ -89,6 +88,50 @@
    "lonlat": [
     109.385033,
     -0.024762
+   ]
+  },
+  {
+   "name": "TK road south (Gajah Mada) x Parit Tokaya canal",
+   "px": [
+    4781,
+    5744
+   ],
+   "lonlat": [
+    109.34419,
+    -0.03976
+   ]
+  },
+  {
+   "name": "MB Mandor road, bend at km 39.7 = bend of the canal and road north of Siantan",
+   "px": [
+    4186,
+    3452
+   ],
+   "lonlat": [
+    109.3343,
+    -0.00238
+   ]
+  },
+  {
+   "name": "SJ riverside road x Sungai Jawi canal at its mouth = Jl. Kom. Yos Sudarso x canal",
+   "px": [
+    4083,
+    4382
+   ],
+   "lonlat": [
+    109.33273,
+    -0.01749
+   ]
+  },
+  {
+   "name": "KR Sultan's palace (S) = Keraton Kadriah yard",
+   "px": [
+    5127,
+    5067
+   ],
+   "lonlat": [
+    109.34952,
+    -0.02862
    ]
   }
  ],

@@ -1,83 +1,225 @@
 {
  "file": "data/iiif/sby-1929.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px, BnF btv1b531728814)",
- "note": "Matched to OpenStreetMap: Kalimas bends and bridges, Gubeng station, Ampel mosque, Jagir sluice.",
- "method": "polynomial",
+ "note": "20 control points matched to OpenStreetMap (road junctions, bridges, rail crossings; no shorelines). Affine fit, RMSE 34 m, max 55 m, leave-one-out 41 m. Schematic city plan with widened streets and rivers, so the remaining error is in the drawing itself.",
  "gcp": [
-  {
-   "name": "wonokromo sluice",
-   "px": [
-    2290,
-    5915
-   ],
-   "lonlat": [
-    112.7399,
-    -7.2998
-   ]
-  },
-  {
-   "name": "petekan bridge (citadelweg)",
-   "px": [
-    2283,
-    1950
-   ],
-   "lonlat": [
-    112.7382,
-    -7.2223
-   ]
-  },
   {
    "name": "jembatan merah",
    "px": [
-    2270,
-    2640
+    2265.9,
+    2639.5
    ],
    "lonlat": [
-    112.73814,
-    -7.23521
+    112.73838,
+    -7.23672
    ]
   },
   {
-   "name": "kalimas east bend semut",
+   "name": "praban x gemblongan x tunjungan",
    "px": [
-    2440,
-    3040
+    2182.8,
+    3627.5
    ],
    "lonlat": [
-    112.74276,
-    -7.24468
+    112.737005,
+    -7.25577
    ]
   },
   {
-   "name": "kalimas west bend alon-alon contong",
+   "name": "wonokromo road bridge",
    "px": [
-    2215,
-    3440
+    2144.1,
+    5883.0
    ],
    "lonlat": [
-    112.73724,
-    -7.25356
+    112.737444,
+    -7.29968
    ]
   },
   {
-   "name": "gubeng station",
+   "name": "rail bridge over jagir canal",
    "px": [
-    2985,
-    4150
+    2288.9,
+    5933.2
    ],
    "lonlat": [
-    112.752,
-    -7.2652
+    112.740204,
+    -7.30078
    ]
   },
   {
-   "name": "masjid ampel",
+   "name": "blauran x kedungdoro x embong malang",
    "px": [
-    2517,
-    2300
+    2004.6,
+    3751.8
    ],
    "lonlat": [
-    112.7428,
-    -7.23
+    112.73322,
+    -7.25843
+   ]
+  },
+  {
+   "name": "gubeng bridge (jl. pemuda over kalimas)",
+   "px": [
+    2887.8,
+    4176.3
+   ],
+   "lonlat": [
+    112.750544,
+    -7.266176
+   ]
+  },
+  {
+   "name": "simpang junction (pemuda x panglima sudirman)",
+   "px": [
+    2613.2,
+    4073.6
+   ],
+   "lonlat": [
+    112.745608,
+    -7.26437
+   ]
+  },
+  {
+   "name": "kembang jepun-kapasan bridge (kali pegirian)",
+   "px": [
+    2620.8,
+    2719.7
+   ],
+   "lonlat": [
+    112.744852,
+    -7.2384
+   ]
+  },
+  {
+   "name": "raya darmo x dr. soetomo (anita boulevard)",
+   "px": [
+    2340.7,
+    4933.1
+   ],
+   "lonlat": [
+    112.740514,
+    -7.281522
+   ]
+  },
+  {
+   "name": "rail x jl. pahlawan",
+   "px": [
+    2266.4,
+    3065.7
+   ],
+   "lonlat": [
+    112.738412,
+    -7.24511
+   ]
+  },
+  {
+   "name": "rail x jl. ambengan",
+   "px": [
+    3037.2,
+    3624.9
+   ],
+   "lonlat": [
+    112.752762,
+    -7.25604
+   ]
+  },
+  {
+   "name": "endehkade quay corner (tanjung perak)",
+   "px": [
+    1877.0,
+    1117.6
+   ],
+   "lonlat": [
+    112.729886,
+    -7.207158
+   ]
+  },
+  {
+   "name": "raya arjuno x kedungdoro",
+   "px": [
+    1667.1,
+    3845.7
+   ],
+   "lonlat": [
+    112.727092,
+    -7.25985
+   ]
+  },
+  {
+   "name": "raya darmo x raya diponegoro (darmoplein)",
+   "px": [
+    2247.1,
+    5689.7
+   ],
+   "lonlat": [
+    112.73919,
+    -7.296187
+   ]
+  },
+  {
+   "name": "pasar kembang junction (arjuno x kedungdoro)",
+   "px": [
+    1743.9,
+    4283.2
+   ],
+   "lonlat": [
+    112.72898,
+    -7.268826
+   ]
+  },
+  {
+   "name": "ambengan bridge (genteng kali)",
+   "px": [
+    2505.9,
+    3620.7
+   ],
+   "lonlat": [
+    112.74332,
+    -7.255691
+   ]
+  },
+  {
+   "name": "ngemplak bridge (genteng besar)",
+   "px": [
+    2501.5,
+    3822.6
+   ],
+   "lonlat": [
+    112.743086,
+    -7.259474
+   ]
+  },
+  {
+   "name": "rail x jl. kenjeran",
+   "px": [
+    3276.4,
+    2895.5
+   ],
+   "lonlat": [
+    112.757048,
+    -7.241964
+   ]
+  },
+  {
+   "name": "petekan bridge",
+   "px": [
+    2254.7,
+    1907.6
+   ],
+   "lonlat": [
+    112.73803,
+    -7.2224
+   ]
+  },
+  {
+   "name": "pegirian bridge (pasar pegirian)",
+   "px": [
+    2679.1,
+    2100.2
+   ],
+   "lonlat": [
+    112.746108,
+    -7.22639
    ]
   }
  ],

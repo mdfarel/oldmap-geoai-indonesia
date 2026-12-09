@@ -1,72 +1,225 @@
 {
  "file": "data/iiif/sby-1943.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px of File:Java Soerabaja.jpg)",
- "note": "Matched to OpenStreetMap: Kalimas bends, bridges, stations, Jagir sluice.",
- "method": "polynomial",
+ "note": "20 control points matched to OpenStreetMap (road junctions, bridges, rail crossings; no shorelines). Helmert fit, RMSE 42 m, max 80 m, leave-one-out 46 m; the town plan underneath has local shifts of up to 70-80 m.",
  "gcp": [
-  {
-   "name": "wonokromo sluice (kalimas-jagir split)",
-   "px": [
-    1610,
-    5015
-   ],
-   "lonlat": [
-    112.7399,
-    -7.2998
-   ]
-  },
-  {
-   "name": "petekan (ferwerda) drawbridge",
-   "px": [
-    1560,
-    1640
-   ],
-   "lonlat": [
-    112.7382,
-    -7.2223
-   ]
-  },
   {
    "name": "jembatan merah",
    "px": [
-    1620,
-    2205
+    1593.3,
+    2236.5
    ],
    "lonlat": [
-    112.73814,
-    -7.23521
+    112.73838,
+    -7.23672
    ]
   },
   {
-   "name": "kalimas west bend alon-alon contong",
+   "name": "praban x gemblongan x tunjungan",
    "px": [
-    1585,
-    2900
+    1557.7,
+    3079.5
    ],
    "lonlat": [
-    112.73724,
-    -7.25356
+    112.737005,
+    -7.25577
    ]
   },
   {
-   "name": "kalimas east bend semut",
+   "name": "blauran x kedungdoro x embong malang",
    "px": [
-    1810,
-    2570
+    1398.3,
+    3174.4
    ],
    "lonlat": [
-    112.74276,
-    -7.24468
+    112.73322,
+    -7.25843
    ]
   },
   {
-   "name": "gubeng station",
+   "name": "wonokromo road bridge",
    "px": [
-    2160,
-    3520
+    1525.4,
+    5001.8
    ],
    "lonlat": [
-    112.752,
-    -7.2652
+    112.737444,
+    -7.29968
+   ]
+  },
+  {
+   "name": "rail bridge over jagir canal",
+   "px": [
+    1663.1,
+    5033.0
+   ],
+   "lonlat": [
+    112.740204,
+    -7.30078
+   ]
+  },
+  {
+   "name": "petekan (ferwerda) bridge",
+   "px": [
+    1578.1,
+    1622.0
+   ],
+   "lonlat": [
+    112.73803,
+    -7.2224
+   ]
+  },
+  {
+   "name": "gubeng bridge (jl. pemuda over kalimas)",
+   "px": [
+    2088.1,
+    3515.6
+   ],
+   "lonlat": [
+    112.750544,
+    -7.266176
+   ]
+  },
+  {
+   "name": "kembang jepun-kapasan bridge (kali pegirian)",
+   "px": [
+    1868.5,
+    2302.6
+   ],
+   "lonlat": [
+    112.744852,
+    -7.2384
+   ]
+  },
+  {
+   "name": "rail x jl. ambengan",
+   "px": [
+    2214.0,
+    3086.9
+   ],
+   "lonlat": [
+    112.752762,
+    -7.25604
+   ]
+  },
+  {
+   "name": "rail x jl. pahlawan",
+   "px": [
+    1601.3,
+    2585.5
+   ],
+   "lonlat": [
+    112.738412,
+    -7.24511
+   ]
+  },
+  {
+   "name": "endehkade quay corner (tanjung perak)",
+   "px": [
+    1245.8,
+    937.0
+   ],
+   "lonlat": [
+    112.729886,
+    -7.207158
+   ]
+  },
+  {
+   "name": "pasar kembang junction (arjuno x kedungdoro)",
+   "px": [
+    1199.5,
+    3629.3
+   ],
+   "lonlat": [
+    112.72898,
+    -7.268826
+   ]
+  },
+  {
+   "name": "raya darmo x raya diponegoro (darmoplein)",
+   "px": [
+    1616.6,
+    4844.8
+   ],
+   "lonlat": [
+    112.73919,
+    -7.296187
+   ]
+  },
+  {
+   "name": "simpang junction (pemuda x panglima sudirman)",
+   "px": [
+    1898.2,
+    3442.6
+   ],
+   "lonlat": [
+    112.745608,
+    -7.26437
+   ]
+  },
+  {
+   "name": "ngemplak bridge (genteng besar)",
+   "px": [
+    1796.6,
+    3220.6
+   ],
+   "lonlat": [
+    112.743086,
+    -7.259474
+   ]
+  },
+  {
+   "name": "rail x jl. kenjeran",
+   "px": [
+    2408.7,
+    2452.0
+   ],
+   "lonlat": [
+    112.757048,
+    -7.241964
+   ]
+  },
+  {
+   "name": "raya darmo x dr. soetomo",
+   "px": [
+    1675.5,
+    4203.5
+   ],
+   "lonlat": [
+    112.740514,
+    -7.281522
+   ]
+  },
+  {
+   "name": "rail x jl. gresik (level crossing)",
+   "px": [
+    1172.6,
+    2071.7
+   ],
+   "lonlat": [
+    112.728712,
+    -7.23284
+   ]
+  },
+  {
+   "name": "rail x jl. ngagel (upa jiwa)",
+   "px": [
+    1948.9,
+    4614.5
+   ],
+   "lonlat": [
+    112.747272,
+    -7.291092
+   ]
+  },
+  {
+   "name": "raya diponegoro x yos dipuro (reaalstraat)",
+   "px": [
+    1259.8,
+    4120.5
+   ],
+   "lonlat": [
+    112.730936,
+    -7.280123
    ]
   }
  ],

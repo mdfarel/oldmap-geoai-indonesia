@@ -1,50 +1,192 @@
 {
  "file": "data/iiif/plb-1915.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px, BnF btv1b53260420z)",
- "note": "Matched to Sentinel-2 2025-2026 and OpenStreetMap: Masjid Agung, Benteng Kuto Besak, Tengkuruk canal mouth (now the north end of Jembatan Ampera), Ogan-Musi confluence at Kertapati.",
- "method": "polynomial",
+ "note": "Tied to OpenStreetMap at 17 points spread over the five map sheets: 15 road junctions, bends and the east corner of Benteng Kuto Besak, plus two line controls (the straight road towards Plaju and the railway main line south of Kertapati) that fix the cross-track direction only. Affine fit, RMSE about 14 m, largest residual about 25 m. The scan is an assembly of six separately printed sheets with visible joins, so residuals shift by 10-20 m from sheet to sheet; no control exists in the rural north-west quarter, the far east (now the Pusri plant) and the far south-west.",
  "gcp": [
   {
-   "name": "masjid agoeng",
+   "name": "Jl. Jend. Sudirman x Jl. Mayor Ruslan (weg naar Pageralam)",
    "px": [
-    2026,
-    832
+    1773,
+    332
    ],
    "lonlat": [
-    104.7594,
-    -2.988
+    104.75376,
+    -2.97534
    ]
   },
   {
-   "name": "kraton (benteng kuto besak) centre",
+   "name": "Jl. Sultan M. Mansyur, bend east of Bukit Lama",
    "px": [
-    1998,
-    966
+    843,
+    1421
    ],
    "lonlat": [
-    104.7587,
-    -2.991
+    104.73065,
+    -3.0029
    ]
   },
   {
-   "name": "s. tengkoeroek mouth (ampera north end)",
+   "name": "Jl. Sultan M. Mansyur x Jl. AKBP Agustjik",
    "px": [
-    2130,
-    945
+    1362,
+    1378
    ],
    "lonlat": [
-    104.7626,
-    -2.9902
+    104.74362,
+    -3.00182
    ]
   },
   {
-   "name": "kertapati point (ogan-musi confluence)",
+   "name": "Jl. Dr. M. Isa, north junction (8 Ilir)",
    "px": [
-    1617,
-    1910
+    2421,
+    192
    ],
    "lonlat": [
-    104.7509,
-    -3.0152
+    104.76985,
+    -2.9717
+   ]
+  },
+  {
+   "name": "Jl. Dr. M. Isa x Jl. Slamet Riyadi (10 Ilir)",
+   "px": [
+    2477,
+    555
+   ],
+   "lonlat": [
+    104.77142,
+    -2.98077
+   ]
+  },
+  {
+   "name": "Jl. Srijaya Negara x Jl. Padang Selasa",
+   "px": [
+    1030,
+    889
+   ],
+   "lonlat": [
+    104.73522,
+    -2.98957
+   ]
+  },
+  {
+   "name": "Road bend west of Bukit Siguntang",
+   "px": [
+    660,
+    1119
+   ],
+   "lonlat": [
+    104.72607,
+    -2.99532
+   ]
+  },
+  {
+   "name": "Jl. H. Faqih Usman dog-leg, 1 Ulu",
+   "px": [
+    1669.5,
+    1747
+   ],
+   "lonlat": [
+    104.75128,
+    -3.0108
+   ]
+  },
+  {
+   "name": "Jl. Sultan Agung x Jl. Ratu Sianum (1 Ilir, road to Sabokingking)",
+   "px": [
+    3128,
+    567
+   ],
+   "lonlat": [
+    104.7874,
+    -2.98062
+   ]
+  },
+  {
+   "name": "Y-junction south-west of Sabokingking",
+   "px": [
+    3271,
+    306
+   ],
+   "lonlat": [
+    104.79084,
+    -2.97406
+   ]
+  },
+  {
+   "name": "Jl. KH Azhari, start of straight stretch (16 Ulu)",
+   "px": [
+    3056,
+    778
+   ],
+   "lonlat": [
+    104.78562,
+    -2.98626
+   ]
+  },
+  {
+   "name": "Benteng Kuto Besak (Kraton), east corner",
+   "px": [
+    2054,
+    974
+   ],
+   "lonlat": [
+    104.76072,
+    -2.99142
+   ]
+  },
+  {
+   "name": "Jl. Segaran x lane from the west (17 Ilir)",
+   "px": [
+    2150,
+    741
+   ],
+   "lonlat": [
+    104.76325,
+    -2.98549
+   ]
+  },
+  {
+   "name": "Jl. Pangeran Sidoing Lautan x Jl. Ki Gede Ing Suro (28 Ilir)",
+   "px": [
+    1817,
+    1106
+   ],
+   "lonlat": [
+    104.75484,
+    -2.99484
+   ]
+  },
+  {
+   "name": "Jl. Kironggo Wirosentiko x Jl. Pangeran Sidoing Lautan (29 Ilir)",
+   "px": [
+    1645,
+    1275
+   ],
+   "lonlat": [
+    104.75067,
+    -2.99911
+   ]
+  },
+  {
+   "name": "Jl. KH Azhari, straight stretch towards Plaju (line feature: cross-track control only)",
+   "px": [
+    3300,
+    911.5
+   ],
+   "lonlat": [
+    104.79162,
+    -2.98955
+   ]
+  },
+  {
+   "name": "Railway main line south of Kertapati yard (line feature: cross-track control only)",
+   "px": [
+    1380.5,
+    2400
+   ],
+   "lonlat": [
+    104.74398,
+    -3.02722
    ]
   }
  ],

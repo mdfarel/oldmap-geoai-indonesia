@@ -1,0 +1,33 @@
+{
+ "layer": "pdg-1915",
+ "fit": "affine",
+ "rmse_m": 4.2,
+ "m_per_px": 0.59,
+ "classes": {
+  "bangunan_batu": {
+   "label": "Bangunan batu (Steenen huizen)",
+   "poligon": 321,
+   "luas_ha": 12.2
+  },
+  "bangunan_kayu": {
+   "label": "Bangunan kayu dan bambu (Houten- en bamboe huizen)",
+   "poligon": 2425,
+   "luas_ha": 20.12
+  },
+  "blok_pertokoan": {
+   "label": "Blok bangunan batu rapat (Kampung Cina, pasar)",
+   "poligon": 60,
+   "luas_ha": 11.89
+  },
+  "tegalan": {
+   "label": "Tegalan",
+   "poligon": 8,
+   "luas_ha": 4.94
+  },
+  "perairan": {
+   "label": "Laut, sungai, kanal (isian biru)",
+   "poligon": 22,
+   "luas_ha": 20.32
+  }
+ }
+}

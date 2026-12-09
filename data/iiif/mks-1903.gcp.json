@@ -1,49 +1,126 @@
 {
  "file": "data/iiif/mks-1903.jpg, from scripts/fetch_commons.py (Wikimedia Commons, Admiralty Chart 2662)",
- "note": "Islands and Fort Rotterdam matched to Sentinel-2 2025-2026. Lae Lae Kecil left out: the island has eroded away.",
+ "note": "Fort Rotterdam (centre of the bastions, OpenStreetMap outline), islands and reef flats over the whole sheet matched to Esri World Imagery and Sentinel-2. Cays are sand and have moved since the 1844 survey, so each island is tied at its centre; reefs are tied at their centre or a tip. Lae Lae Kecil left out: the island has eroded away. The town plan is schematic and the coast, piers and river mouths have been rebuilt, so they give no points. Residuals of 50 to 170 m are survey error of the chart (Samalona sits about 160 m off), not scan distortion.",
  "gcp": [
   {
-   "name": "fort-rotterdam",
+   "name": "Fort Rotterdam, centre of the four corner bastions",
    "px": [
-    9552,
-    3452
+    9549,
+    3458
    ],
    "lonlat": [
-    119.405,
-    -5.1339
+    119.40574,
+    -5.13395
    ]
   },
   {
-   "name": "lae-lae",
+   "name": "Lae-Lae island, centre",
    "px": [
     8767,
-    3747
+    3745
    ],
    "lonlat": [
-    119.39225,
-    -5.13738
+    119.3922,
+    -5.1373
    ]
   },
   {
-   "name": "kayangan (gosong boni)",
+   "name": "Kayangan island (Gosong Boni), centre",
    "px": [
-    9230,
-    2240
+    9232,
+    2242
    ],
    "lonlat": [
-    119.40083,
-    -5.11393
+    119.40075,
+    -5.11395
    ]
   },
   {
-   "name": "samalona",
+   "name": "Samalona island, centre",
    "px": [
     5650,
-    2875
+    2876
    ],
    "lonlat": [
-    119.3425,
-    -5.1242
+    119.34335,
+    -5.1253
+   ]
+  },
+  {
+   "name": "Gusung Trabanusu reef, south tip",
+   "px": [
+    9414,
+    1477
+   ],
+   "lonlat": [
+    119.4035,
+    -5.1013
+   ]
+  },
+  {
+   "name": "Gosong Panjoa sand cay",
+   "px": [
+    9507,
+    1757
+   ],
+   "lonlat": [
+    119.4039,
+    -5.1058
+   ]
+  },
+  {
+   "name": "Kodingareng Keke reef flat, centre",
+   "px": [
+    2215,
+    1785
+   ],
+   "lonlat": [
+    119.2866,
+    -5.1061
+   ]
+  },
+  {
+   "name": "Barrang Caddi island (Barang Keke), centre",
+   "px": [
+    4335,
+    260
+   ],
+   "lonlat": [
+    119.3206,
+    -5.0812
+   ]
+  },
+  {
+   "name": "Kodingareng Lompo island (Great Deer I.), centre",
+   "px": [
+    828,
+    4340
+   ],
+   "lonlat": [
+    119.265,
+    -5.1477
+   ]
+  },
+  {
+   "name": "Kapo Dasang reef, south tip",
+   "px": [
+    640,
+    1486
+   ],
+   "lonlat": [
+    119.2613,
+    -5.1015
+   ]
+  },
+  {
+   "name": "Kodingareng Lompo reef, south tip",
+   "px": [
+    483,
+    5336
+   ],
+   "lonlat": [
+    119.2595,
+    -5.1635
    ]
   }
  ],
@@ -104,6 +181,5 @@
     7560
    ]
   ]
- ],
- "method": "polynomial"
+ ]
 }

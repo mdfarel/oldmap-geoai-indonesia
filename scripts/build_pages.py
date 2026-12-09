@@ -35,7 +35,7 @@ def clip(s, n=158):
     s = " ".join(s.split()); return s if len(s) <= n else s[: s.rfind(" ", 0, n - 1)].rstrip(",.;") + "."
 
 # ---------- FAQ: shown under every city by the app, and as FAQPage JSON-LD on the home page ----------
-measured = sorted(round(L["rmse_m"]) for L in old_maps if L["gcp"] > 3)
+measured = sorted(round(L["rmse_m"]) for L in old_maps)
 holders = sorted({re.sub(r" \(.*\)$", "", L["holder"]) for L in old_maps})
 city_list = ", ".join(name_old(C) for C in cities[:-1]) + ", dan " + name_old(cities[-1])
 FAQ = [
@@ -64,8 +64,7 @@ json.dump(cat, open(os.path.join(PUB, "data", "catalog.json"), "w"), ensure_asci
 # ---------- story markup, same classes as renderCity() ----------
 def accuracy(L):
     if sat(L): return ""
-    who = "Diikat GEOAI" if L["kind"] == "local" else "Titik kontrol dari Allmaps"
-    if L["gcp"] <= 3: return who + ", " + str(L["gcp"]) + " titik. Dengan 3 titik, selisihnya tidak dapat dihitung, jadi anggap letaknya perkiraan."
+    who = "Diikat GEOAI" if L["kind"] == "local" or L.get("own_gcp") else "Titik kontrol dari Allmaps"
     return who + ", " + str(L["gcp"]) + " titik, selisih rata-rata " + str(round(L["rmse_m"])) + " m (terbesar " + str(round(L["max_m"])) + " m)."
 def sources_html(C):
     out = []
@@ -81,7 +80,7 @@ def sources_html(C):
 METHOD = ('<section class="block"><h3>Cara peta ini disusun</h3>'
           "<p>Peta lama diambil dari koleksi digital perpustakaan dan arsip melalui IIIF, dan kami hanya memakai yang berstatus domain publik. "
           "Titik kontrolnya berasal dari anotasi georeferensi di Allmaps. Peta yang belum dianotasi di sana, seperti Cronenberg 1866 dan peta laut Admiralty, kami ikat sendiri. "
-          "Setiap peta ditransformasi secara afin (polinomial orde 1), jadi bagian yang jauh dari titik kontrol bisa sedikit bergeser.</p>"
+          "Setiap peta ditempatkan dengan transformasi Helmert: digeser, diputar, dan diskalakan seragam, sehingga bentuk lembar aslinya tidak ikut tertarik. Transformasi afin hanya kami pakai bila titik kontrolnya cukup banyak dan uji silang menunjukkan kertasnya memang menyusut tidak merata. Bagian yang jauh dari titik kontrol tetap bisa sedikit bergeser.</p>"
           "<p>Citra sekitar 1990 (untuk Denpasar sekitar 1995) adalah median piksel bebas awan Landsat 5 TM, citra sekitar 2001 dari Landsat 7 ETM+ sebelum Mei 2003 (keduanya USGS Collection 2), dan citra terbaru adalah median piksel bebas awan "
           "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenFreeMap, berbasis data © kontributor OpenStreetMap dan OpenMapTiles.</p></section>")
 def faq_html():

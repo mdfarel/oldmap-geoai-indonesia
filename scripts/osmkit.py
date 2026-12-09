@@ -7,10 +7,11 @@
   python3 scripts/osmkit.py qa <layer> out.jpg [lon0 lat0 lon1 lat1] warped old map (data/work/<layer>_3857.tif) with OSM
                                                                      lines on top and its GCPs as numbered crosses
   python3 scripts/osmkit.py pix <layer> x0 y0 x1 y1 step out.jpg     crop of the downloaded scan with a pixel grid
-  python3 scripts/osmkit.py fit <layer>                              per-GCP residuals (affine) and leave-one-out error
+  python3 scripts/osmkit.py fit <layer>                              per-GCP residuals of the chosen fit (Helmert or affine) and leave-one-out error
 """
 import json, math, os, sys, time, urllib.parse, urllib.request
 import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw
 Image.MAX_IMAGE_PIXELS = None
 UA = {"User-Agent": "oldmap.geoai.id georeference build (https://oldmap.geoai.id)"}
@@ -108,18 +109,20 @@ def pix(lid, x0, y0, x1, y1, step, out):
         v = (y - y0) * s; d.line([(0, v), (im.width, v)], fill=(0, 160, 255)); d.text((2, v + 2), str(y), fill=(0, 0, 255))
     im.save(out, quality=88); print(out, im.size, "scale", round(s, 4))
 
+def gcps_of(lid):
+    j = f"data/iiif/{lid}.gcp.json"
+    if os.path.exists(j): return [(*p["px"], *p["lonlat"], p.get("name", "")) for p in json.load(open(j))["gcp"]]
+    a = json.load(open(f"data/iiif/{lid}.json")); k = json.load(open(f"data/iiif/{lid}.size.json"))["scale"]
+    return [(f["properties"]["resourceCoords"][0] * k, f["properties"]["resourceCoords"][1] * k, *f["geometry"]["coordinates"], "") for f in a["body"]["features"]]
+
 def fit(lid):
-    g = json.load(open(f"data/iiif/{lid}.gcp.json"))["gcp"]
-    P = np.array([[*p["px"], 1] for p in g], float); G = np.array([p["lonlat"] for p in g], float)
-    k = [111320 * math.cos(math.radians(G[:, 1].mean())), 110574]
-    A, *_ = np.linalg.lstsq(P, G, rcond=None); r = np.hypot(*((P @ A - G) * k).T)
-    print(f"{lid}: {len(g)} GCPs, RMSE {math.sqrt((r ** 2).mean()):.1f} m, max {r.max():.1f} m")
-    for i, p in enumerate(g):
-        m = np.arange(len(g)) != i
-        if m.sum() >= 3:
-            B, *_ = np.linalg.lstsq(P[m], G[m], rcond=None); loo = np.hypot(*((P[i] @ B - G[i]) * k))
-        else: loo = float("nan")
-        print(f"  {i:2d} {r[i]:7.1f} m  (left out {loo:7.1f} m)  {p.get('name', '')}")
+    """Residuals of the fit the build will use (scripts/georef.py), and of the other one for comparison."""
+    from georef import choose
+    g = gcps_of(lid); pts = [p[:4] for p in g]
+    M, r = choose(pts, LAYER[lid].get("fit")); o = choose(pts, "affine" if r["fit"] == "helmert" else "helmert")[1] if len(g) > 3 else None
+    print(f"{lid}: {len(g)} GCPs, {r['fit']} RMSE {r['rmse_m']} m, max {r['max_m']} m, leave-one-out {r['loo_m']} m, 1 px = {r['mpp']} m, affine scale ratio {r['aniso']}")
+    if o: print(f"  ({o['fit']} would give RMSE {o['rmse_m']} m, leave-one-out {o['loo_m']} m)")
+    for i, p in enumerate(g): print(f"  {i:2d} {r['res_m'][i]:7.1f} m  {p[4]}")
 
 if __name__ == "__main__":
     a = sys.argv[1:]

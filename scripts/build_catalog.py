@@ -6,10 +6,10 @@ for L in src["layers"]:
     mp = f"data/work/{L['id']}.meta.json"
     if not os.path.exists(mp): print("skip (no tiles)", L["id"]); continue
     m = json.load(open(mp)); L = dict(L)
-    for k in ("bounds", "minzoom", "maxzoom", "gcp", "rmse_m", "max_m", "dates", "scenes"):
+    for k in ("bounds", "minzoom", "maxzoom", "gcp", "fit", "rmse_m", "max_m", "loo_m", "own_gcp", "dates", "scenes"):
         if k in m: L[k] = m[k]
     L.pop("src", None)
-    if L["kind"] == "allmaps": L["georef"] = f"https://viewer.allmaps.org/?url=https%3A%2F%2Fannotations.allmaps.org%2Fmaps%2F{L['allmaps']}"
+    if L["kind"] == "allmaps" and not L.get("own_gcp"): L["georef"] = f"https://viewer.allmaps.org/?url=https%3A%2F%2Fannotations.allmaps.org%2Fmaps%2F{L['allmaps']}"
     layers.append(L)
 cities = []
 for C in src["cities"]:

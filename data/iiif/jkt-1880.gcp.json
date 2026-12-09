@@ -1,0 +1,226 @@
+{
+ "file": "data/iiif/jkt-1880.jpg",
+ "note": "20 titik kontrol sendiri dicocokkan dengan OpenStreetMap, menggantikan 7 titik Allmaps. Helmert. Kawasan kota cocok 10 sampai 35 m; tepi lembar meleset 50 sampai 130 m (Matraman paling jauh) karena peta ini kompilasi, bukan hasil ukur. Tanjung Priok hanya diikat satu titik.",
+ "gcp": [
+  {
+   "name": "harmoni",
+   "px": [
+    2200,
+    5203
+   ],
+   "lonlat": [
+    106.82085,
+    -6.16742
+   ]
+  },
+  {
+   "name": "jlkopi",
+   "px": [
+    1385,
+    3262
+   ],
+   "lonlat": [
+    106.80722,
+    -6.13521
+   ]
+  },
+  {
+   "name": "kbasemka",
+   "px": [
+    1652,
+    3492
+   ],
+   "lonlat": [
+    106.8114,
+    -6.1391
+   ]
+  },
+  {
+   "name": "senen",
+   "px": [
+    3487,
+    5885
+   ],
+   "lonlat": [
+    106.84209,
+    -6.17858
+   ]
+  },
+  {
+   "name": "tabang",
+   "px": [
+    1960,
+    6084
+   ],
+   "lonlat": [
+    106.81688,
+    -6.182
+   ]
+  },
+  {
+   "name": "pintubesi",
+   "px": [
+    3190,
+    4706
+   ],
+   "lonlat": [
+    106.83711,
+    -6.15933
+   ]
+  },
+  {
+   "name": "konnw",
+   "px": [
+    2355,
+    5440
+   ],
+   "lonlat": [
+    106.8232,
+    -6.17148
+   ]
+  },
+  {
+   "name": "palmerah",
+   "px": [
+    943,
+    7212
+   ],
+   "lonlat": [
+    106.7998,
+    -6.2009
+   ]
+  },
+  {
+   "name": "juandarail",
+   "px": [
+    2795,
+    5240
+   ],
+   "lonlat": [
+    106.83041,
+    -6.16812
+   ]
+  },
+  {
+   "name": "senen_east",
+   "px": [
+    3703,
+    5673
+   ],
+   "lonlat": [
+    106.84542,
+    -6.17503
+   ]
+  },
+  {
+   "name": "percetakan",
+   "px": [
+    3912,
+    6795
+   ],
+   "lonlat": [
+    106.84939,
+    -6.19403
+   ]
+  },
+  {
+   "name": "havenI_S",
+   "px": [
+    5978,
+    1540
+   ],
+   "lonlat": [
+    106.88305,
+    -6.1063
+   ]
+  },
+  {
+   "name": "kbsirihrail",
+   "px": [
+    2868,
+    6142
+   ],
+   "lonlat": [
+    106.83217,
+    -6.18274
+   ]
+  },
+  {
+   "name": "manggabesar",
+   "px": [
+    1958,
+    4160
+   ],
+   "lonlat": [
+    106.8164,
+    -6.14997
+   ]
+  },
+  {
+   "name": "matraman",
+   "px": [
+    4090,
+    7143
+   ],
+   "lonlat": [
+    106.8537,
+    -6.19935
+   ]
+  },
+  {
+   "name": "kemayoranrail",
+   "px": [
+    3478,
+    4928
+   ],
+   "lonlat": [
+    106.8419,
+    -6.16272
+   ]
+  },
+  {
+   "name": "kalibaru",
+   "px": [
+    4293,
+    4783
+   ],
+   "lonlat": [
+    106.85515,
+    -6.16008
+   ]
+  },
+  {
+   "name": "tabangpasar",
+   "px": [
+    1872,
+    6465
+   ],
+   "lonlat": [
+    106.81516,
+    -6.18836
+   ]
+  },
+  {
+   "name": "ancolstream",
+   "px": [
+    4965,
+    2368
+   ],
+   "lonlat": [
+    106.8662,
+    -6.1198
+   ]
+  },
+  {
+   "name": "moatjunc",
+   "px": [
+    1400,
+    3645
+   ],
+   "lonlat": [
+    106.8077,
+    -6.1416
+   ]
+  }
+ ]
+}

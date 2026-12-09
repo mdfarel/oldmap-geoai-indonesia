@@ -1,15 +1,240 @@
 {
  "file": "data/iiif/sby-1905.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px, Leiden item:2012441)",
- "note": "Matched to OpenStreetMap: Kalimas bends and bridges, Jl. Ambengan rail crossing.",
- "method": "polynomial",
+ "note": "16 control points matched to OpenStreetMap (road junctions, bridges, rail crossings; no shorelines). Helmert fit, RMSE 21 m, max 31 m, leave-one-out 26 m.",
  "gcp": [
-  {"name": "petekan bridge (citadelweg)", "px": [2143, 1305], "lonlat": [112.7382, -7.2223]},
-  {"name": "jembatan merah", "px": [2145, 1668], "lonlat": [112.73814, -7.23521]},
-  {"name": "kalimas east bend semut", "px": [2300, 1965], "lonlat": [112.74276, -7.24468]},
-  {"name": "kalimas bend genteng", "px": [2320, 2305], "lonlat": [112.7433, -7.2561]},
-  {"name": "kalimas west bend", "px": [2112, 2265], "lonlat": [112.7373, -7.25416]},
-  {"name": "rail x jl. ambengan", "px": [2610, 2305], "lonlat": [112.7525, -7.2562]}
+  {
+   "name": "praban x gemblongan x tunjungan",
+   "px": [
+    2096.8,
+    2304.6
+   ],
+   "lonlat": [
+    112.737005,
+    -7.25577
+   ]
+  },
+  {
+   "name": "blauran x kedungdoro x embong malang",
+   "px": [
+    1964.2,
+    2386.1
+   ],
+   "lonlat": [
+    112.73322,
+    -7.25843
+   ]
+  },
+  {
+   "name": "jembatan merah",
+   "px": [
+    2137.5,
+    1678.5
+   ],
+   "lonlat": [
+    112.73833,
+    -7.23673
+   ]
+  },
+  {
+   "name": "kenjeran x kedung cowek",
+   "px": [
+    3123.6,
+    1961.5
+   ],
+   "lonlat": [
+    112.76897,
+    -7.24536
+   ]
+  },
+  {
+   "name": "kapasan x kapasari",
+   "px": [
+    2614.3,
+    1815.9
+   ],
+   "lonlat": [
+    112.75302,
+    -7.24083
+   ]
+  },
+  {
+   "name": "kali anak bridge, gresik road bend",
+   "px": [
+    1118.8,
+    1440.9
+   ],
+   "lonlat": [
+    112.70727,
+    -7.22955
+   ]
+  },
+  {
+   "name": "greges bridge, gresik road",
+   "px": [
+    418.4,
+    1443.2
+   ],
+   "lonlat": [
+    112.685795,
+    -7.22959
+   ]
+  },
+  {
+   "name": "kedinding lor x kedung cowek",
+   "px": [
+    3379.3,
+    1207.2
+   ],
+   "lonlat": [
+    112.77672,
+    -7.22204
+   ]
+  },
+  {
+   "name": "kedinding lor x bulak banteng",
+   "px": [
+    3106.6,
+    1202.4
+   ],
+   "lonlat": [
+    112.76826,
+    -7.22183
+   ]
+  },
+  {
+   "name": "kedung mangu junction (wonokusumo)",
+   "px": [
+    2784.3,
+    1300.9
+   ],
+   "lonlat": [
+    112.758036,
+    -7.22488
+   ]
+  },
+  {
+   "name": "kedung mangu x randu",
+   "px": [
+    2930.2,
+    1257.6
+   ],
+   "lonlat": [
+    112.762608,
+    -7.22367
+   ]
+  },
+  {
+   "name": "rail x jl. ambengan",
+   "px": [
+    2603.3,
+    2317.7
+   ],
+   "lonlat": [
+    112.752762,
+    -7.25604
+   ]
+  },
+  {
+   "name": "pegirian bridge (nyamplungan)",
+   "px": [
+    2393.6,
+    1348.6
+   ],
+   "lonlat": [
+    112.746108,
+    -7.22639
+   ]
+  },
+  {
+   "name": "kembang jepun-kapasan bridge (kali pegirian)",
+   "px": [
+    2350.9,
+    1738.6
+   ],
+   "lonlat": [
+    112.744852,
+    -7.2384
+   ]
+  },
+  {
+   "name": "rail x jl. pahlawan",
+   "px": [
+    2135.6,
+    1954.1
+   ],
+   "lonlat": [
+    112.738412,
+    -7.24511
+   ]
+  },
+  {
+   "name": "ploso bogen x jagiran junction (tambang boyo)",
+   "px": [
+    2882.6,
+    2257.7
+   ],
+   "lonlat": [
+    112.761512,
+    -7.2543
+   ]
+  }
  ],
- "keep": [[[150, 140], [3700, 140], [3700, 2565], [150, 2565]]],
- "cut": [[[140, 130], [1445, 130], [1445, 755], [140, 755]], [[140, 1760], [965, 1760], [965, 2575], [140, 2575]]]
+ "keep": [
+  [
+   [
+    150,
+    140
+   ],
+   [
+    3700,
+    140
+   ],
+   [
+    3700,
+    2565
+   ],
+   [
+    150,
+    2565
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    140,
+    130
+   ],
+   [
+    1445,
+    130
+   ],
+   [
+    1445,
+    755
+   ],
+   [
+    140,
+    755
+   ]
+  ],
+  [
+   [
+    140,
+    1760
+   ],
+   [
+    965,
+    1760
+   ],
+   [
+    965,
+    2575
+   ],
+   [
+    140,
+    2575
+   ]
+  ]
+ ]
 }

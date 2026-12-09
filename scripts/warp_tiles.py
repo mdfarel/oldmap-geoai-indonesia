@@ -1,10 +1,12 @@
-"""Georeference each old map (GCP polynomial order 1, as in its Allmaps annotation), mask it, warp to EPSG:3857,
+"""Georeference each old map (Helmert or affine fit of its control points, chosen in scripts/georef.py), mask it, warp to EPSG:3857,
 cut WEBP raster tiles and pack as PMTiles. -> tiles/<layer>.pmtiles, data/work/<layer>.meta.json"""
 import json, os, re, sys, sqlite3
 import numpy as np
 from PIL import Image, ImageDraw
 from osgeo import gdal, osr
 from pmtiles.convert import mbtiles_to_pmtiles
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from georef import choose
 gdal.UseExceptions(); Image.MAX_IMAGE_PIXELS = None
 cat = json.load(open("data/catalog.src.json"))
 only = set(sys.argv[1:])
@@ -24,19 +26,20 @@ def spec(L):
         poly = [tuple(map(float, p.split(","))) for p in pts.split()]
         k = json.load(open(f"data/iiif/{L['id']}.size.json"))["scale"]   # image may be downsampled from the IIIF full size
         g = [(px * k, py * k, lon, lat) for px, py, lon, lat in g]; poly = [(x * k, y * k) for x, y in poly]
-        return img, g, [poly], CUTS.get(L['id'], []), (["METHOD=GCP_POLYNOMIAL"] if L.get("method") == "polynomial" else None)
+        # own control points replace the annotation's where a .gcp.json exists (pixels of the downloaded image); the mask stays
+        own = f"data/iiif/{L['id']}.gcp.json"
+        if os.path.exists(own): g = [(*p["px"], *p["lonlat"]) for p in json.load(open(own))["gcp"]]
+        return img, g, [poly], CUTS.get(L['id'], [])
     # own georeference (jkt-1866 Cronenberg, Commons sheets): GCPs, keep polygon(s) and cut polygon(s) in the .gcp.json
     j = json.load(open(f"data/iiif/{L['id']}.gcp.json"))
     g = [(*p["px"], *p["lonlat"]) for p in j["gcp"]]
     keep = j.get("keep", [[(285, 515), (4590, 515), (4590, 10950), (285, 10950)]])
     cut = j.get("cut", [[(3420, 500), (4600, 500), (4600, 3000), (3420, 3000)]])
-    # GDAL 3.12 picks a homography for 4+ GCPs even with order 1; sheets that set "method": "polynomial" get a true affine fit
-    meth = ["METHOD=GCP_POLYNOMIAL"] if j.get("method") == "polynomial" else None
-    return img, g, [[tuple(q) for q in k] for k in keep], [[tuple(q) for q in c] for c in cut], meth
+    return img, g, [[tuple(q) for q in k] for k in keep], [[tuple(q) for q in c] for c in cut]
 
 for L in cat["layers"]:
     if L["kind"] not in ("allmaps", "local") or (only and L["id"] not in only): continue
-    lid = L["id"]; img, gcps, keep, cut, meth = spec(L)
+    lid = L["id"]; img, gcps, keep, cut = spec(L)
     im = Image.open(img).convert("RGB")
     # crop to the keep polygons so the tile extent follows the map, not the whole sheet (Admiralty plans sit on big sheets)
     xs = [x for k in keep for x, _ in k]; ys = [y for k in keep for _, y in k]
@@ -50,15 +53,13 @@ for L in cat["layers"]:
     mem = gdal.GetDriverByName("MEM").Create("", W, H, 4, gdal.GDT_Byte)
     for i in range(4): mem.GetRasterBand(i + 1).WriteArray(arr[..., i])
     for i, ci in enumerate([gdal.GCI_RedBand, gdal.GCI_GreenBand, gdal.GCI_BlueBand, gdal.GCI_AlphaBand]): mem.GetRasterBand(i + 1).SetColorInterpretation(ci)
-    srs = osr.SpatialReference(); srs.ImportFromEPSG(4326); srs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
-    mem.SetGCPs([gdal.GCP(lon, lat, 0, px, py) for px, py, lon, lat in gcps], srs)
-    # residuals of the order-1 fit, in metres
-    P = np.array([[px, py, 1] for px, py, _, _ in gcps]); G = np.array([[lon, lat] for _, _, lon, lat in gcps])
-    A, *_ = np.linalg.lstsq(P, G, rcond=None); r = (P @ A - G) * [111320 * np.cos(np.radians(G[:, 1].mean())), 110574]
-    res = np.hypot(*r.T)
+    # exact georeference from the chosen fit: no GCPs handed to GDAL, so it cannot pick a transformation of its own
+    M, rep = choose(gcps, L.get("fit"))
+    srs = osr.SpatialReference(); srs.ImportFromEPSG(3857)
+    mem.SetProjection(srs.ExportToWkt()); mem.SetGeoTransform([M[0, 2], M[0, 0], M[0, 1], M[1, 2], M[1, 0], M[1, 1]])
     tif = f"data/work/{lid}_3857.tif"
-    gdal.Warp(tif, mem, dstSRS="EPSG:3857", polynomialOrder=1, resampleAlg="lanczos", srcAlpha=True, dstAlpha=True,
-              creationOptions=["COMPRESS=DEFLATE", "TILED=YES", "BIGTIFF=IF_SAFER"], multithread=True, transformerOptions=meth)
+    gdal.Warp(tif, mem, dstSRS="EPSG:3857", resampleAlg="lanczos", srcAlpha=True, dstAlpha=True,
+              creationOptions=["COMPRESS=DEFLATE", "TILED=YES", "BIGTIFF=IF_SAFER"], multithread=True)
     mb = f"data/work/{lid}.mbtiles"
     if os.path.exists(mb): os.remove(mb)
     gdal.Translate(mb, tif, format="MBTILES", creationOptions=["TILE_FORMAT=WEBP", "QUALITY=80", "ZOOM_LEVEL_STRATEGY=AUTO", "RESAMPLING=CUBIC"])
@@ -70,7 +71,8 @@ for L in cat["layers"]:
     out = f"tiles/{lid}.pmtiles"
     mbtiles_to_pmtiles(mb, out, zs[1])
     info = {"id": lid, "bounds": [float(v) for v in meta["bounds"].split(",")], "minzoom": zs[0], "maxzoom": zs[1],
-            "tiles": zs[2], "gcp": len(gcps), "rmse_m": round(float(np.sqrt((res ** 2).mean())), 1), "max_m": round(float(res.max()), 1),
+            "tiles": zs[2], "gcp": len(gcps), "fit": rep["fit"], "rmse_m": rep["rmse_m"], "max_m": rep["max_m"], "loo_m": rep["loo_m"], "aniso": rep["aniso"],
             "bytes": os.path.getsize(out)}
+    if L["kind"] == "allmaps" and os.path.exists(f"data/iiif/{lid}.gcp.json"): info["own_gcp"] = True
     json.dump(info, open(f"data/work/{lid}.meta.json", "w"))
     print(json.dumps(info), flush=True)

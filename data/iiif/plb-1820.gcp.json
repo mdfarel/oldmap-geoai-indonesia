@@ -1,83 +1,93 @@
 {
  "file": "data/iiif/plb-1820.jpg, Nationaal Archief (4.VELH 362), manuscript",
- "note": "Rough fit of a hand-drawn plan, kraton precinct only. Tied to the four corners of the Nieuwe Kraton (Benteng Kuto Besak), the mouths of the Sekanak and Tengkuruk creeks and the Inlandsche Kerk (Masjid Agung); RMSE about 43 m. Outside the precinct the plan shrinks distances (the Ogan mouth sits about 0.8 km off, Bukit Siguntang about 2 km), so only the island between the Musi, Sekanak, Kapuran and Tengkuruk is kept.",
- "method": "polynomial",
+ "note": "Hand-drawn plan, kraton precinct only. Helmert fit on what survives: the four corners and the main river gate of the Nieuwe Kraton (Benteng Kuto Besak), the Inlandsche Kerk (old core of Masjid Agung), and two stream-line controls that fix the cross-stream direction only (Sungai Sekanak at its bridge after OpenStreetMap, the filled Tengkuruk at its bridge after the georeferenced 1915 map). RMSE about 21 m, largest residual about 32 m. The drawing is out of scale: the fort is drawn about 20 percent too deep from the river compared with its length, the mosque is drawn too close to the fort and the Sekanak too far from it, so no single placement can bring the error below about 20 m. Outside the precinct the plan shrinks distances (the Ogan mouth sits about 0.8 km off, Bukit Siguntang about 2 km), so only the island between the Musi, Sekanak, Kapuran and Tengkuruk is kept.",
  "gcp": [
   {
-   "name": "Nieuwe Kraton (Benteng Kuto Besak), south bastion",
+   "name": "Benteng Kuto Besak, south corner (river side, upstream), outer corner of the bastion",
    "px": [
-    3168,
-    2893
+    3171,
+    2909
    ],
    "lonlat": [
-    104.758444,
-    -2.992703
+    104.75846,
+    -2.99268
    ]
   },
   {
-   "name": "Nieuwe Kraton (Benteng Kuto Besak), west bastion",
+   "name": "Benteng Kuto Besak, east corner (river side, downstream), outer corner of the bastion",
    "px": [
-    3572,
-    2882
+    3171,
+    3378
    ],
    "lonlat": [
-    104.757451,
-    -2.991133
+    104.76072,
+    -2.99142
    ]
   },
   {
-   "name": "Nieuwe Kraton (Benteng Kuto Besak), east bastion",
+   "name": "Benteng Kuto Besak, west corner (landward, upstream), wall corner",
    "px": [
-    3170,
-    3390
+    3537,
+    2909
    ],
    "lonlat": [
-    104.760722,
-    -2.991416
+    104.75763,
+    -2.99118
    ]
   },
   {
-   "name": "Nieuwe Kraton (Benteng Kuto Besak), north bastion",
+   "name": "Benteng Kuto Besak, north corner (landward, downstream), wall corner",
    "px": [
-    3545,
-    3385
+    3537,
+    3377
    ],
    "lonlat": [
-    104.760036,
-    -2.989841
+    104.75988,
+    -2.98993
    ]
   },
   {
-   "name": "S. Skanak mouth",
+   "name": "Benteng Kuto Besak, main gate (Lawang Kuto) in the river-side wall",
    "px": [
-    3140,
-    2500
+    3193,
+    3140
    ],
    "lonlat": [
-    104.75741,
-    -2.99477
+    104.75956,
+    -2.99198
    ]
   },
   {
-   "name": "S. Tengkoeroek mouth (north end of Jembatan Ampera)",
-   "px": [
-    2890,
-    3700
-   ],
-   "lonlat": [
-    104.7626,
-    -2.9902
-   ]
-  },
-  {
-   "name": "Inlandsche Kerk (Masjid Agung)",
+   "name": "Inlandsche Kerk (Masjid Agung, old core)",
    "px": [
     3815,
-    3570
+    3567
    ],
    "lonlat": [
-    104.760275,
-    -2.987824
+    104.7601,
+    -2.9878
+   ]
+  },
+  {
+   "name": "S. Skanak at the bridge (stream line: cross-stream control only)",
+   "px": [
+    3500,
+    2512
+   ],
+   "lonlat": [
+    104.75621,
+    -2.99196
+   ]
+  },
+  {
+   "name": "S. Tengkoeroek at the bridge (stream line after the 1915 map: cross-stream control only)",
+   "px": [
+    3585,
+    3707
+   ],
+   "lonlat": [
+    104.76144,
+    -2.98866
    ]
   }
  ],

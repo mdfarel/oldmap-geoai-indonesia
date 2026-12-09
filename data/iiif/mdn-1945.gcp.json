@@ -1,14 +1,23 @@
 {
  "file": "data/iiif/mdn-1945.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px, Leiden KK 140-06-04)",
- "note": "Matched to OpenStreetMap: Deli-Babura confluence, Lapangan Merdeka, Istana Maimun, Masjid Raya, RS Tembakau Deli, Babura river.",
- "method": "polynomial",
+ "note": "16 control points matched to OpenStreetMap by eye: road junctions, two railway level crossings and Istana Maimun. Largest residual is the Djalan Amalioen junction (about 30 m, road since widened). No sound point found on the west edge between Route 101 and Calcuttastraat or in the south-west airfield corner.",
  "gcp": [
-  {"name": "deli-babura confluence", "px": [1480, 1660], "lonlat": [98.67236, 3.59132]},
-  {"name": "esplanade (lapangan merdeka) centre", "px": [2200, 1785], "lonlat": [98.67872, 3.5906]},
-  {"name": "sultan's palace (istana maimun)", "px": [2810, 3570], "lonlat": [98.68374, 3.57525]},
-  {"name": "mosque (masjid raya al-mashun)", "px": [3225, 3610], "lonlat": [98.68748, 3.57514]},
-  {"name": "deli mij. hospital (rs tembakau deli)", "px": [1480, 925], "lonlat": [98.672, 3.5994]},
-  {"name": "babura river at kampong kling", "px": [940, 2700], "lonlat": [98.6679, 3.5826]}
+  {"name": "nienhuysweg x kesawan (jl pulau pinang x jl balai kota)", "px": [2152.0, 2000.0], "lonlat": [98.67821, 3.58881]},
+  {"name": "serdangweg x route 108 (jl hm yamin x jl putri hijau)", "px": [1932.0, 1505.0], "lonlat": [98.67663, 3.59293]},
+  {"name": "doerianweg x jl perintis kemerdekaan (jl hm said junction, triangle east corner)", "px": [2822.0, 806.0], "lonlat": [98.68398, 3.59895]},
+  {"name": "serdangweg x oranje road (jl hm yamin x jl thamrin)", "px": [3222.0, 1043.0], "lonlat": [98.6874, 3.59693]},
+  {"name": "djalan amalioen x radja road (jl amaliun x jl sisingamangaraja)", "px": [3272.0, 3498.0], "lonlat": [98.68757, 3.57603]},
+  {"name": "skipweg north road x route 101 (jl gatot subroto, east of jl sekip)", "px": [922.0, 1512.0], "lonlat": [98.66803, 3.59305]},
+  {"name": "padang boelan road x calcuttastraat (bundaran petisah, jl gajah mada x jl s parman)", "px": [783.0, 2548.0], "lonlat": [98.6669, 3.58422]},
+  {"name": "barracks road x diagonal road north of station (jl gaharu bend)", "px": [1985.0, 572.0], "lonlat": [98.67693, 3.60093]},
+  {"name": "polonia star junction (jl ir h juanda x jl walikota)", "px": [1296.0, 3833.0], "lonlat": [98.67118, 3.57353]},
+  {"name": "railway level crossing smidstraat (jl pandu)", "px": [2760.0, 2836.0], "lonlat": [98.68338, 3.58182]},
+  {"name": "polonia n-s road x southern laan (jl imam bonjol x jl ir h juanda)", "px": [2092.0, 3990.0], "lonlat": [98.6779, 3.57222]},
+  {"name": "besitang railway level crossing, gloegoer road (jl h adam malik)", "px": [1060.0, 537.0], "lonlat": [98.66911, 3.60125]},
+  {"name": "prins hendrikstraat, start of curve (jl merbabu)", "px": [3362.0, 2327.0], "lonlat": [98.6886, 3.58612]},
+  {"name": "residentsweg x manggalaan (jl zainul arifin x jl diponegoro)", "px": [1478.0, 2627.0], "lonlat": [98.67279, 3.58362]},
+  {"name": "sultan's palace (istana maimun), centre of main building", "px": [2798.0, 3611.0], "lonlat": [98.68383, 3.57524]},
+  {"name": "cattle sheds road x radja road (jl halat / jl ir h juanda x jl sisingamangaraja)", "px": [3466.0, 3937.0], "lonlat": [98.6893, 3.57248]}
  ],
  "keep": [[[380, 320], [3620, 320], [3620, 4448], [380, 4448]]],
  "cut": []

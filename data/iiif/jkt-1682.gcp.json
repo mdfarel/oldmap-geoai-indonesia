@@ -1,0 +1,72 @@
+{
+ "file": "data/iiif/jkt-1682.jpg",
+ "note": "6 titik kontrol sendiri pada parit kota bertembok, Kali Besar, dan Molenvliet (Harmoni, Noordwijk), dicocokkan dengan OpenStreetMap; menggantikan 3 titik Allmaps. Helmert. Peta ini gambar piktorial tanpa skala seragam: kota meleset sekitar 100 sampai 150 m, benteng luar (Angke, Ancol, Jacatra) 0,5 sampai 2 km.",
+ "gcp": [
+  {
+   "name": "moat_sw",
+   "px": [
+    2425.0,
+    1652.0
+   ],
+   "lonlat": [
+    106.80782,
+    -6.14148
+   ]
+  },
+  {
+   "name": "moat_nw",
+   "px": [
+    2264.0,
+    1109.0
+   ],
+   "lonlat": [
+    106.80512,
+    -6.12847
+   ]
+  },
+  {
+   "name": "kalibesar_s",
+   "px": [
+    2638.0,
+    1622.0
+   ],
+   "lonlat": [
+    106.81143,
+    -6.13944
+   ]
+  },
+  {
+   "name": "moat_se",
+   "px": [
+    2825.0,
+    1591.0
+   ],
+   "lonlat": [
+    106.81706,
+    -6.13772
+   ]
+  },
+  {
+   "name": "harmoni_elbow",
+   "px": [
+    2963.0,
+    2868.0
+   ],
+   "lonlat": [
+    106.82085,
+    -6.16742
+   ]
+  },
+  {
+   "name": "noordwijk",
+   "px": [
+    3336.0,
+    2864.0
+   ],
+   "lonlat": [
+    106.83009,
+    -6.16813
+   ]
+  }
+ ]
+}

@@ -1,7 +1,6 @@
 {
  "file": "data/iiif/amb-1914.jpg, from scripts/fetch_commons.py (Wikimedia Commons, Admiralty Chart 2611, original size)",
- "note": "Capes, the narrows and Fort Victoria matched to OpenStreetMap. Passo bay head left out: the shore there was filled. Title circle and the two insets cut.",
- "method": "polynomial",
+ "note": "Twelve points on rocky capes, rocks and two forts around the bay, each checked on satellite imagery; sandy shores, river mouths and reclaimed shores (Passo, Galala, Batumerah, the town front) left out. Tg Martafons is a sand spit and the Liliboi and Lateri points are shore bends, so those three are less sharp. The printed graticule and scale bar give 2.82 m per pixel and north straight up, but the drawn coast fits the ground at about 2.90 m per pixel turned 2 degrees, so the graticule was not used. The two shores of the bay do not agree with each other: residuals of 100 to 300 m remain, largest at the western end (Liliboi, Alang), and no shift-rotate-scale or affine fit removes them. Title circle and the two insets cut.",
  "keep": [
   [
    [
@@ -208,91 +207,135 @@
  ],
  "gcp": [
   {
-   "name": "Tg Nusaniwe",
+   "name": "Tg Nusaniwe, rocky tip",
    "px": [
-    4214,
-    6963
+    4195,
+    6962
    ],
    "lonlat": [
-    128.0902,
-    -3.7921
+    128.0897,
+    -3.7924
+   ]
+  },
+  {
+   "name": "Batu Kapal rock",
+   "px": [
+    5145,
+    5890
+   ],
+   "lonlat": [
+    128.1133,
+    -3.7664
+   ]
+  },
+  {
+   "name": "Batu Anjut rock",
+   "px": [
+    5705,
+    5112
+   ],
+   "lonlat": [
+    128.1301,
+    -3.7447
+   ]
+  },
+  {
+   "name": "Tg Mungayen (coaling wharf point)",
+   "px": [
+    6890,
+    3345
+   ],
+   "lonlat": [
+    128.1627,
+    -3.7012
+   ]
+  },
+  {
+   "name": "Fort Victoria, centre",
+   "px": [
+    7650,
+    2927
+   ],
+   "lonlat": [
+    128.1815,
+    -3.691
+   ]
+  },
+  {
+   "name": "Lateri, shore bend",
+   "px": [
+    9505,
+    1165
+   ],
+   "lonlat": [
+    128.233,
+    -3.6454
    ]
   },
   {
    "name": "Tg Martafons",
    "px": [
-    8309,
-    1651
+    8310,
+    1655
    ],
    "lonlat": [
     128.2017,
-    -3.6586
+    -3.6588
    ]
   },
   {
-   "name": "Poka inner shore W",
+   "name": "Wayame rocky point",
    "px": [
-    8026,
-    1200
+    5990,
+    2505
    ],
    "lonlat": [
-    128.1929,
-    -3.6457
+    128.1398,
+    -3.6773
    ]
   },
   {
-   "name": "Liliboi cape",
+   "name": "Tawiri shore corner",
    "px": [
-    1738,
-    5462
+    4762,
+    3265
+   ],
+   "lonlat": [
+    128.1067,
+    -3.6949
+   ]
+  },
+  {
+   "name": "Laha, Old Fort cape",
+   "px": [
+    4670,
+    3692
+   ],
+   "lonlat": [
+    128.1033,
+    -3.7063
+   ]
+  },
+  {
+   "name": "Liliboi, shore corner",
+   "px": [
+    1740,
+    5435
    ],
    "lonlat": [
     128.0239,
-    -3.7478
+    -3.7481
    ]
   },
   {
-   "name": "Galala corner",
+   "name": "Tg Alang",
    "px": [
-    8232,
-    1852
+    505,
+    6682
    ],
    "lonlat": [
-    128.1993,
-    -3.6646
-   ]
-  },
-  {
-   "name": "Fort Victoria",
-   "px": [
-    7650,
-    2905
-   ],
-   "lonlat": [
-    128.1818,
-    -3.6914
-   ]
-  },
-  {
-   "name": "Lateri cape",
-   "px": [
-    9580,
-    1117
-   ],
-   "lonlat": [
-    128.2335,
-    -3.6446
-   ]
-  },
-  {
-   "name": "Latta cape",
-   "px": [
-    9413,
-    1395
-   ],
-   "lonlat": [
-    128.2305,
-    -3.6519
+    127.9947,
+    -3.7828
    ]
   }
  ]

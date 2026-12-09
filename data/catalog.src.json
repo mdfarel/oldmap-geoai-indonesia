@@ -269,7 +269,7 @@
    "holder": "Universitaire Bibliotheken Leiden",
    "link": "https://hdl.handle.net/1887.1/item:2013435",
    "rights": "Domain publik",
-   "note": "Peta daratan sekitar Batavia dan benteng-benteng pertahanannya, skala sekitar 1:30.000. Ketelitiannya rendah karena hanya diikat dengan 3 titik.",
+   "note": "Peta daratan sekitar Batavia dan benteng-benteng pertahanannya, skala sekitar 1:30.000. Peta ini bergambar dan tidak berskala seragam. Kota bertembok cocok sekitar 100 sampai 150 m, sedangkan benteng-benteng luar bisa meleset 0,5 sampai 2 km.",
    "short": "Nieuhof"
   },
   {
@@ -296,7 +296,7 @@
    "holder": "Bibliothèque nationale de France (Gallica)",
    "link": "https://commons.wikimedia.org/wiki/File:Plattegrond_der_stad_Batavia..._-_door_G._P._F._Cronenberg..._-_btv1b53064404r.jpg",
    "rights": "Domain publik",
-   "note": "Diikat GEOAI dengan 4 titik kontrol (galat terbesar 18 m). Kota sudah meluas ke selatan sampai Weltevreden.",
+   "note": "Diikat GEOAI dengan 19 titik kontrol dari Kota sampai Meester Cornelis. Kota sudah meluas ke selatan sampai Weltevreden.",
    "short": "Cronenberg"
   },
   {
@@ -695,7 +695,7 @@
    "holder": "Universitaire Bibliotheken Leiden (KITLV)",
    "link": "https://commons.wikimedia.org/wiki/File:Kaart_van_de_hoofdplaats_Soerabaja_en_omstreken.tif",
    "rights": "CC0",
-   "note": "Peta topografi resmi. Diikat GEOAI dengan 6 titik kontrol di sekitar Kalimas. Kotak judul dan daftar jalan dipotong.",
+   "note": "Peta topografi resmi. Diikat GEOAI dengan 16 titik kontrol di persimpangan jalan, jembatan, dan perlintasan rel. Kotak judul dan daftar jalan dipotong.",
    "short": "Topografi"
   },
   {
@@ -708,7 +708,7 @@
    "holder": "Bibliothèque nationale de France (Gallica)",
    "link": "https://commons.wikimedia.org/wiki/File:Plattegrond_van_Soerabaja_-_uitgave_en_lithografie_H._van_Ingen_-_btv1b531728814.jpg",
    "rights": "Domain publik",
-   "note": "Denah kota untuk pendatang, sungai dan jalan digambar lebih lebar dari aslinya. Diikat GEOAI dengan 7 titik kontrol. Kotak penerbit dan iklan di tengah peta dipotong.",
+   "note": "Denah kota untuk pendatang, sungai dan jalan digambar lebih lebar dari aslinya. Diikat GEOAI dengan 20 titik kontrol di persimpangan jalan, jembatan, dan perlintasan rel. Karena jalan dan sungainya dilebarkan, letaknya bisa meleset 35 sampai 40 m. Kotak penerbit dan iklan di tengah peta dipotong.",
    "short": "Van Ingen"
   },
   {
@@ -721,7 +721,7 @@
    "holder": "Wikimedia Commons (dari colonialarchitecture.eu)",
    "link": "https://commons.wikimedia.org/wiki/File:Java_Soerabaja.jpg",
    "rights": "Domain publik",
-   "note": "Peta militer Sekutu masa perang. Diikat GEOAI dengan 6 titik kontrol (jembatan, tikungan Kalimas, stasiun, pintu air Jagir). Legenda dan peta sisipan dipotong.",
+   "note": "Peta militer Sekutu masa perang. Diikat GEOAI dengan 20 titik kontrol di persimpangan jalan, jembatan, dan perlintasan rel. Beberapa bagian kota bergeser ke arah yang berlawanan pada peta ini, misalnya Praban dan Blauran sekitar 70 m ke timur, jadi selisih sekitar 40 m tidak bisa dihilangkan. Legenda dan peta sisipan dipotong.",
    "short": "Sekutu"
   },
   {
@@ -775,7 +775,7 @@
    "holder": "Wikimedia Commons",
    "link": "https://commons.wikimedia.org/wiki/File:Makassar_Road_Cropped_from_Admiralty_Chart_No_2662_Ports_in_Makassar_Strait,_Published_1859,_Large_Corrections_1903.jpg",
    "rights": "Domain publik",
-   "note": "Peta laut, jadi daratan dibiarkan kosong. Diikat GEOAI dengan Benteng Rotterdam dan tiga pulau. Gambar sisipan dan kotak judul dipotong.",
+   "note": "Peta laut, jadi daratan dibiarkan kosong. Diikat GEOAI dengan 11 titik kontrol di Benteng Rotterdam, pulau, dan gosong karang. Survei aslinya dari 1844 dan tidak seragam, jadi letaknya bisa meleset sekitar 100 m. Gambar sisipan dan kotak judul dipotong.",
    "short": "Admiralty"
   },
   {
@@ -877,7 +877,7 @@
    "holder": "Bibliothèque nationale de France (Gallica)",
    "link": "https://commons.wikimedia.org/wiki/File:Hoofdplaats_Medan_-_btv1b531213693.jpg",
    "rights": "Domain publik",
-   "note": "Peta kota resmi skala 1:5.000. Diikat GEOAI dengan 4 titik kontrol (Lapangan Merdeka, Istana Maimun, Masjid Raya, rumah sakit Deli Maatschappij). Kotak legenda dipotong.",
+   "note": "Peta kota resmi skala 1:5.000. Diikat GEOAI dengan 18 titik kontrol di persimpangan jalan, perlintasan rel, dan Istana Maimun. Kotak legenda dipotong.",
    "short": "Topografi"
   },
   {
@@ -890,7 +890,7 @@
    "holder": "Universitaire Bibliotheken Leiden (KITLV)",
    "link": "https://commons.wikimedia.org/wiki/File:Town_plan_of_Medan,_KK_140-06-04.tif",
    "rights": "CC BY 4.0",
-   "note": "Peta militer Sekutu berdasarkan denah Belanda 1913 yang diperbarui dari foto udara Januari sampai Maret 1945. Diikat GEOAI dengan 6 titik kontrol.",
+   "note": "Peta militer Sekutu berdasarkan denah Belanda 1913 yang diperbarui dari foto udara Januari sampai Maret 1945. Diikat GEOAI dengan 16 titik kontrol di persimpangan jalan, perlintasan rel, dan Istana Maimun.",
    "short": "Sekutu"
   },
   {
@@ -944,7 +944,7 @@
    "holder": "Bibliothèque nationale de France (Gallica)",
    "link": "https://commons.wikimedia.org/wiki/File:Hoofdplaats_Palembang._1_-_5.000._Opgenomen_in_de_jaren_1914-1915_-_btv1b53260420z.jpg",
    "rights": "Domain publik",
-   "note": "Peta kota resmi skala 1:5.000. Diikat GEOAI dengan 4 titik kontrol di sepanjang Musi. Judul dan legenda dipotong.",
+   "note": "Peta kota resmi skala 1:5.000. Diikat GEOAI dengan 17 titik kontrol di persimpangan jalan dan sudut Benteng Kuto Besak. Lembar ini gabungan enam cetakan, jadi letaknya bisa bergeser 10 sampai 20 m di tiap sambungan. Judul dan legenda dipotong.",
    "short": "Topografi"
   },
   {
@@ -957,7 +957,7 @@
    "holder": "Nationaal Archief (4.VELH 362)",
    "link": "https://www.nationaalarchief.nl/onderzoeken/archief/4.VELH/invnr/362",
    "rights": "Domain publik",
-   "note": "Peta gambar tangan dengan arah barat (hulu Musi) di sisi atas. Diikat GEOAI dengan 7 titik kontrol di sudut Benteng Kuto Besak, muara Sekanak dan Tengkuruk, serta Masjid Agung. Hanya kawasan keraton antara Sekanak dan Tengkuruk yang ditampilkan, karena di luar itu jarak pada peta mengecil.",
+   "note": "Peta gambar tangan dengan arah barat (hulu Musi) di sisi atas. Diikat GEOAI dengan 8 titik kontrol di sudut dan gerbang Benteng Kuto Besak, bangunan lama Masjid Agung, serta Sungai Sekanak dan Tengkuruk. Benteng digambar sekitar 20 persen terlalu dalam dari tepi sungai, jadi selisih 20 sampai 30 m tidak bisa dihilangkan. Hanya kawasan keraton antara Sekanak dan Tengkuruk yang ditampilkan, karena di luar itu jarak pada peta mengecil.",
    "short": "Gambar tangan",
    "src": {
     "iiif": "https://service.archief.nl/iip/iipsrv?IIIF=11/73/fb/eb/ed/85/49/88/91/90/fd/93/31/a2/b0/a9/e6569a16-b08c-4440-9195-14e2edfa023a.jp2"
@@ -1031,7 +1031,7 @@
    "holder": "Wikimedia Commons",
    "link": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_212_Koninginne_Bay_and_Padang_Road,_Published_1894.jpg",
    "rights": "Domain publik",
-   "note": "Peta laut, jadi daratan hanya digambar di tepi pantai. Diikat GEOAI dengan titik kontrol di pantai, muara, dan pelabuhan. Kotak judul dipotong.",
+   "note": "Peta laut, jadi daratan hanya digambar di tepi pantai. Diikat GEOAI dengan 17 titik kontrol di pulau, tanjung, pemecah ombak Emmahaven, dan mercusuar. Kotak judul dipotong.",
    "short": "Admiralty"
   },
   {
@@ -1171,7 +1171,7 @@
    "holder": "Wikimedia Commons",
    "link": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_2611_Amboina_Bay,_Published_1896,_New_Edition_1914.jpg",
    "rights": "Domain publik",
-   "note": "Peta laut, jadi daratan hanya digambar di tepi pantai dan perbukitan. Diikat GEOAI dengan 8 titik kontrol di tanjung, selat antara Poka dan Galala, dan Benteng Victoria. Kotak judul dan dua peta sisipan dipotong.",
+   "note": "Peta laut, jadi daratan hanya digambar di tepi pantai dan perbukitan. Diikat GEOAI dengan 12 titik kontrol di tanjung, karang, dan benteng dari Tanjung Alang sampai Lateri. Kedua sisi teluk pada peta ini tidak selaras satu sama lain, jadi selisihnya rata-rata sekitar 170 m dan mencapai 300 m di sisi barat. Kotak judul dan dua peta sisipan dipotong.",
    "short": "Admiralty"
   },
   {
@@ -1273,7 +1273,7 @@
    "holder": "Wikimedia Commons (dari National Library of Australia)",
    "link": "https://commons.wikimedia.org/wiki/File:Peta_Banjarmasin_1916.jpg",
    "rights": "Domain publik",
-   "note": "Peta sketsa skala 1:20.000, diukur 1901 dan diperbarui 1916. Diikat GEOAI dengan 5 titik kontrol di pertemuan sungai dan kanal. Karena dibuat sebagai sketsa, bagian barat daya (Basirih sampai Mantuil) bisa meleset sampai sekitar 700 m.",
+   "note": "Peta sketsa skala 1:20.000, diukur 1901 dan diperbarui 1916. Diikat GEOAI dengan 13 titik kontrol di pertemuan kanal, muara anak sungai, dan persimpangan jalan. Pusat kota cocok 20 sampai 40 m. Karena dibuat sebagai sketsa, Mantuil di barat daya dan Banua Anyar di timur bisa meleset 300 sampai 400 m.",
    "short": "Topografische Inrichting"
   },
   {
@@ -1357,7 +1357,7 @@
    "holder": "Universitaire Bibliotheken Leiden",
    "link": "https://hdl.handle.net/1887.1/item:91385",
    "rights": "Domain publik",
-   "note": "Lembar 2 dari 4 lembar peta topografi skala 1:20.000, diukur 1886 sampai 1887. Diikat GEOAI dengan 8 titik kontrol di persimpangan jalan kota lama, kompleks makam kesultanan di Batu Layang, dan muara Sungai Ambawang. Alur Kapuas, Landak, dan Ambawang selaras dengan alur sekarang dalam 50 sampai 100 m.",
+   "note": "Lembar 2 dari 4 lembar peta topografi skala 1:20.000, diukur 1886 sampai 1887. Diikat GEOAI dengan 12 titik kontrol di persimpangan jalan kota lama, Keraton Kadriah, kompleks makam kesultanan di Batu Layang, dan muara Sungai Ambawang. Alur Kapuas, Landak, dan Ambawang selaras dengan alur sekarang dalam 50 sampai 100 m.",
    "short": "Topographisch Bureau",
    "src": {
     "iiif": "https://iiif.universiteitleiden.nl/iiif/2/hdl:1887.1%2Fitem:56103"
@@ -1422,6 +1422,7 @@
   },
   {
    "id": "dps-1963",
+   "fit": "affine",
    "city": "denpasar",
    "year": 1963,
    "kind": "local",

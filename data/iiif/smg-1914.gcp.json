@@ -1,0 +1,193 @@
+{
+ "file": "data/iiif/smg-1914.jpg, Leiden University Libraries IIIF (hdl 1887.1/item:2012694), 3942 x 6244",
+ "note": "17 control points measured on the scan against OpenStreetMap (2026-12-09): the 3 Allmaps points kept as given, plus 14 own points (road junctions, canal and railway bridges) spread from the harbour canal in the north to Candi in the south and from the Banjir Kanal Barat to the Banjir Kanal Timur. Helmert fit, RMSE 12.0 m, max 21.8 m, leave-one-out 13.5 m, 1 px = 1.7 m, affine scale ratio 1.003. The sheet is a true 1:20,000 survey map, no panels or uneven scale seen. No control on the coast, the fishponds north of the railway, the hills in the south-west and the south-east corner (no features that survive). A2 sits at the rebuilt Tugu Muda junction (residual 22 m); T2 and SB are approximate. The Berok bridge was not used (drawn about 20 m south of today's bridge, displaced by the tram symbol).",
+ "gcp": [
+  {
+   "name": "A0 railway bridge over Kali Semarang north-west of the old town (Allmaps point)",
+   "px": [
+    1585,
+    1713
+   ],
+   "lonlat": [
+    110.4144301,
+    -6.9590415
+   ]
+  },
+  {
+   "name": "A1 Mataram road (Jl. M.T. Haryono) x road to Pedurungan (Jl. A. Yani / Brigjen Katamso) (Allmaps point)",
+   "px": [
+    2726,
+    4016
+   ],
+   "lonlat": [
+    110.4319999,
+    -6.9943422
+   ]
+  },
+  {
+   "name": "A2 west end of the Pandanaran road at Jl. Dr. Sutomo, south-east of today's Tugu Muda (Allmaps point)",
+   "px": [
+    1295,
+    3397
+   ],
+   "lonlat": [
+    110.409734,
+    -6.9847162
+   ]
+  },
+  {
+   "name": "C Pandanaran road x road from the north (Jl. Gajah Mada) = Simpang Lima, intersection of the two road axes",
+   "px": [
+    2151,
+    3746
+   ],
+   "lonlat": [
+    110.423,
+    -6.99014
+   ]
+  },
+  {
+   "name": "A3 Jl. Dr. Cipto x road to Pedurungan (Jl. Brigjen Katamso) at Bangkong",
+   "px": [
+    2852,
+    4067
+   ],
+   "lonlat": [
+    110.4339,
+    -6.99504
+   ]
+  },
+  {
+   "name": "A6 Jl. Dr. Cipto x Jl. Bugangan",
+   "px": [
+    2924,
+    2823
+   ],
+   "lonlat": [
+    110.43499,
+    -6.97606
+   ]
+  },
+  {
+   "name": "Q4 Mataram road (Jl. M.T. Haryono) x canal and road from the west (Jl. Mayjend Sutoyo)",
+   "px": [
+    2705,
+    3447
+   ],
+   "lonlat": [
+    110.43163,
+    -6.98553
+   ]
+  },
+  {
+   "name": "A7 bridge over the Banjir Kanal Barat at Simongan = Jl. Suyudono",
+   "px": [
+    799,
+    3801
+   ],
+   "lonlat": [
+    110.4024,
+    -6.9909
+   ]
+  },
+  {
+   "name": "W1 railway bridge over the Banjir Kanal Barat (line to Cirebon)",
+   "px": [
+    735,
+    2928
+   ],
+   "lonlat": [
+    110.40149,
+    -6.9775
+   ]
+  },
+  {
+   "name": "Q8 road fork west of Simongan = bend of Jl. Pamularsih",
+   "px": [
+    582,
+    3895
+   ],
+   "lonlat": [
+    110.39892,
+    -6.99243
+   ]
+  },
+  {
+   "name": "BK road to Pedurungan over the Banjir Kanal Timur = Jl. Brigjen Katamso / Sudiarto bridge",
+   "px": [
+    3178,
+    4197
+   ],
+   "lonlat": [
+    110.43883,
+    -6.99712
+   ]
+  },
+  {
+   "name": "T1 road south (Jl. M.T. Haryono) x road leaving east at Jomblang = Jl. Tanah Putih II",
+   "px": [
+    2762,
+    4955
+   ],
+   "lonlat": [
+    110.43253,
+    -7.00853
+   ]
+  },
+  {
+   "name": "T2 road south (Jl. M.T. Haryono) x road from the west at Jomblang = Jl. Sriwijaya (approximate, wide modern junction)",
+   "px": [
+    2732,
+    4688
+   ],
+   "lonlat": [
+    110.43211,
+    -7.00469
+   ]
+  },
+  {
+   "name": "S2 bend of the Candi road where it turns west = Jl. Dr. Wahidin / Jl. Sultan Agung (apex of the curve)",
+   "px": [
+    2653,
+    5425
+   ],
+   "lonlat": [
+    110.4308,
+    -7.01586
+   ]
+  },
+  {
+   "name": "KG Kaligawe road bridge over the Banjir Kanal Timur (canal centreline x road)",
+   "px": [
+    3400,
+    1761
+   ],
+   "lonlat": [
+    110.44235,
+    -6.95985
+   ]
+  },
+  {
+   "name": "SB Tanah Putih road x path from the north-east = Jl. Tentara Pelajar x Jl. Sompok Baru (path drawn thin, approximate)",
+   "px": [
+    2979,
+    4987
+   ],
+   "lonlat": [
+    110.43568,
+    -7.00917
+   ]
+  },
+  {
+   "name": "KJ bridge at the junction of Kali Semarang and the Kali Baru harbour canal, north of the old town",
+   "px": [
+    2100,
+    2054
+   ],
+   "lonlat": [
+    110.42236,
+    -6.96421
+   ]
+  }
+ ]
+}

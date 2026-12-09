@@ -75,8 +75,7 @@
   function monthYear(d) { var p = d.split("-"); return BULAN[+p[1] - 1] + " " + p[0]; }
   function accuracy(L) {
     if (L.kind === "s2" || L.kind === "landsat") return "";
-    var who = L.kind === "local" ? "Diikat GEOAI" : "Titik kontrol dari Allmaps";
-    if (L.gcp <= 3) return who + ", " + L.gcp + " titik. Dengan 3 titik, selisihnya tidak dapat dihitung, jadi anggap letaknya perkiraan.";
+    var who = L.kind === "local" || L.own_gcp ? "Diikat GEOAI" : "Titik kontrol dari Allmaps";
     return who + ", " + L.gcp + " titik, selisih rata-rata " + Math.round(L.rmse_m) + " m (terbesar " + Math.round(L.max_m) + " m).";
   }
 
@@ -248,7 +247,7 @@
   var METHOD = '<section class="block"><h3>Cara peta ini disusun</h3>' +
     "<p>Peta lama diambil dari koleksi digital perpustakaan dan arsip melalui IIIF, dan kami hanya memakai yang berstatus domain publik. " +
     "Titik kontrolnya berasal dari anotasi georeferensi di Allmaps. Peta yang belum dianotasi di sana, seperti Cronenberg 1866 dan peta laut Admiralty, kami ikat sendiri. " +
-    "Setiap peta ditransformasi secara afin (polinomial orde 1), jadi bagian yang jauh dari titik kontrol bisa sedikit bergeser.</p>" +
+    "Setiap peta ditempatkan dengan transformasi Helmert: digeser, diputar, dan diskalakan seragam, sehingga bentuk lembar aslinya tidak ikut tertarik. Transformasi afin hanya kami pakai bila titik kontrolnya cukup banyak dan uji silang menunjukkan kertasnya memang menyusut tidak merata. Bagian yang jauh dari titik kontrol tetap bisa sedikit bergeser.</p>" +
     "<p>Citra sekitar 1990 (untuk Denpasar sekitar 1995) adalah median piksel bebas awan Landsat 5 TM, citra sekitar 2001 dari Landsat 7 ETM+ sebelum Mei 2003 (keduanya USGS Collection 2), dan citra terbaru adalah median piksel bebas awan " +
     "Sentinel-2 L2A, keduanya diambil dari Microsoft Planetary Computer. Peta dasar dan nama jalan dari OpenFreeMap, berbasis data © kontributor OpenStreetMap dan OpenMapTiles.</p></section>";
   // same markup as scripts/build_pages.py, which pre-renders it into /kota/<id>/ for crawlers

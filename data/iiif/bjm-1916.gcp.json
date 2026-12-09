@@ -1,7 +1,6 @@
 {
  "file": "data/iiif/bjm-1916.jpg, from scripts/fetch_commons.py (Wikimedia Commons, from the National Library of Australia, original size)",
- "note": "River junctions, a canal and a meander matched to OpenStreetMap. Barito bank and Pulau Kembang left out: both moved. A sketch map: Basirih and Mantuil in the south-west sit up to about 700 m off and were not forced to fit.",
- "method": "polynomial",
+ "note": "Thirteen points on canal and road junctions and confined creek mouths, read against OpenStreetMap: Kuin, Alalak, the Tatas moat, Teluk Dalam canal, Pasar Lama, Kertak Baru, Kelayan, Pekauman, Banua Anyar and Jalan Veteran at Sungai Lulut. The five earlier river-bend points were replaced; they sat about 100 m off the junctions. The town and the Kuin-Alalak side fit one scale within about 30 m (affine scale ratio 1.01). The outer river sketch (Basirih, Mantuil, the Martapura east of Sungai Lulut) has no fixed feature and stays 100-400 m off; it was not used and not forced.",
  "keep": [
   [
    [
@@ -25,58 +24,146 @@
  "cut": [],
  "gcp": [
   {
-   "name": "Fort Tatas, river at Jalan Veteran",
+   "name": "Kuin Selatan canal (Jalan Belitung) mouth at the Barito bank",
    "px": [
-    2620,
-    2490
+    1462,
+    1598
    ],
    "lonlat": [
-    114.5938,
-    -3.3201
+    114.56924,
+    -3.29792
    ]
   },
   {
-   "name": "Kuin and Alalak channel junction",
+   "name": "Sungai Kuin, Sungai Pageran junction",
    "px": [
-    1455,
-    1375
+    1947,
+    1437
    ],
    "lonlat": [
-    114.5692,
-    -3.2939
+    114.58055,
+    -3.29525
    ]
   },
   {
-   "name": "Alalak loop bottom",
+   "name": "Alalak channel, Sungai Panggang creek mouth",
    "px": [
-    1710,
-    655
+    1282,
+    576
    ],
    "lonlat": [
-    114.5773,
-    -3.2761
+    114.56662,
+    -3.27437
    ]
   },
   {
-   "name": "Sungai Lulut",
+   "name": "Kuin Utara corner, Sungai Sigaling junction",
    "px": [
-    3950,
-    2350
+    1450,
+    1293
    ],
    "lonlat": [
-    114.6259,
-    -3.3186
+    114.56953,
+    -3.29115
    ]
   },
   {
-   "name": "Martapura bend at Benua Anyar bridge",
+   "name": "Fort Tatas moat (Sungai Tatas), Teluk Dalam canal junction",
    "px": [
-    3260,
-    1740
+    2428,
+    2463
    ],
    "lonlat": [
-    114.6092,
-    -3.3042
+    114.58958,
+    -3.31923
+   ]
+  },
+  {
+   "name": "Road junction south-east of Fort Tatas (Jalan Lambung Mangkurat, Jalan Sudirman)",
+   "px": [
+    2497,
+    2500
+   ],
+   "lonlat": [
+    114.59146,
+    -3.32025
+   ]
+  },
+  {
+   "name": "Kertak Baru road junction (Jalan Haryono MT, Jalan Anang Adenansi)",
+   "px": [
+    2393,
+    2648
+   ],
+   "lonlat": [
+    114.58899,
+    -3.32349
+   ]
+  },
+  {
+   "name": "Teluk Dalam canal, west end at the Barito bank road",
+   "px": [
+    1183,
+    2788
+   ],
+   "lonlat": [
+    114.56105,
+    -3.32514
+   ]
+  },
+  {
+   "name": "Jalan Veteran at the Martapura, Sungai Lulut mouth",
+   "px": [
+    3988,
+    2366
+   ],
+   "lonlat": [
+    114.62544,
+    -3.31948
+   ]
+  },
+  {
+   "name": "Sungai Kelayan mouth",
+   "px": [
+    2725,
+    2862
+   ],
+   "lonlat": [
+    114.59567,
+    -3.32852
+   ]
+  },
+  {
+   "name": "Pasar Lama, Jalan Belitung road junction west of the bridge",
+   "px": [
+    2568,
+    2128
+   ],
+   "lonlat": [
+    114.59384,
+    -3.31187
+   ]
+  },
+  {
+   "name": "Sungai Bagau mouth on the Martapura, Pekauman",
+   "px": [
+    2429,
+    3524
+   ],
+   "lonlat": [
+    114.58831,
+    -3.34369
+   ]
+  },
+  {
+   "name": "Sungai Andai mouth, Banua Anyar",
+   "px": [
+    3300,
+    1753
+   ],
+   "lonlat": [
+    114.61135,
+    -3.30417
    ]
   }
  ]

@@ -1,12 +1,25 @@
 {
  "file": "data/iiif/mdn-1913.jpg, from scripts/fetch_commons.py (Wikimedia Commons thumb 3840 px, BnF btv1b531213693)",
- "note": "Matched to OpenStreetMap: Esplanade (Lapangan Merdeka), Istana Maimun, Masjid Raya, Deli Mij. hospital.",
- "method": "polynomial",
+ "note": "18 control points matched to OpenStreetMap by eye: road junctions, railway level crossings (Belawan, Besitang, Tebing Tinggi and Deli Tua lines), estate-road corners and Istana Maimun, spread over all four mounted panels. The scan shows the sheet cut into four panels with seam gaps of about 10 px (14 m) at x 1920 and y 2365, which a single Helmert fit cannot remove. The legend corner (north-east) has no usable feature.",
  "gcp": [
-  {"name": "esplanade (lapangan merdeka) centre", "px": [1720, 2735], "lonlat": [98.67872, 3.5906]},
-  {"name": "paleis v/d sultan (istana maimun)", "px": [2149, 3900], "lonlat": [98.68374, 3.57525]},
-  {"name": "moskee v/d sultan (masjid raya)", "px": [2430, 3905], "lonlat": [98.68748, 3.57514]},
-  {"name": "hospitaal der deli mij.", "px": [1310, 2150], "lonlat": [98.672, 3.5994]}
+  {"name": "nienhuysweg x kesawan (jl pulau pinang x jl balai kota)", "px": [1736.0, 2864.0], "lonlat": [98.67821, 3.58881]},
+  {"name": "deli maatschappijlaan x weg naar belawan (jl hm yamin x jl putri hijau)", "px": [1607.0, 2553.0], "lonlat": [98.67663, 3.59291]},
+  {"name": "paleis v/d sultan (istana maimun), centre of main building", "px": [2160.0, 3898.0], "lonlat": [98.68383, 3.57524]},
+  {"name": "railway level crossing south of station (jl pandu)", "px": [2133.0, 3402.0], "lonlat": [98.68338, 3.58182]},
+  {"name": "skipweg x weg naar bindjai (jl sekip x jl gatot subroto)", "px": [930.0, 2538.0], "lonlat": [98.6677, 3.59303]},
+  {"name": "road east of deli tua railway x estate road (jl sisingamangaraja x jl ir h juanda / jl halat)", "px": [2578.0, 4110.0], "lonlat": [98.6893, 3.57248]},
+  {"name": "tebing tinggi railway level crossing, pandau road (jl bakaran batu)", "px": [2997.0, 2977.0], "lonlat": [98.6949, 3.58734]},
+  {"name": "besitang railway x skip tram road (jl sekip)", "px": [463.0, 1890.0], "lonlat": [98.66142, 3.60148]},
+  {"name": "belawan railway x kampong dadap boundary road", "px": [1392.0, 813.0], "lonlat": [98.67366, 3.61565]},
+  {"name": "padang boelan road x road to androng (jl iskandar muda x jl jamin ginting / kapten pattimura)", "px": [398.0, 4183.0], "lonlat": [98.66075, 3.57152]},
+  {"name": "kota masoem estate road, south-east corner (jl halat x jl ismaliyah)", "px": [3375.0, 4130.0], "lonlat": [98.69985, 3.57223]},
+  {"name": "kota masoem estate road junction, spot height 22.6 (jl amaliun x jl ismaliyah)", "px": [3387.0, 3828.0], "lonlat": [98.70002, 3.57613]},
+  {"name": "kampong doerianweg x serdangweg (jl hm said x jl hm yamin)", "px": [2250.0, 2312.0], "lonlat": [98.68507, 3.59608]},
+  {"name": "besitang railway level crossing, weg naar belawan (jl putri hijau)", "px": [1358.0, 1938.0], "lonlat": [98.67323, 3.60094]},
+  {"name": "weg naar belawan x estate road, spot height 17.1 (jl yos sudarso x jl budi kemasyarakatan)", "px": [1162.0, 405.0], "lonlat": [98.67071, 3.62098]},
+  {"name": "paleisweg x road to mosque, spot height 24.4 (jl brigjen katamso x jl mesjid raya)", "px": [2233.0, 3882.0], "lonlat": [98.68486, 3.57546]},
+  {"name": "deli tua railway x straight estate road medan 13 (jl ir h juanda)", "px": [2408.0, 4106.0], "lonlat": [98.687, 3.57253]},
+  {"name": "serdangweg bend at soengai kera, spot height 19.2 (jl hm yamin x jl perintis kemerdekaan / jl mabar)", "px": [2770.0, 2123.0], "lonlat": [98.69176, 3.59857]}
  ],
  "keep": [[[272, 272], [3560, 272], [3560, 4472], [272, 4472]]],
  "cut": [[[2780, 440], [3530, 440], [3530, 1345], [2780, 1345]]]

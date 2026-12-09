@@ -1,0 +1,193 @@
+{
+ "file": "data/iiif/smg-1909.jpg, Leiden University Libraries IIIF (hdl 1887.1/item:812923), 5152 x 5951",
+ "note": "Own control points replace the 9 Allmaps points (Helmert 59 m, maximum 154 m); the Allmaps mask is kept. 17 points: eight of the Allmaps points, each checked against OpenStreetMap on enlarged crops and four of them re-measured, and nine new ones. One Allmaps point was removed: the railway crossing of the Banjir Kanal Timur, because the line east of the town was moved about 150 m south when Tawang station was built in 1914, so the crossing on the sheet is not the present one. Points are road junctions of the old town and of the villages east of it, the Kaligawe road, two bridges over the Banjir Kanal Barat and two places where village roads meet the railway to Solo. Helmert fit, 1 px = 2.12 m, RMSE 18.0 m, maximum 36.1 m, leave-one-out 20.5 m, about 0.7 mm at 1:25,000; the residuals show no pattern, so no affine stretch is needed (scale ratio 1.007). The largest residual is the junction Jl. Kakap x Jl. Layur, drawn in a generalised way in the dense old town. A8 is a lane crossing taken over from Allmaps that could not be checked independently. No control north of the old town: the coast, harbour and fish ponds have changed, and the sea covers the north-west of the sheet.",
+ "gcp": [
+  {
+   "name": "A0 Jl. Kakap x Jl. Layur, west of Kali Semarang (Allmaps point, re-measured)",
+   "px": [
+    1909,
+    2870
+   ],
+   "lonlat": [
+    110.42142,
+    -6.96444
+   ]
+  },
+  {
+   "name": "A1 step in the north-south village road at Widuri = Jl. Widuri Baru (Allmaps point, re-measured)",
+   "px": [
+    4361,
+    3294
+   ],
+   "lonlat": [
+    110.46864,
+    -6.97273
+   ]
+  },
+  {
+   "name": "A3 Jl. Dr. Cipto x road to Pedurungan (Jl. Brigjen Katamso) at Bangkong (Allmaps point)",
+   "px": [
+    2567,
+    4459
+   ],
+   "lonlat": [
+    110.4339,
+    -6.99504
+   ]
+  },
+  {
+   "name": "A4 crossroads at Depok, spot height 7 = Jl. Syuhada Raya (Allmaps point)",
+   "px": [
+    4229,
+    4446
+   ],
+   "lonlat": [
+    110.4657,
+    -6.99475
+   ]
+  },
+  {
+   "name": "A5 Kaligawe road x stream at Klajaran = Jl. Raya Kaligawe x Kali Sringin Lama (Allmaps point, re-measured)",
+   "px": [
+    4488,
+    2368
+   ],
+   "lonlat": [
+    110.47062,
+    -6.95498
+   ]
+  },
+  {
+   "name": "A6 Jl. Dr. Cipto x Jl. Bugangan (Allmaps point)",
+   "px": [
+    2625,
+    3468
+   ],
+   "lonlat": [
+    110.43499,
+    -6.97606
+   ]
+  },
+  {
+   "name": "A7 bridge over the Banjir Kanal Barat at Simongan = Jl. Suyudono (Allmaps point, re-measured)",
+   "px": [
+    925,
+    4236
+   ],
+   "lonlat": [
+    110.4024,
+    -6.9909
+   ]
+  },
+  {
+   "name": "A8 lane crossing in Bojong Magersari (Allmaps point, not verified)",
+   "px": [
+    1001,
+    3883
+   ],
+   "lonlat": [
+    110.40385,
+    -6.98414
+   ]
+  },
+  {
+   "name": "C Pandanaran road x road from the north (Jl. Gajah Mada) = Simpang Lima, intersection of the two road axes",
+   "px": [
+    1999,
+    4202
+   ],
+   "lonlat": [
+    110.423,
+    -6.99014
+   ]
+  },
+  {
+   "name": "F five-way junction, spot height 5 = Jl. Medoho Raya x Jl. Tlogosari Raya x Jl. Soekarno-Hatta",
+   "px": [
+    3823,
+    4247
+   ],
+   "lonlat": [
+    110.45795,
+    -6.99095
+   ]
+  },
+  {
+   "name": "E Kaligawe road x road south to Gebanganom",
+   "px": [
+    4367,
+    2397
+   ],
+   "lonlat": [
+    110.46828,
+    -6.95554
+   ]
+  },
+  {
+   "name": "Q1 crossroads at Pancing, spot height 8 = Jl. Wolter Monginsidi",
+   "px": [
+    4604,
+    4531
+   ],
+   "lonlat": [
+    110.47302,
+    -6.99652
+   ]
+  },
+  {
+   "name": "Q2 village road meeting the road along the railway at Gugen Kulon = Jl. Bugen Paloman x Jl. Muktiharjo Raya",
+   "px": [
+    4285,
+    3483
+   ],
+   "lonlat": [
+    110.46709,
+    -6.97645
+   ]
+  },
+  {
+   "name": "Q3 village road reaching the railway south-east of Karangtinjar Lor = Jl. Muktiharjo Dalam IV at the railway",
+   "px": [
+    3950,
+    3210
+   ],
+   "lonlat": [
+    110.46043,
+    -6.97106
+   ]
+  },
+  {
+   "name": "Q4 Mataram road (Jl. M.T. Haryono) x canal and road from the west (Jl. Mayjend Sutoyo)",
+   "px": [
+    2443,
+    3965
+   ],
+   "lonlat": [
+    110.43163,
+    -6.98553
+   ]
+  },
+  {
+   "name": "W1 railway bridge over the Banjir Kanal Barat (line to Cirebon)",
+   "px": [
+    877,
+    3542
+   ],
+   "lonlat": [
+    110.40149,
+    -6.9775
+   ]
+  },
+  {
+   "name": "Q8 road junction at spot height 10 west of Simongan = bend of Jl. Pamularsih",
+   "px": [
+    749,
+    4316
+   ],
+   "lonlat": [
+    110.39892,
+    -6.99243
+   ]
+  }
+ ]
+}
