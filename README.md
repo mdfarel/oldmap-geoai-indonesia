@@ -145,9 +145,11 @@ Kupang 1912 diikat ke grid tercetak lalu digeser ke fitur darat; selisihnya terh
 pertokoan, tegalan, perairan), menjadikannya poligon, dan membawanya ke koordinat bumi dengan transformasi yang sama
 dengan ubinnya. Hasilnya ada di `data/extract/<lapisan>/` sebagai GeoJSON per kelas dan `summary.json`. Kelas yang
 digambar dengan simbol dibaca lewat `SYMBOLS`: simbolnya dicari (pohon kelapa dengan pencocokan templat, lahan basah
-sebagai garis putus pendek), lalu kerapatannya dihaluskan menjadi zona. Baru Padang 1915 yang punya zona simbol;
-pindaian Makassar 1916 dan Medan 1913 terlalu kasar (simbol hanya 7 sampai 9 piksel) sehingga hasilnya tidak layak.
-Sawah (arsir halus), rumbia, dan bambu belum dibaca.
+sebagai garis putus pendek), lalu kerapatannya dihaluskan menjadi zona. Simbol sekecil itu butuh pindaian yang tajam: bila `data/iiif/<lapis>.full.jpg` ada (`scripts/fetch_full.py`, resolusi
+penuh dari layanan IIIF), ekstraksi membaca berkas itu dan menskalakan titik kontrolnya. Padang 1915 dan Makassar 1916
+punya zona simbol. Di Makassar, sawah dan rawa dicetak sebagai arsir halus, sehingga dibaca dari rona kertas dan arah
+teksturnya (arsir sawah dua arah, garis rawa satu arah); cakupan sawahnya masih berlubang di tempat arsirnya pucat.
+Medan 1913 tidak punya sumber IIIF yang lebih tajam. Rumbia, bambu, dan kuburan belum dibaca.
 
 ## Lisensi
 

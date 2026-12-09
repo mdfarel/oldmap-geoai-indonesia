@@ -2,12 +2,30 @@
  "layer": "mks-1916",
  "fit": "helmert",
  "rmse_m": 11.7,
- "m_per_px": 0.96,
+ "m_per_px": 0.43,
  "classes": {
   "kampung": {
    "label": "Kampung (Kampoeng)",
-   "poligon": 190,
-   "luas_ha": 458.98
+   "poligon": 281,
+   "luas_ha": 450.31
+  },
+  "kebun_kelapa": {
+   "label": "Lahan berpohon kelapa (Klappertuin)",
+   "poligon": 125,
+   "luas_ha": 283.54,
+   "simbol": 3212
+  },
+  "rawa": {
+   "label": "Rawa (Moeras)",
+   "poligon": 6,
+   "luas_ha": 3.74,
+   "simbol": 0
+  },
+  "sawah": {
+   "label": "Sawah",
+   "poligon": 31,
+   "luas_ha": 238.04,
+   "simbol": 0
   }
  }
 }

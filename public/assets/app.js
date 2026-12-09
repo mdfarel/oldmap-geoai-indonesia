@@ -106,8 +106,8 @@
     m.addLayer({ id: "old", type: "raster", source: "old", paint: { "raster-fade-duration": 150 } }, firstSymbol(m));
   }
   /* land use read off the old sheet itself (scripts/extract_landuse.py), drawn on both maps so it can be held against today */
-  var LU = { bangunan_batu: "#b3261e", bangunan_kayu: "#d99a1c", blok_pertokoan: "#cf6f8c", kampung: "#5f8f3e", perairan: "#3f7fb5", kebun_kelapa: "#2f8f7a", lahan_basah: "#7fb2d9" };
-  var LU_ZONE = ["kebun_kelapa", "lahan_basah"];   // read from scattered symbols: a soft zone, not a traced outline
+  var LU = { bangunan_batu: "#b3261e", bangunan_kayu: "#d99a1c", blok_pertokoan: "#cf6f8c", kampung: "#5f8f3e", perairan: "#3f7fb5", kebun_kelapa: "#2f8f7a", lahan_basah: "#7fb2d9", rawa: "#7fb2d9", sawah: "#c9b23a" };
+  var LU_ZONE = ["kebun_kelapa", "lahan_basah", "rawa", "sawah"];   // read from scattered symbols: a soft zone, not a traced outline
   function luLayer() { var a = S.byId[S.a], b = S.byId[S.b]; return a && a.landuse ? a : b && b.landuse ? b : null; }
   function setLanduse(m) {
     if (!m.__ready) return;
