@@ -26,8 +26,8 @@
   },
   "perairan": {
    "label": "Laut, sungai, kanal (isian biru)",
-   "poligon": 33,
-   "luas_ha": 65.1
+   "poligon": 34,
+   "luas_ha": 64.71
   },
   "kebun_kelapa": {
    "label": "Lahan berpohon kelapa (Klapperboomen)",
@@ -37,8 +37,8 @@
   },
   "lahan_basah": {
    "label": "Lahan basah (Drasland)",
-   "poligon": 29,
-   "luas_ha": 41.04,
+   "poligon": 28,
+   "luas_ha": 41.95,
    "simbol": 783
   }
  }

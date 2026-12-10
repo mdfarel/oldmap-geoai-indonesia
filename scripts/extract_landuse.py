@@ -30,7 +30,8 @@ RULES = {"pdg-1915": {
     "kampung":        {"label": "Kampung (Kampoeng)", "min": 400, "rule": lambda r, g, b: (g - b > 28) & (r < 175) & (abs(r - g) < 18) & (g > 100)},
     # the blue fill is pale and the paper tone drifts across the scan, so a fixed colour cut catches the sea in one corner and
     # misses the river in another: "local" rules get d = (r - b) minus the paper's own r - b around that spot
-    "perairan":       {"label": "Laut, sungai, kanal (isian biru)", "min": 300, "local": lambda r, g, b, d: (d < -12) & (np.minimum(np.minimum(r, g), b) > 135)},
+    "perairan":       {"label": "Laut, sungai, kanal (isian biru)", "min": 300, "local": lambda r, g, b, d: (d < -12) & (np.minimum(np.minimum(r, g), b) > 135),
+                       "marsh": "lahan_basah"},   # blue fill strewn with reed symbols is marsh, not open water: that part moves to this zone class
 },
 "mdn-1913": {
     "bangunan_batu":  {"label": "Bangunan batu (Steenen gebouwen)", "min": 40, "open": 1, "rule": lambda r, g, b: (r - g > 50) & (r - b > 80) & (r > 180)},
@@ -142,6 +143,7 @@ def main(lid, preview=None):
         return np.degrees(X / R), np.degrees(2 * np.arctan(np.exp(Y / R)) - np.pi / 2)
     os.makedirs(f"data/extract/{lid}", exist_ok=True); summary = {"layer": lid, "fit": rep["fit"], "rmse_m": rep["rmse_m"], "m_per_px": mpp, "classes": {}}
     prev = np.asarray(im).copy() // 3 + 170 if preview else None; TINT = {"bangunan_batu": (200, 0, 0), "bangunan_kayu": (225, 150, 0), "blok_pertokoan": (230, 90, 140), "kampung": (60, 150, 40), "perairan": (40, 110, 220), "kebun_kelapa": (0, 150, 130), "lahan_basah": (90, 150, 230), "rawa": (90, 150, 230), "sawah": (200, 190, 40)}
+    moved = {}
     for k, (cid, c) in enumerate(RULES[lid].items()):
         if "local" in c:
             i = (r - b).astype(np.float32); sm = ndi.zoom(i, 1 / 24, order=1); bg = ndi.percentile_filter(sm, 60, size=41)   # paper tone over about 1,000 px
@@ -151,6 +153,12 @@ def main(lid, preview=None):
         lab, n = ndi.label(mask); px = ndi.sum(mask, lab, range(1, n + 1)); keep = np.flatnonzero(px * mpp * mpp >= c["min"]) + 1
         mask = np.isin(lab, keep)
         if c["min"] >= 150: mask = ndi.binary_fill_holes(ndi.binary_closing(mask, iterations=4)) if cid != "perairan" else ndi.binary_closing(mask, iterations=4)
+        if "marsh" in c:   # open water carries no symbols; where dark ink is dense well inside the fill, the sheet means marsh
+            inner = ndi.binary_erosion(ndi.binary_fill_holes(mask), iterations=5); inkm = (np.asarray(im).max(2) < 120) & inner
+            dens = ndi.gaussian_filter(inkm.astype(np.float32), 30) / (ndi.gaussian_filter(inner.astype(np.float32), 30) + 1e-3)
+            wet = ndi.binary_opening(inner & (dens > 0.03), iterations=30); wet = ndi.binary_dilation(wet, iterations=34) & ndi.binary_fill_holes(mask)   # wide fields only: channels with a name printed in them stay water
+            lab, n = ndi.label(wet); px = ndi.sum(wet, lab, range(1, n + 1)); wet = np.isin(lab, np.flatnonzero(px * mpp * mpp >= 5000) + 1)
+            moved[c["marsh"]] = wet; mask &= ~wet; print(f"{cid:16} {wet.sum() * mpp * mpp / 1e4:.2f} ha isian biru bersimbol dipindah ke {c['marsh']}")
         feats = []
         for geom, v in features.shapes(mask.astype(np.uint8), mask=mask):
             s = shape(geom).simplify(1.5)
@@ -179,6 +187,7 @@ def main(lid, preview=None):
                 zones["tex8"] = [ndi.gaussian_filter(blk(ex), 2), ndi.gaussian_filter(blk(ey), 2)]; del ex, ey, gch
             zm = c["rule"](*zones["rgb8"]) & c["tex"](*zones["tex8"])
             zm = ndi.binary_closing(ndi.binary_opening(zm, iterations=2), iterations=3) & (blk(face.astype(np.float32)) > 0.5); pts = []
+        if cid in moved: zm = zm | (blk(moved[cid].astype(np.float32)) > 0.5)
         zones[cid] = zm; feats = []
         for geom, v in features.shapes(zm.astype(np.uint8), mask=zm):
             sh = shp_transform(lambda x, y, z=None: (np.asarray(x) * K, np.asarray(y) * K), shape(geom)).simplify(K)
