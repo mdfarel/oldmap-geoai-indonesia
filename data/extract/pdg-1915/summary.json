@@ -26,8 +26,8 @@
   },
   "perairan": {
    "label": "Laut, sungai, kanal (isian biru)",
-   "poligon": 22,
-   "luas_ha": 20.32
+   "poligon": 33,
+   "luas_ha": 65.1
   },
   "kebun_kelapa": {
    "label": "Lahan berpohon kelapa (Klapperboomen)",

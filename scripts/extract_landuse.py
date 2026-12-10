@@ -28,7 +28,9 @@ RULES = {"pdg-1915": {
     "bangunan_kayu":  {"label": "Bangunan kayu dan bambu (Houten- en bamboe huizen)", "min": 12, "rule": lambda r, g, b: (r - b > 95) & (r - g < 60) & (g > 150)},
     "blok_pertokoan": {"label": "Blok bangunan batu rapat (Kampung Cina, pasar)", "min": 150, "rule": lambda r, g, b: (r - g > 35) & (r - g < 85) & (r - b > 55) & (r - b < 110) & (r > 195)},
     "kampung":        {"label": "Kampung (Kampoeng)", "min": 400, "rule": lambda r, g, b: (g - b > 28) & (r < 175) & (abs(r - g) < 18) & (g > 100)},
-    "perairan":       {"label": "Laut, sungai, kanal (isian biru)", "min": 300, "rule": lambda r, g, b: (r - b < 14) & (np.minimum(np.minimum(r, g), b) > 135) & (r < 200)},
+    # the blue fill is pale and the paper tone drifts across the scan, so a fixed colour cut catches the sea in one corner and
+    # misses the river in another: "local" rules get d = (r - b) minus the paper's own r - b around that spot
+    "perairan":       {"label": "Laut, sungai, kanal (isian biru)", "min": 300, "local": lambda r, g, b, d: (d < -12) & (np.minimum(np.minimum(r, g), b) > 135)},
 },
 "mdn-1913": {
     "bangunan_batu":  {"label": "Bangunan batu (Steenen gebouwen)", "min": 40, "open": 1, "rule": lambda r, g, b: (r - g > 50) & (r - b > 80) & (r > 180)},
@@ -141,7 +143,10 @@ def main(lid, preview=None):
     os.makedirs(f"data/extract/{lid}", exist_ok=True); summary = {"layer": lid, "fit": rep["fit"], "rmse_m": rep["rmse_m"], "m_per_px": mpp, "classes": {}}
     prev = np.asarray(im).copy() // 3 + 170 if preview else None; TINT = {"bangunan_batu": (200, 0, 0), "bangunan_kayu": (225, 150, 0), "blok_pertokoan": (230, 90, 140), "kampung": (60, 150, 40), "perairan": (40, 110, 220), "kebun_kelapa": (0, 150, 130), "lahan_basah": (90, 150, 230), "rawa": (90, 150, 230), "sawah": (200, 190, 40)}
     for k, (cid, c) in enumerate(RULES[lid].items()):
-        mask = c["rule"](r, g, b) & face
+        if "local" in c:
+            i = (r - b).astype(np.float32); sm = ndi.zoom(i, 1 / 24, order=1); bg = ndi.percentile_filter(sm, 60, size=41)   # paper tone over about 1,000 px
+            mask = c["local"](r, g, b, i - ndi.zoom(bg, (H / bg.shape[0], W / bg.shape[1]), order=1)) & face
+        else: mask = c["rule"](r, g, b) & face
         mask = ndi.binary_closing(ndi.binary_opening(mask, iterations=c.get("open", 2)), iterations=2)
         lab, n = ndi.label(mask); px = ndi.sum(mask, lab, range(1, n + 1)); keep = np.flatnonzero(px * mpp * mpp >= c["min"]) + 1
         mask = np.isin(lab, keep)
