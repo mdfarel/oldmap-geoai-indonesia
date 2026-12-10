@@ -474,8 +474,26 @@
       if (on) { back = document.activeElement; m.hidden = false; m.setAttribute("data-open", ""); lockApp(true); setTimeout(function () { m.querySelector("[data-close]").focus({ preventScroll: true }); m.querySelector(".sheet").scrollTop = 0; }, 50); }
       else { m.hidden = true; m.removeAttribute("data-open"); lockApp(false); store.set("oldmap-intro", "1"); if (back && back.focus) back.focus(); }
     }
-    showIntro = function (first) { if (!first || !store.get("oldmap-intro")) open(true); };
-    $("#introOpen").addEventListener("click", function () { open(true); });
+    var tabs = [].slice.call(m.querySelectorAll("[role=tab]")), at = 0;
+    function step(k, focus) {
+      at = Math.max(0, Math.min(tabs.length - 1, k));
+      tabs.forEach(function (t, i) {
+        t.setAttribute("aria-selected", i === at ? "true" : "false"); t.tabIndex = i === at ? 0 : -1; t.classList.toggle("done", i < at);
+        $("#" + t.getAttribute("aria-controls")).hidden = i !== at;
+      });
+      $("#flow").style.setProperty("--at", at / (tabs.length - 1));
+      $("#flowPrev").disabled = at === 0; $("#flowNext").disabled = at === tabs.length - 1;
+      if (focus) tabs[at].focus();
+    }
+    tabs.forEach(function (t, i) { t.addEventListener("click", function () { step(i); }); });
+    $("#flow").addEventListener("keydown", function (ev) {
+      if (ev.key === "ArrowRight") step(at + 1, true); else if (ev.key === "ArrowLeft") step(at - 1, true);
+    });
+    $("#flowPrev").addEventListener("click", function () { step(at - 1); });
+    $("#flowNext").addEventListener("click", function () { step(at + 1); });
+    step(0);
+    showIntro = function (first) { if (!first || !store.get("oldmap-intro")) { step(0); open(true); } };
+    $("#introOpen").addEventListener("click", function () { step(0); open(true); });
     $("#introContact").addEventListener("click", function () { open(false); openNeed(); });
     m.addEventListener("click", function (ev) { if (ev.target === m || ev.target.closest("[data-close]")) open(false); });
     document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !m.hidden) open(false); });

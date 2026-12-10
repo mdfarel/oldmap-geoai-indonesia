@@ -237,9 +237,25 @@ button, select, input { font: inherit; color: inherit; }
   box-shadow: 0 0 0 1px var(--rule), 0 0 0 5px var(--surface), 0 0 0 6px var(--rule), 0 18px 48px rgba(20, 14, 8, .35); }
 .wide-sheet { max-width: 520px; }
 .intro .wide-sheet { max-width: 600px; }
-.how { margin: 0 0 4px; }
-.how dt { font-weight: 500; color: var(--text); margin: 0 0 2px; padding-top: 12px; border-top: 1px solid var(--line); }
-.how dd { margin: 0 0 12px; color: var(--muted); font-size: var(--t4); line-height: 1.5; }
+/* the intro flow: five steps on a rule, like the timeline; the rule fills up to the step in view */
+.flow { --at: 0; position: relative; display: grid; grid-template-columns: repeat(5, 1fr); margin: 4px 0 14px; }
+.flow::before, .flow::after { content: ""; position: absolute; top: 21px; left: 10%; height: 1px; background: var(--line); width: 80%; }
+.flow::after { background: var(--accent); width: calc(80% * var(--at)); transition: width .25s ease; }
+.flow button { position: relative; z-index: 1; display: grid; justify-items: center; gap: 6px; border: 0; background: none; padding: 0; cursor: pointer;
+  font: inherit; font-size: var(--t4); color: var(--muted); }
+.flow .dot { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--rule); background: var(--surface); color: var(--muted);
+  transition: background .2s, color .2s, border-color .2s; }
+.flow .dot svg { width: 22px; height: 22px; }
+.flow button:hover .dot, .flow .done .dot { color: var(--accent); border-color: var(--accent); }
+.flow [aria-selected="true"] { color: var(--text); font-weight: 500; }
+.flow [aria-selected="true"] .dot { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.flow button:focus-visible .dot { outline: 2px solid var(--accent); outline-offset: 2px; }
+.flow-body { min-height: 164px; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--r); }
+.flow-body h3 { font-size: var(--t2); font-weight: 500; margin: 0 0 6px; }
+.sheet .flow-body p { margin: 0; }
+.sheet .flow-nav { display: flex; justify-content: space-between; margin: 8px 0 14px; }
+@media (max-width: 760px) { .flow button { font-size: 12px; } .flow .dot { width: 38px; height: 38px; } .flow::before, .flow::after { top: 19px; } .flow-body { min-height: 196px; } }
+@media (prefers-reduced-motion: reduce) { .flow::after, .flow .dot { transition: none; } }
 .intro .note { margin: 0 0 16px; }
 .intro .actions { flex-wrap: wrap; }
 .about { margin-left: 12px; }
