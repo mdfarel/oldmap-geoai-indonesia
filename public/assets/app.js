@@ -421,7 +421,7 @@
     $("#gateMark").innerHTML = (window.OLDMAP_ICONS || {}).peta || "";
     function show(on) {
       if (on) { root.dataset.gate = "1"; g.setAttribute("data-open", ""); lockApp(true); setTimeout(function () { fE.email.focus(); }, 50); }
-      else { delete root.dataset.gate; g.removeAttribute("data-open"); lockApp(false); }
+      else { delete root.dataset.gate; g.removeAttribute("data-open"); lockApp(false); showIntro(true); }
     }
     function busy(form, on) { form.querySelector("[type=submit]").disabled = on; }
     function cooldown(sec) {
@@ -465,10 +465,30 @@
       if (r.status === 401) { store.set("oldmap-pass", ""); show(true); }
     });
   })();
-  (function give() {
-    var m = $("#give"), f = $("#giveForm"), done = $("#giveDone"), err = $("#giveErr"), back;
+  var openNeed = function () {}, showIntro = function () {};
+  /* the intro sheet: what the site is and how it is made, shown once after sign-in and again from "Tentang" */
+  (function intro() {
+    var m = $("#intro"), back;
+    $("#introMark").innerHTML = (window.OLDMAP_ICONS || {}).peta || "";
     function open(on) {
+      if (on) { back = document.activeElement; m.hidden = false; m.setAttribute("data-open", ""); lockApp(true); setTimeout(function () { m.querySelector("[data-close]").focus({ preventScroll: true }); m.querySelector(".sheet").scrollTop = 0; }, 50); }
+      else { m.hidden = true; m.removeAttribute("data-open"); lockApp(false); store.set("oldmap-intro", "1"); if (back && back.focus) back.focus(); }
+    }
+    showIntro = function (first) { if (!first || !store.get("oldmap-intro")) open(true); };
+    $("#introOpen").addEventListener("click", function () { open(true); });
+    $("#introContact").addEventListener("click", function () { open(false); openNeed(); });
+    m.addEventListener("click", function (ev) { if (ev.target === m || ev.target.closest("[data-close]")) open(false); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !m.hidden) open(false); });
+    if (store.get("oldmap-pass")) showIntro(true);   // signed in on an earlier visit, before this sheet existed
+  })();
+  (function give() {
+    var m = $("#give"), f = $("#giveForm"), done = $("#giveDone"), err = $("#giveErr"), back, need = false;
+    var T = $("#giveTitle"), P = $("#giveLead"), t0 = T.textContent, p0 = P.textContent;
+    function open(on, asNeed) {
       if (on) {
+        need = !!asNeed;   // the same form takes a map on offer or, from the intro sheet, a request for work
+        T.textContent = need ? "Ceritakan kebutuhan Anda" : t0;
+        P.textContent = need ? "Tuliskan peta atau arsip yang Anda punya dan apa yang ingin dicapai, misalnya georeferensi, digitasi tutupan lahan, atau inventarisasi koleksi. Tim GEOAI akan membalas lewat email." : p0;
         back = document.activeElement; m.hidden = false; m.setAttribute("data-open", ""); lockApp(true);
         f.hidden = false; done.hidden = true; err.textContent = "";
         if (!f.email.value) f.email.value = store.get("oldmap-email") || "";
@@ -477,6 +497,7 @@
       } else { m.hidden = true; m.removeAttribute("data-open"); lockApp(false); if (back) back.focus(); }
     }
     $("#giveOpen").addEventListener("click", function () { open(true); });
+    openNeed = function () { open(true, true); };
     m.addEventListener("click", function (ev) { if (ev.target === m || ev.target.closest("[data-close]")) open(false); });
     document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !m.hidden) open(false); });
     f.addEventListener("submit", function (ev) {
@@ -485,6 +506,7 @@
       if (!d.name) { err.textContent = "Nama perlu diisi."; f.name.focus(); return; }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)) { err.textContent = "Alamat email tidak valid."; f.email.focus(); return; }
       if (!d.city && !d.message) { err.textContent = "Isi kota atau ceritakan sedikit tentang peta yang Anda punya."; return; }
+      if (need) d.message = "[Kebutuhan layanan] " + d.message;
       d.pass = store.get("oldmap-pass") || "";
       var b = f.querySelector("[type=submit]"); b.disabled = true;
       api("/api/contribute", d).then(function (r) {

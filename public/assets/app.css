@@ -236,6 +236,13 @@ button, select, input { font: inherit; color: inherit; }
   background: var(--surface) var(--paper); border-radius: var(--r);
   box-shadow: 0 0 0 1px var(--rule), 0 0 0 5px var(--surface), 0 0 0 6px var(--rule), 0 18px 48px rgba(20, 14, 8, .35); }
 .wide-sheet { max-width: 520px; }
+.intro .wide-sheet { max-width: 600px; }
+.how { margin: 0 0 4px; }
+.how dt { font-weight: 500; color: var(--text); margin: 0 0 2px; padding-top: 12px; border-top: 1px solid var(--line); }
+.how dd { margin: 0 0 12px; color: var(--muted); font-size: var(--t4); line-height: 1.5; }
+.intro .note { margin: 0 0 16px; }
+.intro .actions { flex-wrap: wrap; }
+.about { margin-left: 12px; }
 .sheet-brand { display: flex; align-items: center; gap: 8px; font-weight: 500; margin-bottom: 18px; }
 .sheet-brand .mark { width: 24px; height: 24px; }
 .sheet h2 { font-size: var(--t1); font-weight: 500; line-height: 1.2; margin: 0 0 10px; }

@@ -33,7 +33,7 @@
 <link rel="preload" href="/fonts/ebgaramond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 <link rel="stylesheet" href="/vendor/maplibre-gl.css">
-<link rel="stylesheet" href="/assets/app.css?v=202612101013">
+<link rel="stylesheet" href="/assets/app.css?v=202612101019">
 <script>
   (function () {
     var t = "auto"; try { t = localStorage.getItem("oldmap-theme") || "auto"; } catch (e) {}
@@ -65,6 +65,7 @@
     <div class="cta">
       <p>Punya dokumen peta lama dan ingin ikut menambahkannya?</p>
       <button type="button" class="btn" id="giveOpen">Kirim peta</button>
+      <button type="button" class="link about" id="introOpen">Tentang</button>
     </div>
   </aside>
 
@@ -140,11 +141,29 @@
   </div>
 </div>
 
+<div class="modal intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle" hidden>
+  <div class="sheet wide-sheet">
+    <div class="sheet-brand"><span class="mark" id="introMark" aria-hidden="true"></span><span>Peta Lama</span></div>
+    <h2 id="introTitle">Peta kuno kota-kota Indonesia, tepat di atas peta hari ini</h2>
+    <p>Peta Lama menumpangkan peta kota dari tahun 1600-an sampai 1940-an di atas citra satelit terbaru, supaya perubahan sebuah kota bisa dilihat di tempat yang sama. Platform ini dibuat GEOAI dan dikerjakan dengan bantuan AI.</p>
+    <dl class="how">
+      <dt>Proyeksi</dt>
+      <dd>Agen AI mencari titik yang masih bisa dikenali di setiap lembar, misalnya simpang jalan, jembatan, dan sudut bangunan lama, lalu mencocokkannya dengan posisinya sekarang. Lembar hanya digeser, diputar, dan diskalakan secara seragam, sehingga bentuk aslinya tidak ikut melar. Galat setiap lembar kami ukur dan tampilkan apa adanya.</dd>
+      <dt>Klasifikasi</dt>
+      <dd>Warna cetak dan simbol di peta dibaca komputer menjadi tutupan lahan: bangunan, kampung, perairan, sawah, rawa, dan kebun kelapa. Hasilnya adalah lanskap kota pada tahun peta itu dibuat, yang bisa dibandingkan dengan keadaan sekarang.</dd>
+      <dt>Peta dengan koordinat lokal atau tidak diketahui</dt>
+      <dd>Banyak peta lama memakai sistem koordinat setempat, atau tidak mencantumkan koordinat sama sekali. Kami bisa mengenali acuannya, menginventarisasi lembar demi lembar, lalu mengikatnya ke koordinat bumi yang dipakai sekarang.</dd>
+    </dl>
+    <p class="note">Punya koleksi peta lama, arsip kota, atau peta kerja yang perlu dipetakan ulang? Ceritakan kebutuhan Anda kepada kami.</p>
+    <div class="actions"><button type="button" class="btn ghost" data-close>Mulai menjelajah</button><button type="button" class="btn" id="introContact">Hubungi GEOAI</button></div>
+  </div>
+</div>
+
 <div class="modal give" id="give" role="dialog" aria-modal="true" aria-labelledby="giveTitle" hidden>
   <div class="sheet wide-sheet">
     <h2 id="giveTitle">Kirim peta lama</h2>
     <form id="giveForm" novalidate>
-      <p>Punya peta lama, foto udara, atau dokumen kota yang belum ada di sini? Ceritakan kepada kami, dan tim GEOAI akan menghubungi Anda.</p>
+      <p id="giveLead">Punya peta lama, foto udara, atau dokumen kota yang belum ada di sini? Ceritakan kepada kami, dan tim GEOAI akan menghubungi Anda.</p>
       <div class="grid2">
         <label class="field"><span>Nama</span><input name="name" autocomplete="name" required></label>
         <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
@@ -168,6 +187,6 @@
 
 <script src="/vendor/maplibre-gl.js"></script>
 <script src="/assets/icons.js"></script>
-<script src="/assets/app.js?v=202612101013"></script>
+<script src="/assets/app.js?v=202612101019"></script>
 </body>
 </html>
