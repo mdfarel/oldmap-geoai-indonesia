@@ -259,6 +259,18 @@ button, select, input { font: inherit; color: inherit; }
 .intro .note { margin: 0 0 16px; }
 .intro .actions { flex-wrap: wrap; }
 .about { margin-left: 12px; }
+/* first visit: welcome flow and sign-in share one sheet */
+.gate .ask { display: none; }
+.gate.welcome .sheet { max-width: 600px; }
+.gate.welcome .flow-nav { display: none; }
+.gate.welcome .flow-body { min-height: 150px; margin-bottom: 18px; }
+.gate.welcome #gateTitle { font-size: var(--t2); margin-bottom: 6px; padding-top: 16px; border-top: 3px double var(--line); }
+.gate.welcome .ask { display: block; margin-top: 8px; padding-top: 0; border-top: 0; }
+.gate.welcome form { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; align-items: end; }
+.gate.welcome form[hidden] { display: none; }
+.gate.welcome form > p { grid-column: 1 / -1; margin-bottom: 10px; }
+.gate.welcome form .btn.wide { width: auto; margin-bottom: 14px; }
+@media (max-width: 760px) { .gate.welcome #introCore > p { display: none; } .gate.welcome .sheet h2#introTitle { margin-bottom: 16px; } .gate.welcome .flow-body { min-height: 178px; } .gate.welcome form { grid-template-columns: 1fr; } .gate.welcome form .btn.wide { width: 100%; } }
 .sheet-brand { display: flex; align-items: center; gap: 8px; font-weight: 500; margin-bottom: 18px; }
 .sheet-brand .mark { width: 24px; height: 24px; }
 .sheet h2 { font-size: var(--t1); font-weight: 500; line-height: 1.2; margin: 0 0 10px; }

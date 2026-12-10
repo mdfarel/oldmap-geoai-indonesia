@@ -420,8 +420,16 @@
     var root = document.documentElement, g = $("#gate"), fE = $("#gateEmail"), fC = $("#gateCode"), err = $("#gateErr"), email = "", timer;
     $("#gateMark").innerHTML = (window.OLDMAP_ICONS || {}).peta || "";
     function show(on) {
-      if (on) { root.dataset.gate = "1"; g.setAttribute("data-open", ""); lockApp(true); setTimeout(function () { fE.email.focus(); }, 50); }
-      else { delete root.dataset.gate; g.removeAttribute("data-open"); lockApp(false); showIntro(true); }
+      /* a first visit gets one sheet: the welcome flow sits above the sign-in form, and goes back to its own sheet ("Tentang") afterwards */
+      var core = $("#introCore");
+      if (on) {
+        root.dataset.gate = "1"; g.setAttribute("data-open", ""); lockApp(true);
+        if (!store.get("oldmap-intro")) { $("#gateIntro").appendChild(core); g.classList.add("welcome"); }
+        else setTimeout(function () { fE.email.focus(); }, 50);
+      } else {
+        if (g.classList.contains("welcome")) { var sh = $("#intro .sheet"); sh.insertBefore(core, sh.querySelector(".note")); g.classList.remove("welcome"); store.set("oldmap-intro", "1"); }
+        delete root.dataset.gate; g.removeAttribute("data-open"); lockApp(false); showIntro(true);
+      }
     }
     function busy(form, on) { form.querySelector("[type=submit]").disabled = on; }
     function cooldown(sec) {
@@ -457,6 +465,7 @@
         store.set("oldmap-pass", r.pass); store.set("oldmap-email", r.email); show(false);
       });
     });
+    $("#gateContact").addEventListener("click", function () { openNeed(); });
     $("#gateResend").addEventListener("click", function () { if (email) send(email); });
     $("#gateBack").addEventListener("click", function () { err.textContent = ""; fC.hidden = true; fE.hidden = false; fE.email.value = email; fE.email.focus(); });
     var pass = store.get("oldmap-pass");
@@ -474,7 +483,7 @@
       if (on) { back = document.activeElement; m.hidden = false; m.setAttribute("data-open", ""); lockApp(true); setTimeout(function () { m.querySelector("[data-close]").focus({ preventScroll: true }); m.querySelector(".sheet").scrollTop = 0; }, 50); }
       else { m.hidden = true; m.removeAttribute("data-open"); lockApp(false); store.set("oldmap-intro", "1"); if (back && back.focus) back.focus(); }
     }
-    var tabs = [].slice.call(m.querySelectorAll("[role=tab]")), at = 0;
+    var tabs = [].slice.call($("#introCore").querySelectorAll("[role=tab]")), at = 0;   // the flow may be sitting in the sign-in sheet at this point
     function step(k, focus) {
       at = Math.max(0, Math.min(tabs.length - 1, k));
       tabs.forEach(function (t, i) {
