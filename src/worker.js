@@ -9,6 +9,7 @@ const CODE_TTL = 10 * 60 * 1000;          // a code is valid for 10 minutes
 const RESEND_AFTER = 60 * 1000;           // one new code per email per minute
 const MAX_TRIES = 5;                      // wrong guesses before the code is burned
 const SENDS_PER_IP_HOUR = 8;
+const VISITOR_TTL = 730 * 24 * 3600 * 1000; // visitor rows unused for 24 months are deleted (see /privasi/)
 const PASS_TTL = 365 * 24 * 3600 * 1000;  // a signed-in browser stays signed in for a year
 
 const enc = new TextEncoder();
@@ -169,5 +170,17 @@ export default {
       return fail("Tidak ditemukan.", 404);
     }
     return new Response("Halaman tidak ditemukan.", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
+  },
+  // daily: drop visitors with no visit for 24 months, as promised on /privasi/, plus stale codes and rate-limit rows
+  async scheduled(event, env) {
+    const now = Date.now(), cutoff = now - VISITOR_TTL;
+    try {
+      const r = await env.DB.batch([
+        env.DB.prepare("DELETE FROM visitors WHERE last_seen < ? AND blocked_at IS NULL").bind(cutoff),
+        env.DB.prepare("DELETE FROM codes WHERE expires < ?").bind(now - 86400e3),
+        env.DB.prepare("DELETE FROM sends WHERE at < ?").bind(now - 86400e3),
+      ]);
+      console.log("cleanup", r.map((x) => x.meta.changes).join(" "));
+    } catch (e) { console.error("cleanup", e && e.message); throw e; }
   },
 };

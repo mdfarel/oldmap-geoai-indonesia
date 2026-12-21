@@ -12,5 +12,7 @@
   // sign-in codes and contribution notices go out through Cloudflare Email Sending on oldmap.geoai.id
   "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["noreply@oldmap.geoai.id"] }],
   "vars": { "MAIL_FROM": "noreply@oldmap.geoai.id", "MAIL_REPLY_TO": "email@geoai.id", "NOTIFY_TO": "email@geoai.id" },
+  // daily clean-up: visitor rows unused for 24 months (promised on /privasi/), expired codes, old rate-limit rows
+  "triggers": { "crons": ["17 19 * * *"] },
   "observability": { "enabled": true }
 }

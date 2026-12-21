@@ -311,7 +311,7 @@
         "<h2>" + esc(ch.title) + "</h2>" + ch.body.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
         (ch.overlay === "coast1866" ? '<p class="key"><i></i>Garis pantai 1866, digambar ulang GEOAI dari peta Cronenberg</p>' : "") + "</section>";
     });
-    h += sourcesHTML() + METHOD + faqHTML() + townsHTML(C.id) + '<p class="foot">Disusun oleh <a href="https://geoai.id" target="_blank" rel="noopener">GEOAI</a>, Desember 2026.</p><div class="spacer"></div>';
+    h += sourcesHTML() + METHOD + faqHTML() + townsHTML(C.id) + '<p class="foot">Disusun oleh <a href="https://geoai.id" target="_blank" rel="noopener">GEOAI</a>, Desember 2026. <a href="/privasi/">Kebijakan privasi</a>.</p><div class="spacer"></div>';
     $("#story").innerHTML = h;
     fillPickers(); renderTimeline();
     document.querySelectorAll(".ch").forEach(function (el) {

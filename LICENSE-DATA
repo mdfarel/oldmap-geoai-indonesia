@@ -1,0 +1,39 @@
+Peta Lama data licence
+======================
+
+Copyright and related rights: PT GEOAI Indonesia, 2026.
+
+1. Data made by GEOAI: CC0 1.0 Universal (public domain dedication)
+
+To the extent possible under law, PT GEOAI Indonesia has waived all copyright and related or neighbouring
+rights to the following data in this repository and on oldmap.geoai.id. You may copy, modify, distribute and
+use it, including for commercial purposes, without asking permission. Credit to "Peta Lama, GEOAI" is
+appreciated but not required.
+
+  data/iiif/*.gcp.json        ground control points, kept and cut polygons, fit notes for each map sheet
+  data/iiif/*.size.json       pixel size of the downloaded images the control points refer to
+  data/extract/               land cover read from the old maps (GeoJSON per class and summary.json)
+  data/catalog.src.json       catalogue of map sheets and satellite layers (source, holder, rights, notes)
+  data/allmaps/, data/commons/  search and metadata caches for Allmaps and Wikimedia Commons
+  public/data/catalog.json    published catalogue and fit statistics (rmse_m and others); its story text is under 2
+  public/data/coast1866.geojson   Jakarta coastline of 1866, redrawn from the Cronenberg map
+  public/data/extract/        land cover as published on the site
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+2. Text written by GEOAI: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+  data/stories.src.json and the city stories on oldmap.geoai.id (also in public/kota/ and public/llms*.txt)
+
+Attribute as "Peta Lama, GEOAI (oldmap.geoai.id)". Full legal text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+3. Material that GEOAI does not own
+
+The old maps themselves keep their own status, listed per sheet in the "rights" field of data/catalog.src.json.
+All of them are in the public domain except the Allied map of Medan 1945 (KITLV Leiden, CC BY 4.0). Map tiles in
+public/tiles/ are warped copies of those maps and carry the same status. Sentinel-2 imagery follows the
+Copernicus open data terms (contains modified Copernicus Sentinel data); Landsat imagery is in the public domain
+(USGS). The basemap is OpenFreeMap, built on OpenStreetMap data (ODbL, (c) OpenStreetMap contributors).
+
+Source code is licensed separately under the MIT License (see LICENSE).

@@ -1,5 +1,7 @@
 # Peta Lama (oldmap.geoai.id)
 
+[English](README.en.md)
+
 Storymap untuk membandingkan peta lama dengan citra satelit sekarang, dengan garis geser (swipe) atau mode tumpuk.
 Kota yang tersedia: Jakarta (Batavia 1682, 1733, 1866, sekitar 1880, 1940), Bandung (1946, sekitar 1950), Semarang
 (1909, 1914), Yogyakarta (sekitar 1830, 1903, 1925, 1945), Surakarta (sekitar 1884, 1946), Surabaya (sekitar 1905, 1929, 1943),
@@ -38,7 +40,8 @@ sekitar 1930 ditahan karena ejaannya menunjukkan terbitan setelah 1947.
 Pengunjung baru masuk dengan email dan kode 6 angka (Cloudflare Email Sending dari `noreply@oldmap.geoai.id`). Data
 disimpan di D1 `oldmap` (skema di `migrations/`): tabel `visitors` untuk pengunjung dan `contributions` untuk isian
 formulir "Kirim peta". Setiap tawaran peta juga dikirim ke `email@geoai.id`. Secret `SECRET` dipakai untuk kode dan
-tanda masuk; untuk `wrangler dev`, isi di `.dev.vars`.
+tanda masuk; untuk `wrangler dev`, isi di `.dev.vars`. Cron harian (`triggers` di `wrangler.jsonc`) menghapus baris `visitors` yang tidak
+berkunjung selama 24 bulan, sesuai kebijakan privasi di `public/privasi/`.
 
 ```bash
 npx wrangler d1 execute oldmap --remote --command "SELECT email, visits, datetime(last_seen/1000,'unixepoch') FROM visitors ORDER BY last_seen DESC"
@@ -153,7 +156,12 @@ Medan 1913 tidak punya sumber IIIF yang lebih tajam. Rumbia, bambu, dan kuburan 
 
 ## Lisensi
 
-Kode di repo ini memakai lisensi MIT (lihat `LICENSE`). Peta lama berstatus domain publik dan tetap dikreditkan ke
-lembaga pemiliknya, kecuali peta Medan 1945 (CC BY 4.0, KITLV Leiden). Citra Sentinel-2 mengikuti ketentuan data terbuka Copernicus, dan Landsat berstatus domain publik
+Kode di repo ini memakai lisensi MIT (lihat `LICENSE`). Data buatan GEOAI, yaitu titik kontrol (`data/iiif/*.gcp.json`),
+tutupan lahan hasil ekstraksi (`data/extract/`, `public/data/extract/`), katalog, dan garis pantai 1866, dilepas dengan
+CC0 1.0, sedangkan teks cerita kota memakai CC BY 4.0 (lihat `LICENSE-DATA`). Peta lama berstatus domain publik dan tetap
+dikreditkan ke lembaga pemiliknya, kecuali peta Medan 1945 (CC BY 4.0, KITLV Leiden). Citra Sentinel-2 mengikuti ketentuan data terbuka Copernicus, dan Landsat berstatus domain publik
 (USGS). MapLibre GL JS (`public/vendor`) memakai BSD-3-Clause dan font EB Garamond (`public/fonts`) memakai SIL Open Font
 License, masing-masing dengan file lisensinya sendiri.
+
+Peta Lama dimiliki dan dikelola PT GEOAI Indonesia. Data pribadi yang dicatat situs dan masa simpannya dijelaskan di
+[oldmap.geoai.id/privasi](https://oldmap.geoai.id/privasi/). English documentation: `README.en.md`.

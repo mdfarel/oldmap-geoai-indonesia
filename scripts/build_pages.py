@@ -98,7 +98,7 @@ def story_html(C):
               "<h2>" + e(ch["title"]) + "</h2>" + "".join("<p>" + e(p) + "</p>" for p in ch["body"]) +
               ('<p class="key"><i></i>Garis pantai 1866, digambar ulang GEOAI dari peta Cronenberg</p>' if ch.get("overlay") == "coast1866" else "") + "</section>")
     return (h + sources_html(C) + METHOD + faq_html() + cities_html(C["id"]) +
-            '<p class="foot">Disusun oleh <a href="https://geoai.id" target="_blank" rel="noopener">GEOAI</a>, Desember 2026.</p><div class="spacer"></div>')
+            '<p class="foot">Disusun oleh <a href="https://geoai.id" target="_blank" rel="noopener">GEOAI</a>, Desember 2026. <a href="/privasi/">Kebijakan privasi</a>.</p><div class="spacer"></div>')
 
 # ---------- structured data ----------
 ORG = {"@type": "Organization", "@id": "https://geoai.id/#org", "name": "GEOAI", "alternateName": "GEOAI Indonesia", "url": "https://geoai.id",
