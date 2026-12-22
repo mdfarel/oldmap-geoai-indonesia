@@ -1,0 +1,212 @@
+{
+ "file": "data/iiif/dps-1930.jpg, Universitaire Bibliotheken Leiden hdl:1887.1/item:815962 via IIIF, downloaded at 0.76 of full size (9946 x 11845). Hand-drawn town plan 'Kota Denpasar, Ukuran 1:2500' with Malay labels in the post-1947 spelling (Ukuran, Rumah sakit, Pendjara, Paberik Penerangan) and the Bali Museum (opened 1932) drawn east of the alun-alun.",
+ "note": "Tied to OpenStreetMap at 15 street junctions spread over the drawn town: Catur Muka, Jl. Veteran x Patimura (Taensiat), two junctions on Jl. Patimura, Jl. Nakula (Kartini, Yudhistira), the Gajah Mada / Thamrin / Sutomo / Wahidin junction, Jl. Hasanudin (Thamrin, Gunung Kawi, Udayana), the south-west corner of the alun-alun (Puputan), Jl. Surapati at Kepundung and Melati, Letda Made Putra x Letda Jaya, and Jl. Ahmad Yani Selatan x Maruti at Kampung Jawa. Affine fit, 0.28 m per pixel, rotation -1.4 deg; the plan is far better than a sketch (residuals 1 to 11 m). The north-east and south-east quarters are empty fields with no control. Map face kept inside the neatline; the title 'Kota Denpasar, Ukuran 1:2500' is cut.",
+ "method": "polynomial",
+ "gcp": [
+  {
+   "name": "Catur Muka (Jl. Veteran x Gajah Mada x Udayana x Surapati)",
+   "px": [
+    3725,
+    5125
+   ],
+   "lonlat": [
+    115.2169463,
+    -8.655846
+   ]
+  },
+  {
+   "name": "Jl. Veteran x Jl. Patimura (Taensiat)",
+   "px": [
+    3855,
+    2478
+   ],
+   "lonlat": [
+    115.217506,
+    -8.649097
+   ]
+  },
+  {
+   "name": "Jl. Patimura x Belimbing x Banteng",
+   "px": [
+    4953,
+    2489
+   ],
+   "lonlat": [
+    115.220256,
+    -8.649222
+   ]
+  },
+  {
+   "name": "Jl. Patimura x Kepundung x Kebon Sari",
+   "px": [
+    5195,
+    2495
+   ],
+   "lonlat": [
+    115.220936,
+    -8.649225
+   ]
+  },
+  {
+   "name": "Jl. Kartini x Jl. Nakula",
+   "px": [
+    2287,
+    3352
+   ],
+   "lonlat": [
+    115.213346,
+    -8.6512
+   ]
+  },
+  {
+   "name": "Jl. Nakula x Yudhistira x Werkudara",
+   "px": [
+    3215,
+    3380
+   ],
+   "lonlat": [
+    115.215726,
+    -8.651359
+   ]
+  },
+  {
+   "name": "Jl. Gajah Mada x Thamrin x Sutomo x Wahidin",
+   "px": [
+    1195,
+    4795
+   ],
+   "lonlat": [
+    115.210466,
+    -8.654881
+   ]
+  },
+  {
+   "name": "Jl. Thamrin x Hasanudin x Imam Bonjol x Gunung Batur",
+   "px": [
+    985,
+    6115
+   ],
+   "lonlat": [
+    115.209788,
+    -8.658381
+   ]
+  },
+  {
+   "name": "Jl. Hasanudin x Gunung Kawi x Bukit Tunggal",
+   "px": [
+    1610,
+    6115
+   ],
+   "lonlat": [
+    115.211421,
+    -8.65849
+   ]
+  },
+  {
+   "name": "Jl. Udayana x Hasanudin x Sutoyo x Debes",
+   "px": [
+    3648,
+    6310
+   ],
+   "lonlat": [
+    115.216723,
+    -8.659019
+   ]
+  },
+  {
+   "name": "Jl. Udayana x Belitung x Sugianyar (SW corner Puputan)",
+   "px": [
+    3678,
+    5972
+   ],
+   "lonlat": [
+    115.216785,
+    -8.658133
+   ]
+  },
+  {
+   "name": "Jl. Surapati x Kepundung x Letda Made Putra",
+   "px": [
+    4930,
+    5283
+   ],
+   "lonlat": [
+    115.220022,
+    -8.656416
+   ]
+  },
+  {
+   "name": "Jl. Letda Made Putra x Letda Jaya x Letda Regug",
+   "px": [
+    4885,
+    6015
+   ],
+   "lonlat": [
+    115.21983,
+    -8.658343
+   ]
+  },
+  {
+   "name": "Jl. Surapati/Hayam Wuruk x Jl. Melati",
+   "px": [
+    5800,
+    5388
+   ],
+   "lonlat": [
+    115.222226,
+    -8.656729
+   ]
+  },
+  {
+   "name": "Jl. Ahmad Yani Selatan x Jl. Maruti (Kp. Jawa)",
+   "px": [
+    1990,
+    893
+   ],
+   "lonlat": [
+    115.212691,
+    -8.644754
+   ]
+  }
+ ],
+ "keep": [
+  [
+   [
+    240,
+    342
+   ],
+   [
+    7232,
+    318
+   ],
+   [
+    7284,
+    8624
+   ],
+   [
+    224,
+    8746
+   ]
+  ]
+ ],
+ "cut": [
+  [
+   [
+    3350,
+    540
+   ],
+   [
+    4280,
+    540
+   ],
+   [
+    4280,
+    1090
+   ],
+   [
+    3350,
+    1090
+   ]
+  ]
+ ]
+}
